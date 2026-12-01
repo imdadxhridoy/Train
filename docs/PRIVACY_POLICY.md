@@ -36,8 +36,7 @@ Data is encrypted in transit.
 - You can revoke location permission in Android settings.
 
 ## Ads
-The app currently shows no ads. If ads (Google AdMob) are added later, this
-policy will be updated first to explain what AdMob collects.
+The app shows no ads and contains no advertising SDKs.
 
 ## Children
 The app is not directed to children under 13.

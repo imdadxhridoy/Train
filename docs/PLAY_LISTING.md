@@ -22,7 +22,8 @@ Map data © OpenStreetMap contributors.
 
 **Category:** Maps & Navigation (or Travel & Local)
 **Contact email:** imdadul.hrm@gmail.com
-**Privacy policy URL:** host docs/PRIVACY_POLICY.md as a web page and paste the URL.
+**Contains ads:** No. **In-app purchases:** No. **Price:** Free.
+**Privacy policy URL:** https://imdadxhridoy.github.io/Train/privacy (after GitHub Pages is turned on for the `docs/` folder; see docs/RELEASE_CHECKLIST.md).
 
 ## Data safety form
 - Location → Precise location: **collected**, optional (only while the user shares),

@@ -4,10 +4,10 @@
 > Done: offline map, search, route finder, timetable seed, crowdsourced live sharing (Firebase),
 > trust filter (median + 3-min freshness + near-track check), scheduled estimate, delete my data, rename.
 > Done also: all 230 trains from Timetable No. 54 (endpoints, times, off days).
-> Next: compile and test on a phone, intermediate stops from the PDFs, icon, AdMob, release.
+> Next: compile and test on a phone, intermediate stops from the PDFs, icon, release. No ads (owner decision, Dec 2026).
 
 ## Goal
-Original Bangladesh train tracker under Radon Shadow: accurate schedules, estimated position from the timetable, and crowdsourced live location. Publish on Google Play free with ads.
+Original Bangladesh train tracker under Radon Shadow: accurate schedules, estimated position from the timetable, and crowdsourced live location. Publish on Google Play free, with no ads.
 
 ## Phase 1: Foundation (days 1-2)
 - ~~New repo~~ (done: github.com/imdadxhridoy/train), run the app on a phone
@@ -28,8 +28,8 @@ Done when: top 30+ intercity and mail trains are searchable.
 - Settings: language, dark mode, delete my data
 - Favourite trains, offline cache
 
-## Phase 4: Monetization and compliance (days 8-10)
-- AdMob banner (bottom) + optional "Remove ads" purchase
+## Phase 4: Compliance (days 8-10)
+- No ads and no in-app purchases (owner decision)
 - Privacy policy hosted, data-safety form, foreground-service location declaration
 - Icon, feature graphic, 6-8 screenshots, Bengali + English listing
 

@@ -25,7 +25,8 @@ of pixel-for-pixel parity.
 | Full train list from Timetable No. 54 (230 trains, both zones; endpoints, times, off days) | ✅ official PDF transcription, searchable |
 | Sound (horn, loop), network-settings channel, share | ✅ feature-flagged |
 | Live trains (crowdsourced: passengers share GPS via Firebase) | ✅ needs `firebase.json` defines, see docs/LIVE_TRACKING_SETUP.md |
-| Push notifications, home widget, ads | ❌ not implemented |
+| Push notifications, home widget | ❌ not implemented |
+| Ads | ❌ none, by design |
 | "3D" perspective/tilt map | ❌ not implemented |
 | Online base-map tiles | ⚙️ optional, off unless you configure a provider |
 

@@ -22,7 +22,7 @@ class FeatureFlags {
   // nothing half-working ships. See docs/MISSING_BACKEND.md.
   static const notifications = false;
   static const homeWidget = false;
-  static const ads = false;
+  // No ads, by owner decision.
 }
 
 /// Firebase project used for crowdsourced live tracking. Supplied at build time,
