@@ -591,4 +591,25 @@ class AppLocalizationsEn extends AppLocalizations {
   String timetableStops(String count) {
     return 'Stops (${count})';
   }
+
+  @override
+  String get nearYouTitle =>
+      'Trains near you';
+
+  @override
+  String get nearYouLocating =>
+      'Finding trains near you…';
+
+  @override
+  String get nearYouNone =>
+      'No scheduled train matches your location. Search below.';
+
+  @override
+  String get guessOnTime =>
+      'Matches your location · on time';
+
+  @override
+  String guessLate(String minutes) {
+    return 'Matches your location · about ${minutes} min late';
+  }
 }

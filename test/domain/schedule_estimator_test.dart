@@ -102,4 +102,32 @@ void main() {
       expect(p.progress, closeTo(0.5, 0.01));
     });
   });
+
+  group('guessTrains', () {
+    test('finds the train at its scheduled spot', () {
+      final est = ScheduleEstimator([_entry()], finder);
+      final now = _bd(2026, 12, 1, 10, 0);
+      final at = est.estimate(now).single.position;
+      final g = est.guessTrains(at, now);
+      expect(g.single.trainNumber, '701');
+      expect(g.single.delay, Duration.zero);
+    });
+
+    test('finds a late train and reports roughly how late', () {
+      final est = ScheduleEstimator([_entry()], finder);
+      final now = _bd(2026, 12, 1, 10, 0);
+      // Where it should have been at 09:00 = running one hour late.
+      final at = est.estimate(_bd(2026, 12, 1, 9, 0)).single.position;
+      final g = est.guessTrains(at, now);
+      expect(g.single.trainNumber, '701');
+      expect(g.single.delay.inMinutes, inInclusiveRange(45, 75));
+    });
+
+    test('no match far from any running train', () {
+      final est = ScheduleEstimator([_entry()], finder);
+      // Rajshahi is nowhere near the Dhaka–Chattogram line.
+      final g = est.guessTrains(const GeoPoint(24.3745, 88.6042), _bd(2026, 12, 1, 10, 0));
+      expect(g, isEmpty);
+    });
+  });
 }

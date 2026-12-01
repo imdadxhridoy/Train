@@ -372,5 +372,17 @@
         "type": "String"
       }
     }
+  },
+  "nearYouTitle": "Trains near you",
+  "nearYouLocating": "Finding trains near you…",
+  "nearYouNone": "No scheduled train matches your location. Search below.",
+  "guessOnTime": "Matches your location · on time",
+  "guessLate": "Matches your location · about {minutes} min late",
+  "@guessLate": {
+    "placeholders": {
+      "minutes": {
+        "type": "String"
+      }
+    }
   }
 }

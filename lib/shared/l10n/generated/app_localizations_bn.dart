@@ -590,4 +590,25 @@ class AppLocalizationsBn extends AppLocalizations {
   String timetableStops(String count) {
     return 'বিরতি (${count})';
   }
+
+  @override
+  String get nearYouTitle =>
+      'আপনার কাছের ট্রেন';
+
+  @override
+  String get nearYouLocating =>
+      'আপনার কাছের ট্রেন খোঁজা হচ্ছে…';
+
+  @override
+  String get nearYouNone =>
+      'আপনার অবস্থানের সাথে কোনো ট্রেন মেলেনি। নিচে খুঁজুন।';
+
+  @override
+  String get guessOnTime =>
+      'আপনার অবস্থানের সাথে মেলে · সময়মতো';
+
+  @override
+  String guessLate(String minutes) {
+    return 'আপনার অবস্থানের সাথে মেলে · প্রায় ${minutes} মিনিট দেরিতে';
+  }
 }

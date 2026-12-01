@@ -848,6 +848,36 @@ abstract class AppLocalizations {
   /// **'Stations whose position lies within 250 m of the track. Derived from geometry, not from a timetable.'**
   String get routeStationsNote;
 
+  /// No description provided for @nearYouTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Trains near you'**
+  String get nearYouTitle;
+
+  /// No description provided for @nearYouLocating.
+  ///
+  /// In en, this message translates to:
+  /// **'Finding trains near you…'**
+  String get nearYouLocating;
+
+  /// No description provided for @nearYouNone.
+  ///
+  /// In en, this message translates to:
+  /// **'No scheduled train matches your location. Search below.'**
+  String get nearYouNone;
+
+  /// No description provided for @guessOnTime.
+  ///
+  /// In en, this message translates to:
+  /// **'Matches your location · on time'**
+  String get guessOnTime;
+
+  /// No description provided for @guessLate.
+  ///
+  /// In en, this message translates to:
+  /// **'Matches your location · about {minutes} min late'**
+  String guessLate(String minutes);
+
   /// No description provided for @timetableStops.
   ///
   /// In en, this message translates to:

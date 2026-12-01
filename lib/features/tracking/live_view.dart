@@ -3,11 +3,13 @@ import 'package:material_ui/material_ui.dart';
 
 import '../../data/parsers/live_parser.dart';
 import '../../domain/entities/timetable.dart';
+import '../../domain/usecases/schedule_estimator.dart';
 import '../../domain/entities/train.dart';
 import '../../domain/usecases/timetable_search.dart';
 import '../../shared/l10n/generated/app_localizations.dart';
 import '../../shared/providers.dart';
 import '../../shared/theme/app_theme.dart';
+import '../../services/location_service.dart';
 import '../../shared/utils/formatters.dart';
 import 'estimates_view.dart';
 import 'share_controller.dart';
@@ -254,6 +256,29 @@ class _TrainPicker extends ConsumerStatefulWidget {
 class _TrainPickerState extends ConsumerState<_TrainPicker> {
   String _q = '';
 
+  /// null = still locating; empty = located but nothing matched or no fix.
+  List<TrainGuess>? _guesses;
+
+  @override
+  void initState() {
+    super.initState();
+    _locate();
+  }
+
+  /// Match the phone's position against where each train should be (allowing
+  /// for delays), so the user usually just taps the top suggestion.
+  Future<void> _locate() async {
+    final outcome = await ref.read(locationServiceProvider).getCurrentLocation();
+    if (!mounted) return;
+    if (outcome is! LocationGranted) {
+      setState(() => _guesses = const []);
+      return;
+    }
+    final guesses =
+        ref.read(scheduleEstimatorProvider).guessTrains(outcome.point, DateTime.now());
+    setState(() => _guesses = guesses.take(3).toList());
+  }
+
   @override
   Widget build(BuildContext context) {
     final l = AppLocalizations.of(context);
@@ -294,6 +319,7 @@ class _TrainPickerState extends ConsumerState<_TrainPicker> {
             ),
             Expanded(
               child: ListView(children: [
+                if (_q.trim().isEmpty) ..._nearYou(context, l, fmt, lang, entries, place),
                 if (offerNumber)
                   ListTile(
                     leading: const Icon(Icons.pin),
@@ -315,5 +341,50 @@ class _TrainPickerState extends ConsumerState<_TrainPicker> {
         ),
       ),
     );
+  }
+
+  List<Widget> _nearYou(BuildContext context, AppLocalizations l, Fmt fmt, String lang,
+      List<TimetableEntry> entries, String Function(String, String?) place) {
+    final theme = Theme.of(context);
+    final g = _guesses;
+    final header = Padding(
+      padding: const EdgeInsets.fromLTRB(16, 4, 16, 4),
+      child: Text(l.nearYouTitle,
+          style: theme.textTheme.titleSmall?.copyWith(color: theme.colorScheme.primary)),
+    );
+    if (g == null) {
+      return [
+        header,
+        ListTile(
+          leading: const SizedBox.square(
+              dimension: 24, child: CircularProgressIndicator(strokeWidth: 2)),
+          title: Text(l.nearYouLocating),
+        ),
+      ];
+    }
+    if (g.isEmpty) {
+      return [
+        header,
+        ListTile(dense: true, title: Text(l.nearYouNone)),
+        const Divider(),
+      ];
+    }
+    return [
+      header,
+      for (final guess in g)
+        for (final e in entries.where((e) => e.trainNumber == guess.trainNumber).take(1))
+          ListTile(
+            leading: Icon(Icons.my_location, color: theme.colorScheme.primary),
+            title: Text(
+                '${fmt.digits(e.trainNumber)} · ${(lang == 'bn' && e.nameBn != null) ? e.nameBn! : e.nameEn}',
+                style: const TextStyle(fontWeight: FontWeight.w600)),
+            subtitle: Text('${place(e.originName, e.originKey)} → '
+                '${place(e.destinationName, e.destinationKey)}\n'
+                '${guess.delay.inMinutes < 10 ? l.guessOnTime : l.guessLate(fmt.digits('${(guess.delay.inMinutes / 5).round() * 5}'))}'),
+            isThreeLine: true,
+            onTap: () => Navigator.pop(context, e.trainNumber),
+          ),
+      const Divider(),
+    ];
   }
 }

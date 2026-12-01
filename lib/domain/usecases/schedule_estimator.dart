@@ -3,6 +3,16 @@ import '../entities/timetable.dart';
 import '../entities/train.dart';
 import 'route_finder.dart';
 
+/// A train the user may be on, from [ScheduleEstimator.guessTrains].
+class TrainGuess {
+  const TrainGuess(this.trainNumber, this.distanceMeters, this.delay);
+  final String trainNumber;
+  final double distanceMeters;
+
+  /// How late the train would be running for this match.
+  final Duration delay;
+}
+
 /// One piece of a scheduled trip, in minutes after departure.
 class _Leg {
   _Leg(this.start, this.end, this.polyline, this.cumulative, this.meters);
@@ -100,6 +110,40 @@ class ScheduleEstimator {
       prevDep = dep;
     }
     return null;
+  }
+
+  /// Which trains could the phone at [me] be on right now?
+  ///
+  /// Bangladeshi trains often run late, so each train is also tried at
+  /// [step] intervals up to [maxDelay] behind schedule. A train matches when
+  /// one of those positions is within [radiusMeters] of [me]. Best match
+  /// first (closest, then least delay). It is a suggestion for the train
+  /// picker; the user still confirms.
+  List<TrainGuess> guessTrains(
+    GeoPoint me,
+    DateTime now, {
+    Duration maxDelay = const Duration(hours: 4),
+    Duration step = const Duration(minutes: 5),
+    double radiusMeters = 8000,
+  }) {
+    final best = <String, TrainGuess>{};
+    for (var d = Duration.zero; d <= maxDelay; d += step) {
+      for (final t in estimate(now.subtract(d))) {
+        final dist = haversineMeters(me, t.position);
+        if (dist > radiusMeters) continue;
+        final prev = best[t.id];
+        // Prefer the closer fit; on near-ties prefer the smaller delay.
+        if (prev == null || dist + 500 < prev.distanceMeters) {
+          best[t.id] = TrainGuess(t.id, dist, d);
+        }
+      }
+    }
+    final out = best.values.toList()
+      ..sort((a, b) {
+        final c = a.distanceMeters.compareTo(b.distanceMeters);
+        return c != 0 ? c : a.delay.compareTo(b.delay);
+      });
+    return out;
   }
 
   /// Trains running at [now], ordered by train number.
