@@ -52,7 +52,7 @@ List<CrowdReport> parseLiveTree(Object? value, {Duration serverOffset = Duration
         trainId: number,
         reporterId: uid,
         position: p,
-        timestamp: DateTime.fromMillisecondsSinceEpoch(ts.round()).subtract(serverOffset),
+        timestamp: DateTime.fromMillisecondsSinceEpoch(ts.round(), isUtc: true).subtract(serverOffset),
         speedKmh: _num(node['spd']),
         headingDegrees: _num(node['hdg']),
         accuracyMeters: _num(node['acc']),

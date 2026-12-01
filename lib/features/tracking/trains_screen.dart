@@ -307,12 +307,17 @@ class _TimetableCard extends ConsumerWidget {
           const SizedBox(height: 4),
           Row(children: [
             Text(fmt.hhmm(entry.departureTime), style: theme.textTheme.titleLarge),
-            const Spacer(),
-            if (entry.arrivesNextDay)
-              Padding(
-                padding: const EdgeInsets.only(right: 6),
-                child: Text(l.nextDayArrival, style: theme.textTheme.bodySmall),
-              ),
+            const SizedBox(width: 8),
+            Expanded(
+              child: entry.arrivesNextDay
+                  ? Padding(
+                      padding: const EdgeInsets.only(right: 6),
+                      child: Text(l.nextDayArrival,
+                          textAlign: TextAlign.end,
+                          style: theme.textTheme.bodySmall),
+                    )
+                  : const SizedBox.shrink(),
+            ),
             Text(fmt.hhmm(entry.arrivalTime), style: theme.textTheme.titleLarge),
           ]),
           const SizedBox(height: 4),
