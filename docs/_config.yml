@@ -1,0 +1,16 @@
+title: RailRadar BD
+description: Bangladesh train schedules and passenger-shared live locations
+theme: jekyll-theme-minimal
+# Only the public pages are published; internal planning docs stay in the repo.
+include: []
+exclude:
+  - ANALYSIS.md
+  - PLAN.md
+  - PLAY_LISTING.md
+  - REBUILD_SPEC.md
+  - MISSING_BACKEND.md
+  - LIVE_TRACKING_SETUP.md
+  - RELEASE_CHECKLIST.md
+  - RAILWAY_RESEARCH_DB_README.md
+  - PRIVACY_POLICY.md
+  - store

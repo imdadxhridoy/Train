@@ -90,6 +90,9 @@ flutter build apk --release # build/app/outputs/flutter-apk/app-release.apk
 | `--dart-define=FF_AUDIO=false` / `FF_SHARE=false` / `FF_LOCATION=false` | disable optional modules |
 | `-PappId=com.yourco.app` (Gradle) | Android application ID (default `dev.bdrail.bd_train_tracker`; the original ID is **not** used) |
 
+CI: every push runs analyze, tests and a debug APK build on GitHub Actions (download the APK from the run's
+Artifacts). Signed Play bundles come from the manual "Release build" workflow — see docs/RELEASE_CHECKLIST.md.
+
 Release signing: create `android/key.properties` (git-ignored) with `storeFile`,
 `storePassword`, `keyAlias`, `keyPassword`. Without it the release APK is signed with
 the **debug key** and Gradle prints a warning — do not upload that to Play.
