@@ -27,7 +27,7 @@ android {
     defaultConfig {
         // Override at build time with: -PappId=com.yourcompany.yourapp
         // (never silently reuse another publisher's package ID).
-        applicationId = (project.findProperty("appId") as String?) ?: "dev.bdrail.bd_train_tracker"
+        applicationId = (project.findProperty("appId") as String?) ?: "com.radonshadow.railradar"
         // You can update the following values to match your application needs.
         // For more information, see: https://flutter.dev/to/review-gradle-config.
         minSdk = flutter.minSdkVersion

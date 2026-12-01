@@ -3,7 +3,7 @@
     ".read": false,
     ".write": false,
     "live": {
-      ".read": "auth != null",
+      ".read": true,
       "$train": {
         ".validate": "$train.matches(/^t_[0-9A-Za-z]{1,8}$/)",
         "$uid": {

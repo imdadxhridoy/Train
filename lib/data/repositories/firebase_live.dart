@@ -46,6 +46,31 @@ class FirebaseBackend {
     return user.uid;
   }
 
+  /// "Delete my data": removes every report written by this phone, then deletes
+  /// the anonymous account. A new anonymous id is created only if the user
+  /// shares again.
+  Future<void> deleteMyData() async {
+    final auth = FirebaseAuth.instance;
+    final user = auth.currentUser;
+    if (user == null) return;
+    final root = database.ref(LiveFeedSchema.root);
+    final value = (await root.get()).value;
+    if (value is Map) {
+      for (final entry in value.entries) {
+        final node = entry.value;
+        if (node is Map && node.containsKey(user.uid)) {
+          await root.child('${entry.key}').child(user.uid).remove();
+        }
+      }
+    }
+    try {
+      await user.delete();
+    } on FirebaseAuthException catch (e) {
+      debugPrint('Anonymous account delete failed (${e.code}); signing out instead');
+    }
+    await auth.signOut();
+  }
+
   LiveFeedSource feed() => _FirebaseFeed(this);
 
   LocationShareRepository shareRepository() => _FirebaseShare(this);
@@ -56,10 +81,9 @@ class _FirebaseFeed implements LiveFeedSource {
   final FirebaseBackend _b;
 
   @override
-  Stream<Object?> watchTree() async* {
-    await _b.ensureSignedIn(); // reads require auth (see database.rules.json)
-    yield* _b.database.ref(LiveFeedSchema.root).onValue.map((e) => e.snapshot.value);
-  }
+  Stream<Object?> watchTree() =>
+      // Public read (see database.rules.json): viewers need no account at all.
+      _b.database.ref(LiveFeedSchema.root).onValue.map((e) => e.snapshot.value);
 
   @override
   Stream<Duration> watchServerOffset() => _b.database

@@ -8,6 +8,7 @@ import '../../shared/l10n/generated/app_localizations.dart';
 import '../../shared/providers.dart';
 import '../../shared/theme/app_theme.dart';
 import '../../shared/utils/formatters.dart';
+import 'estimates_view.dart';
 import 'live_view.dart';
 import 'train_sheet.dart';
 
@@ -83,6 +84,7 @@ class _TrackingTabState extends ConsumerState<_TrackingTab> {
             onPressed: () => _setDemo(true),
           ),
         ),
+        const EstimatesSection(),
       ]);
     }
 

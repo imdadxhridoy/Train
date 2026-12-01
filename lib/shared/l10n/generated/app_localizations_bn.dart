@@ -10,7 +10,8 @@ class AppLocalizationsBn extends AppLocalizations {
   AppLocalizationsBn([String locale = 'bn']) : super(locale);
 
   @override
-  String get appTitle => 'বিডি ট্রেন ৩ডি লাইভ ট্র্যাকিং';
+  String get appTitle =>
+      'রেলরাডার বিডি';
 
   @override
   String get navMap => 'মানচিত্র';
@@ -402,7 +403,7 @@ class AppLocalizationsBn extends AppLocalizations {
 
   @override
   String get disclaimer =>
-      'স্বতন্ত্র পুনর্নির্মাণ। বাংলাদেশ রেলওয়ের সঙ্গে সম্পর্কিত নয়। কোনো রিয়েল-টাইম ট্রেনের তথ্য নেই।';
+      'বাংলাদেশ রেলওয়ের সঙ্গে সম্পর্কিত বা অনুমোদিত নয়। লাইভ অবস্থান যাত্রীরা জানান, তাই দেরি বা ভুল হতে পারে। সময়সূচিভিত্তিক অনুমান ধরে নেয় ট্রেন সময়মতো চলছে।';
 
   @override
   String get loading => 'রেল ডেটা লোড হচ্ছে…';
@@ -522,4 +523,57 @@ class AppLocalizationsBn extends AppLocalizations {
   String useTrainNumber(String number) {
     return 'ট্রেন নম্বর ${number} ব্যবহার করুন';
   }
+
+  @override
+  String get estimateBadge =>
+      'আনুমানিক';
+
+  @override
+  String get estimateTitle =>
+      'সময়সূচি অনুযায়ী আনুমানিক অবস্থান';
+
+  @override
+  String get estimateNote =>
+      'ট্রেনগুলো সময়মতো চললে এখন কোথায় থাকার কথা, সময়সূচি থেকে হিসাব করা। লাইভ নয়।';
+
+  @override
+  String get estimateNone =>
+      'এই মুহূর্তে সময়সূচি অনুযায়ী কোনো ট্রেন চলছে না।';
+
+  @override
+  String estimateDue(String time) {
+    return 'পৌঁছানোর কথা ${time}';
+  }
+
+  @override
+  String get privacyTitle =>
+      'গোপনীয়তা ও তথ্য';
+
+  @override
+  String get deleteMyData =>
+      'আমার তথ্য মুছুন';
+
+  @override
+  String get deleteMyDataDesc =>
+      'শেয়ার বন্ধ করে আপনার শেয়ার করা লোকেশন ও বেনামি আইডি মুছে দেয়।';
+
+  @override
+  String get deleteConfirmTitle =>
+      'আপনার তথ্য মুছবেন?';
+
+  @override
+  String get deleteConfirmBody =>
+      'এতে লোকেশন শেয়ার বন্ধ হবে এবং আপনার শেয়ার করা সব লোকেশন ও বেনামি আইডি স্থায়ীভাবে মুছে যাবে। এটি আর ফেরানো যাবে না।';
+
+  @override
+  String get deleteAction =>
+      'মুছুন';
+
+  @override
+  String get deleteDone =>
+      'আপনার তথ্য মুছে ফেলা হয়েছে।';
+
+  @override
+  String get deleteFailed =>
+      'তথ্য মোছা যায়নি। ইন্টারনেট সংযোগ দেখে আবার চেষ্টা করুন।';
 }

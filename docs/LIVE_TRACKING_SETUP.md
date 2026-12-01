@@ -16,8 +16,11 @@ passenger phone --(anonymous auth)--> Realtime Database  live/t_715/<uid>
 all app users <--------- live/ (read) ----------+  -> CrowdAggregator -> markers
 ```
 
-* **Anonymous sign-in.** No account and no personal data. The uid only lets the
-  security rules make sure a phone can write and delete **its own** report.
+* **Anonymous sign-in, only for sharers.** Viewing live trains needs no account
+  (the `live/` data is public and anonymous). The first time someone shares, the
+  app signs in anonymously. The uid only lets the security rules make sure a
+  phone can write and delete **its own** report. *Settings → Delete my data*
+  removes the user's reports and the anonymous account.
 * **One node per passenger**: `live/t_<trainNumber>/<uid> = {lat, lng, spd, hdg, acc, ts}`.
   `ts` is server time. The `t_` prefix stops Firebase turning numeric keys into arrays.
 * **Auto-cleanup.** `onDisconnect().remove()` deletes the report when the app is

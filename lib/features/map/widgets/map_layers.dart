@@ -404,6 +404,56 @@ class TrainLayer extends ConsumerWidget {
   }
 }
 
+/// Timetable estimates (not live). Grey outlined markers with an EST badge.
+class EstimateTrainLayer extends ConsumerWidget {
+  const EstimateTrainLayer({super.key, required this.onTap, required this.badge});
+  final void Function(TrainPosition) onTap;
+  final String badge;
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    final list = ref.watch(scheduledEstimatesProvider);
+    if (list.isEmpty) return const SizedBox.shrink();
+    final theme = Theme.of(context);
+    final c = theme.colorScheme.outline;
+    return MarkerLayer(markers: [
+      for (final t in list)
+        Marker(
+          point: toLatLng(t.position),
+          width: 96,
+          height: 56,
+          child: GestureDetector(
+            behavior: HitTestBehavior.opaque,
+            onTap: () => onTap(t),
+            child: Column(mainAxisSize: MainAxisSize.min, children: [
+              Container(
+                width: 28,
+                height: 28,
+                decoration: BoxDecoration(
+                    color: theme.colorScheme.surface,
+                    shape: BoxShape.circle,
+                    border: Border.all(color: c, width: 2)),
+                child: Icon(Icons.schedule, size: 16, color: c),
+              ),
+              Container(
+                margin: const EdgeInsets.only(top: 2),
+                padding: const EdgeInsets.symmetric(horizontal: 5, vertical: 1),
+                decoration: BoxDecoration(
+                    color: theme.colorScheme.surface,
+                    border: Border.all(color: c),
+                    borderRadius: BorderRadius.circular(6)),
+                child: Text('$badge · ${t.id}',
+                    maxLines: 1,
+                    overflow: TextOverflow.ellipsis,
+                    style: TextStyle(color: c, fontSize: 9, fontWeight: FontWeight.w700)),
+              ),
+            ]),
+          ),
+        ),
+    ]);
+  }
+}
+
 class UserLocationLayer extends ConsumerWidget {
   const UserLocationLayer({super.key});
 

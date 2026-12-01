@@ -1,4 +1,4 @@
-# Handoff: BD Train 3D Live Tracking (Flutter)
+# Handoff: RailRadar BD (Flutter, Radon Shadow)
 
 Upload this zip to a new session/repo, unzip at the repo root, then ask Claude Code:
 "Read HANDOFF.md, README.md and docs/*.md, run `flutter pub get && flutter analyze && flutter test`, then continue."
@@ -18,6 +18,10 @@ Upload this zip to a new session/repo, unzip at the repo root, then ask Claude C
 - Android SDK downloads need dl.google.com reachable.
 - If repo.maven.apache.org returns HTTP 429, point Gradle's Maven Central at https://repo1.maven.org/maven2/ (init script in ~/.gradle/init.d).
 - `flutter gen-l10n` regenerates lib/shared/l10n/generated (ARB sources in lib/shared/l10n).
+
+- Phase 7 (Dec 2026): renamed to RailRadar BD (applicationId com.radonshadow.railradar), scheduled-estimate
+  positions from the timetable, Settings → Delete my data, docs/PLAN.md, ANALYSIS.md, PLAY_LISTING.md, PRIVACY_POLICY.md.
+  Also not compiled yet (no Flutter SDK in the authoring environment).
 
 ## Next steps (priority)
 1. Create the Firebase project (docs/LIVE_TRACKING_SETUP.md), then `flutter analyze && flutter test` and test live sharing with 2 phones.

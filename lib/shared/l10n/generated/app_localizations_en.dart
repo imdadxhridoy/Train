@@ -10,7 +10,8 @@ class AppLocalizationsEn extends AppLocalizations {
   AppLocalizationsEn([String locale = 'en']) : super(locale);
 
   @override
-  String get appTitle => 'BD Train 3D Live Tracking';
+  String get appTitle =>
+      'RailRadar BD';
 
   @override
   String get navMap => 'Map';
@@ -403,7 +404,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get disclaimer =>
-      'Independent reconstruction. Not affiliated with Bangladesh Railway. No real-time train data.';
+      'Not affiliated with or endorsed by Bangladesh Railway. Live positions are reported by passengers and may be late or wrong. Scheduled estimates assume trains run on time.';
 
   @override
   String get loading => 'Loading rail data…';
@@ -523,4 +524,57 @@ class AppLocalizationsEn extends AppLocalizations {
   String useTrainNumber(String number) {
     return 'Use train number ${number}';
   }
+
+  @override
+  String get estimateBadge =>
+      'EST';
+
+  @override
+  String get estimateTitle =>
+      'Scheduled estimates';
+
+  @override
+  String get estimateNote =>
+      'Where these trains should be if they run on time, worked out from the timetable. Not live.';
+
+  @override
+  String get estimateNone =>
+      'No scheduled train is running right now.';
+
+  @override
+  String estimateDue(String time) {
+    return 'Due ${time}';
+  }
+
+  @override
+  String get privacyTitle =>
+      'Privacy & data';
+
+  @override
+  String get deleteMyData =>
+      'Delete my data';
+
+  @override
+  String get deleteMyDataDesc =>
+      'Stops sharing and deletes your shared locations and anonymous ID.';
+
+  @override
+  String get deleteConfirmTitle =>
+      'Delete your data?';
+
+  @override
+  String get deleteConfirmBody =>
+      'This stops location sharing and permanently deletes any location you shared and your anonymous ID. This can\'t be undone.';
+
+  @override
+  String get deleteAction =>
+      'Delete';
+
+  @override
+  String get deleteDone =>
+      'Your data was deleted.';
+
+  @override
+  String get deleteFailed =>
+      'Couldn\'t delete your data. Check your internet connection and try again.';
 }

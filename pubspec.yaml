@@ -1,5 +1,5 @@
 name: bd_train_tracker
-description: "BD Train 3D Live Tracking - rebuilt Flutter app"
+description: "RailRadar BD - Bangladesh train schedules and crowdsourced live locations (Radon Shadow)"
 # The following line prevents the package from being accidentally published to
 # pub.dev using `flutter pub publish`. This is preferred for private packages.
 publish_to: 'none' # Remove this line if you wish to publish to pub.dev

@@ -7,6 +7,7 @@ import '../../shared/config.dart';
 import '../../shared/l10n/generated/app_localizations.dart';
 import '../../shared/providers.dart';
 import '../../shared/utils/formatters.dart';
+import '../tracking/share_controller.dart';
 
 class SettingsScreen extends ConsumerWidget {
   const SettingsScreen({super.key});
@@ -96,6 +97,15 @@ class SettingsScreen extends ConsumerWidget {
             }
           },
         ),
+        if (ref.watch(liveEnabledProvider)) ...[
+          header(l.privacyTitle),
+          ListTile(
+            leading: Icon(Icons.delete_forever, color: theme.colorScheme.error),
+            title: Text(l.deleteMyData),
+            subtitle: Text(l.deleteMyDataDesc),
+            onTap: () => _confirmDelete(context, ref),
+          ),
+        ],
         header(l.about),
         ListTile(
           leading: const Icon(Icons.map_outlined),
@@ -127,5 +137,37 @@ class SettingsScreen extends ConsumerWidget {
         ),
       ]),
     );
+  }
+}
+
+Future<void> _confirmDelete(BuildContext context, WidgetRef ref) async {
+  final l = AppLocalizations.of(context);
+  final ok = await showDialog<bool>(
+    context: context,
+    builder: (c) => AlertDialog(
+      icon: const Icon(Icons.delete_forever),
+      title: Text(l.deleteConfirmTitle),
+      content: Text(l.deleteConfirmBody),
+      actions: [
+        TextButton(onPressed: () => Navigator.pop(c, false), child: Text(l.cancel)),
+        FilledButton(
+          style: FilledButton.styleFrom(backgroundColor: Theme.of(c).colorScheme.error),
+          onPressed: () => Navigator.pop(c, true),
+          child: Text(l.deleteAction),
+        ),
+      ],
+    ),
+  );
+  if (ok != true) return;
+  var done = true;
+  try {
+    await ref.read(shareControllerProvider.notifier).stop();
+    await ref.read(liveBackendProvider)?.deleteMyData();
+  } catch (_) {
+    done = false;
+  }
+  if (context.mounted) {
+    ScaffoldMessenger.of(context)
+        .showSnackBar(SnackBar(content: Text(done ? l.deleteDone : l.deleteFailed)));
   }
 }

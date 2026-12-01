@@ -22,6 +22,7 @@ import '../domain/repositories/rail_repository.dart';
 import '../domain/repositories/train_repository.dart';
 import '../domain/usecases/crowd_aggregator.dart';
 import '../domain/usecases/route_finder.dart';
+import '../domain/usecases/schedule_estimator.dart';
 import '../domain/usecases/search_index.dart';
 import '../services/audio_service.dart';
 import '../services/location_service.dart';
@@ -248,3 +249,28 @@ final stalenessPolicyProvider = Provider<StalenessPolicy>((ref) =>
 /// Ticks every second so staleness is re-evaluated even without new data.
 final clockProvider = StreamProvider<DateTime>(
     (ref) => Stream.periodic(const Duration(seconds: 1), (_) => DateTime.now()));
+
+// --------------------------------------------------------- scheduled estimates
+
+final scheduleEstimatorProvider = Provider<ScheduleEstimator>((ref) => ScheduleEstimator(
+    ref.watch(timetableProvider).value ?? const <TimetableEntry>[],
+    ref.watch(routeFinderProvider)));
+
+/// Ticks every 30 s; estimates move slowly, no need to rebuild every second.
+final estimateClockProvider = StreamProvider<DateTime>((ref) async* {
+  yield DateTime.now();
+  yield* Stream.periodic(const Duration(seconds: 30), (_) => DateTime.now());
+});
+
+/// Timetable-based positions of trains that should be running now (not live).
+/// Hidden while demo mode is on so simulated and estimated trains never mix.
+final scheduledEstimatesProvider = Provider<List<TrainPosition>>((ref) {
+  if (ref.watch(demoEnabledProvider)) return const [];
+  final now = ref.watch(estimateClockProvider).value ?? DateTime.now();
+  final estimates = ref.watch(scheduleEstimatorProvider).estimate(now);
+  // A fresh live report beats the estimate for the same train.
+  final snap = ref.watch(trainSnapshotProvider).value;
+  if (snap == null || snap.source != TrainDataSourceKind.live) return estimates;
+  final live = {for (final t in snap.trains) t.id};
+  return [for (final e in estimates) if (!live.contains(e.id)) e];
+});

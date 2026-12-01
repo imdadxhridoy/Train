@@ -14,6 +14,7 @@ import '../../shared/theme/app_theme.dart';
 import '../../shared/utils/formatters.dart';
 import '../search/search_page.dart';
 import '../station/station_sheet.dart';
+import '../tracking/estimates_view.dart';
 import '../tracking/train_sheet.dart';
 import 'widgets/layers_sheet.dart';
 import 'widgets/map_layers.dart';
@@ -176,7 +177,7 @@ class _MapScreenState extends ConsumerState<MapScreen> {
           if (AppConfig.tilesConfigured && settings.showBaseTiles)
             TileLayer(
               urlTemplate: AppConfig.tileUrlTemplate,
-              userAgentPackageName: 'dev.bdrail.bd_train_tracker',
+              userAgentPackageName: 'com.radonshadow.railradar',
             ),
           if (settings.showRoads) const RoadsLayer(),
           const RailLayer(),
@@ -184,6 +185,10 @@ class _MapScreenState extends ConsumerState<MapScreen> {
           const RouteLayer(),
           if (settings.showPlaces) PlacesLayer(onTap: _openPlace),
           StationLayer(onTap: (s) => _openStation(s.key)),
+          EstimateTrainLayer(
+            badge: l.estimateBadge,
+            onTap: (t) => showEstimateSheet(context, t),
+          ),
           if (demo || ref.watch(liveEnabledProvider))
             TrainLayer(
               demoBadge: l.demoBadge,

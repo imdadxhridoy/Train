@@ -1,4 +1,4 @@
-# BD Train 3D Live Tracking — Flutter reconstruction
+# RailRadar BD — Bangladesh train tracker (Flutter, Radon Shadow)
 
 A clean-room Flutter rebuild of an app of the same kind as the Play Store
 "BD Train 3D Live Tracking", written from the supplied datasets and a functional

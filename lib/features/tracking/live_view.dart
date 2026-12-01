@@ -8,6 +8,7 @@ import '../../shared/l10n/generated/app_localizations.dart';
 import '../../shared/providers.dart';
 import '../../shared/theme/app_theme.dart';
 import '../../shared/utils/formatters.dart';
+import 'estimates_view.dart';
 import 'share_controller.dart';
 import 'train_sheet.dart';
 
@@ -55,6 +56,7 @@ class LiveTrackingView extends ConsumerWidget {
         Padding(padding: const EdgeInsets.all(16), child: Text(l.liveEmpty))
       else
         for (final t in snap.trains) LiveTrainCard(train: t, fmt: fmt),
+      const EstimatesSection(),
       const SizedBox(height: 16),
       Center(
         child: TextButton.icon(

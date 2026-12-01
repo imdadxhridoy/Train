@@ -848,6 +848,84 @@ abstract class AppLocalizations {
   /// **'Stations whose position lies within 250 m of the track. Derived from geometry, not from a timetable.'**
   String get routeStationsNote;
 
+  /// No description provided for @estimateBadge.
+  ///
+  /// In en, this message translates to:
+  /// **'EST'**
+  String get estimateBadge;
+
+  /// No description provided for @estimateTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Scheduled estimates'**
+  String get estimateTitle;
+
+  /// No description provided for @estimateNote.
+  ///
+  /// In en, this message translates to:
+  /// **'Where these trains should be if they run on time, worked out from the timetable. Not live.'**
+  String get estimateNote;
+
+  /// No description provided for @estimateNone.
+  ///
+  /// In en, this message translates to:
+  /// **'No scheduled train is running right now.'**
+  String get estimateNone;
+
+  /// No description provided for @estimateDue.
+  ///
+  /// In en, this message translates to:
+  /// **'Due {time}'**
+  String estimateDue(String time);
+
+  /// No description provided for @privacyTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Privacy & data'**
+  String get privacyTitle;
+
+  /// No description provided for @deleteMyData.
+  ///
+  /// In en, this message translates to:
+  /// **'Delete my data'**
+  String get deleteMyData;
+
+  /// No description provided for @deleteMyDataDesc.
+  ///
+  /// In en, this message translates to:
+  /// **'Stops sharing and deletes your shared locations and anonymous ID.'**
+  String get deleteMyDataDesc;
+
+  /// No description provided for @deleteConfirmTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Delete your data?'**
+  String get deleteConfirmTitle;
+
+  /// No description provided for @deleteConfirmBody.
+  ///
+  /// In en, this message translates to:
+  /// **'This stops location sharing and permanently deletes any location you shared and your anonymous ID. This can't be undone.'**
+  String get deleteConfirmBody;
+
+  /// No description provided for @deleteAction.
+  ///
+  /// In en, this message translates to:
+  /// **'Delete'**
+  String get deleteAction;
+
+  /// No description provided for @deleteDone.
+  ///
+  /// In en, this message translates to:
+  /// **'Your data was deleted.'**
+  String get deleteDone;
+
+  /// No description provided for @deleteFailed.
+  ///
+  /// In en, this message translates to:
+  /// **'Couldn't delete your data. Check your internet connection and try again.'**
+  String get deleteFailed;
+
   /// No description provided for @liveBadge.
   ///
   /// In en, this message translates to:
