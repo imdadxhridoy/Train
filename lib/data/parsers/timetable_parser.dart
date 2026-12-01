@@ -13,6 +13,10 @@ class ParsedTimetable {
 const Map<String, String> timetableStationAliases = {
   'dhaka cantt': 'dhaka_cantonment',
   'ishurdi': 'ishwardi',
+  'jamalpur': 'jamalpur_town',
+  "cox's bazar": 'cox_s_bazar',
+  'cox’s bazar': 'cox_s_bazar',
+  'coxs bazar': 'cox_s_bazar',
 };
 
 String? resolveTimetableStation(String name, RailNetwork network) {
@@ -55,6 +59,8 @@ ParsedTimetable parseTimetable(Object? root, RailNetwork network) {
       serviceType: s('service_type') ?? 'unknown',
       originName: from,
       destinationName: to,
+      originNameBn: s('origin_station_bn'),
+      destinationNameBn: s('destination_station_bn'),
       departureTime: dep,
       arrivalTime: arr,
       weeklyOffDay: s('weekly_off_day'),

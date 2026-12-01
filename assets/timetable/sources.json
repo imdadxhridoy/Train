@@ -17,7 +17,7 @@
     "published_or_updated": "2025-03-12; effective 2025-03-10",
     "scope": "Eastern zone schedule PDF",
     "status": "official_primary",
-    "notes": "PDF download link present on official page; downloadable binary could not be fetched in this execution. Needs full extraction."
+    "notes": "PDF obtained and transcribed into timetable_seed.json (train list: endpoints, times, off days). Abridged stop-by-stop pages not yet transcribed."
   },
   {
     "source_id": "BR_WESTERN_TT54",
@@ -27,7 +27,7 @@
     "published_or_updated": "2025-03-12; effective 2025-03-10",
     "scope": "Western zone schedule PDF",
     "status": "official_primary",
-    "notes": "PDF download link present on official page; downloadable binary timed out in this execution. Needs full extraction."
+    "notes": "PDF obtained and transcribed into timetable_seed.json (train list: endpoints, times, off days). Abridged stop-by-stop pages not yet transcribed."
   },
   {
     "source_id": "BR_STATION_COACH_RESERVATION",

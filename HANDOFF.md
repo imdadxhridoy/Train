@@ -22,6 +22,10 @@ Upload this zip to a new session/repo, unzip at the repo root, then ask Claude C
 - Phase 7 (Dec 2026): renamed to RailRadar BD (applicationId com.radonshadow.railradar), scheduled-estimate
   positions from the timetable, Settings → Delete my data, docs/PLAN.md, ANALYSIS.md, PLAY_LISTING.md, PRIVACY_POLICY.md.
   Also not compiled yet (no Flutter SDK in the authoring environment).
+- Phase 8 (Dec 2026): timetable replaced with all 230 numbered trains from the official Timetable No. 54
+  PDFs (Eastern + Western): Bangla/English names, Bangla station names, off days, service types incl.
+  commuter. Timetable tab is searchable (number, name, station; Bangla digits). Aliases for Jamalpur and
+  Cox's Bazar. Intermediate stops not yet transcribed.
 
 ## Next steps (priority)
 1. Create the Firebase project (docs/LIVE_TRACKING_SETUP.md), then `flutter analyze && flutter test` and test live sharing with 2 phones.
@@ -32,4 +36,4 @@ Upload this zip to a new session/repo, unzip at the repo root, then ask Claude C
 
 ## Original source material
 - docs/REBUILD_SPEC.md (original brief), docs/RAILWAY_RESEARCH_DB_README.md (research DB notes),
-  assets/rail/* (untouched datasets), assets/timetable/* (partial seed + sources), assets/curated/* (project-made Bangla names).
+  assets/rail/* (untouched datasets), assets/timetable/* (Timetable No. 54 transcription + sources), assets/curated/* (project-made Bangla names).

@@ -181,7 +181,7 @@
     }
   },
   "hornPlay": "Sound horn",
-  "timetablePartialNotice": "Partial timetable seed (Timetable No. 54 reference, effective 2025-03-10). Only terminal stations and times were transcribed; it is not a complete or verified schedule. Confirm with Bangladesh Railway before travelling.",
+  "timetablePartialNotice": "All trains from Bangladesh Railway Working Time Table No. 54 (effective 10 March 2025): start and end stations, times and weekly off days, copied from the official PDFs. Schedules change, so confirm with Bangladesh Railway before travelling.",
   "offDay": "Weekly off-day: {day}",
   "@offDay": {
     "placeholders": {
@@ -198,7 +198,7 @@
   "svcMail": "Mail/Express",
   "svcInternational": "International",
   "svcOther": "Other",
-  "verificationPartial": "Partial transcription — not verified",
+  "verificationPartial": "From the official timetable — check before travel",
   "settingsTitle": "Settings",
   "language": "Language",
   "bangla": "বাংলা",
@@ -362,5 +362,7 @@
   "deleteConfirmBody": "This stops location sharing and permanently deletes any location you shared and your anonymous ID. This can't be undone.",
   "deleteAction": "Delete",
   "deleteDone": "Your data was deleted.",
-  "deleteFailed": "Couldn't delete your data. Check your internet connection and try again."
+  "deleteFailed": "Couldn't delete your data. Check your internet connection and try again.",
+  "svcCommuter": "Commuter",
+  "timetableSearchHint": "Search train, number or station"
 }

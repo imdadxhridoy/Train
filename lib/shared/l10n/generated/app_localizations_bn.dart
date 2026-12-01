@@ -289,7 +289,7 @@ class AppLocalizationsBn extends AppLocalizations {
 
   @override
   String get timetablePartialNotice =>
-      'আংশিক সময়সূচির নমুনা (সময়সূচি নং ৫৪ সূত্র, কার্যকর ১০-০৩-২০২৫)। কেবল প্রান্তিক স্টেশন ও সময় লেখা হয়েছে; এটি সম্পূর্ণ বা যাচাইকৃত সূচি নয়। ভ্রমণের আগে বাংলাদেশ রেলওয়ের সঙ্গে নিশ্চিত হোন।';
+      'বাংলাদেশ রেলওয়ের ওয়ার্কিং টাইম টেবিল নং ৫৪ (কার্যকর ১০ মার্চ ২০২৫) থেকে সব ট্রেন: শুরু ও শেষ স্টেশন, সময় ও সাপ্তাহিক ছুটি, সরকারি পিডিএফ থেকে নেওয়া। সময়সূচি বদলাতে পারে, তাই ভ্রমণের আগে বাংলাদেশ রেলওয়ের সঙ্গে নিশ্চিত হোন।';
 
   @override
   String offDay(String day) {
@@ -321,7 +321,8 @@ class AppLocalizationsBn extends AppLocalizations {
   String get svcOther => 'অন্যান্য';
 
   @override
-  String get verificationPartial => 'আংশিক অনুলিপি — যাচাইকৃত নয়';
+  String get verificationPartial =>
+      'সরকারি সময়সূচি থেকে — ভ্রমণের আগে যাচাই করুন';
 
   @override
   String get settingsTitle => 'সেটিংস';
@@ -576,4 +577,12 @@ class AppLocalizationsBn extends AppLocalizations {
   @override
   String get deleteFailed =>
       'তথ্য মোছা যায়নি। ইন্টারনেট সংযোগ দেখে আবার চেষ্টা করুন।';
+
+  @override
+  String get svcCommuter =>
+      'কমিউটার';
+
+  @override
+  String get timetableSearchHint =>
+      'ট্রেন, নম্বর বা স্টেশন খুঁজুন';
 }

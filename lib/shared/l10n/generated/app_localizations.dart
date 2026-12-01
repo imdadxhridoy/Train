@@ -848,6 +848,18 @@ abstract class AppLocalizations {
   /// **'Stations whose position lies within 250 m of the track. Derived from geometry, not from a timetable.'**
   String get routeStationsNote;
 
+  /// No description provided for @timetableSearchHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Search train, number or station'**
+  String get timetableSearchHint;
+
+  /// No description provided for @svcCommuter.
+  ///
+  /// In en, this message translates to:
+  /// **'Commuter'**
+  String get svcCommuter;
+
   /// No description provided for @estimateBadge.
   ///
   /// In en, this message translates to:

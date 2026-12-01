@@ -1,7 +1,7 @@
-/// One row of the (partial) published timetable.
+/// One row of the published timetable (Working Time Table No. 54).
 ///
-/// Only origin/destination, their times and the weekly off-day are known. No
-/// intermediate stops are available; never infer them from track geometry.
+/// Holds origin/destination, their times and the weekly off-day. Intermediate
+/// stops are not included yet; never infer them from track geometry.
 class TimetableEntry {
   const TimetableEntry({
     required this.trainNumber,
@@ -15,6 +15,8 @@ class TimetableEntry {
     required this.verificationStatus,
     required this.effectiveNote,
     this.nameBn,
+    this.originNameBn,
+    this.destinationNameBn,
     this.originKey,
     this.destinationKey,
   });
@@ -26,6 +28,8 @@ class TimetableEntry {
   final String serviceType;
   final String originName;
   final String destinationName;
+  final String? originNameBn;
+  final String? destinationNameBn;
 
   /// Local Bangladesh time, `HH:mm`.
   final String departureTime;
@@ -61,6 +65,8 @@ class TimetableEntry {
         serviceType: serviceType,
         originName: originName,
         destinationName: destinationName,
+        originNameBn: originNameBn,
+        destinationNameBn: destinationNameBn,
         departureTime: departureTime,
         arrivalTime: arrivalTime,
         weeklyOffDay: weeklyOffDay,

@@ -4,6 +4,7 @@ import 'package:material_ui/material_ui.dart';
 import '../../data/parsers/live_parser.dart';
 import '../../domain/entities/timetable.dart';
 import '../../domain/entities/train.dart';
+import '../../domain/usecases/timetable_search.dart';
 import '../../shared/l10n/generated/app_localizations.dart';
 import '../../shared/providers.dart';
 import '../../shared/theme/app_theme.dart';
@@ -253,10 +254,6 @@ class _TrainPicker extends ConsumerStatefulWidget {
 class _TrainPickerState extends ConsumerState<_TrainPicker> {
   String _q = '';
 
-  static final _bnDigits = RegExp('[০-৯]');
-  static String _ascii(String s) =>
-      s.replaceAllMapped(_bnDigits, (m) => '${m[0]!.codeUnitAt(0) - 0x09E6}');
-
   @override
   Widget build(BuildContext context) {
     final l = AppLocalizations.of(context);
@@ -264,15 +261,8 @@ class _TrainPickerState extends ConsumerState<_TrainPicker> {
     final fmt = Fmt(lang);
     final net = ref.watch(networkProvider);
     final entries = ref.watch(timetableProvider).value ?? const <TimetableEntry>[];
-    final q = _ascii(_q.trim()).toLowerCase();
-    final matches = [
-      for (final e in entries)
-        if (q.isEmpty ||
-            e.trainNumber.toLowerCase().contains(q) ||
-            e.nameEn.toLowerCase().contains(q) ||
-            (e.nameBn?.contains(_q.trim()) ?? false))
-          e
-    ];
+    final q = asciiDigits(_q.trim()).toLowerCase();
+    final matches = [for (final e in entries) if (timetableMatches(e, _q)) e];
     final typedNumber = q.replaceAll(' ', '');
     final offerNumber = LiveFeedSchema.isValidTrainNumber(typedNumber) &&
         RegExp(r'\d').hasMatch(typedNumber) &&

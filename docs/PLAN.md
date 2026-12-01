@@ -3,7 +3,8 @@
 > Status 1 Dec 2026: this repo already covers most of phases 1 and 3, using **Firebase** instead of Supabase.
 > Done: offline map, search, route finder, timetable seed, crowdsourced live sharing (Firebase),
 > trust filter (median + 3-min freshness + near-track check), scheduled estimate, delete my data, rename.
-> Next: compile and test on a phone, full timetable from Timetable No. 54 PDFs, icon, AdMob, release.
+> Done also: all 230 trains from Timetable No. 54 (endpoints, times, off days).
+> Next: compile and test on a phone, intermediate stops from the PDFs, icon, AdMob, release.
 
 ## Goal
 Original Bangladesh train tracker under Radon Shadow: accurate schedules, estimated position from the timetable, and crowdsourced live location. Publish on Google Play free with ads.

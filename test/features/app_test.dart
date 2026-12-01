@@ -104,9 +104,9 @@ void main() {
     await tapTab(t, 'Trains');
     await t.tap(find.text('Timetable'));
     await t.pumpAndSettle();
-    expect(find.textContaining('Partial timetable seed'), findsOneWidget);
-    expect(find.textContaining('Kapotaskh Express'), findsWidgets);
-    expect(find.text('Partial transcription — not verified'), findsWidgets);
+    expect(find.textContaining('Working Time Table No. 54'), findsOneWidget);
+    expect(find.textContaining('Dhaka Mail'), findsWidgets);
+    expect(find.text('From the official timetable — check before travel'), findsWidgets);
   });
 
   testWidgets('location: rationale shown first, denial handled gracefully', (t) async {

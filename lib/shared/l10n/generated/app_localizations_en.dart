@@ -290,7 +290,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get timetablePartialNotice =>
-      'Partial timetable seed (Timetable No. 54 reference, effective 2025-03-10). Only terminal stations and times were transcribed; it is not a complete or verified schedule. Confirm with Bangladesh Railway before travelling.';
+      'All trains from Bangladesh Railway Working Time Table No. 54 (effective 10 March 2025): start and end stations, times and weekly off days, copied from the official PDFs. Schedules change, so confirm with Bangladesh Railway before travelling.';
 
   @override
   String offDay(String day) {
@@ -322,7 +322,8 @@ class AppLocalizationsEn extends AppLocalizations {
   String get svcOther => 'Other';
 
   @override
-  String get verificationPartial => 'Partial transcription — not verified';
+  String get verificationPartial =>
+      'From the official timetable — check before travel';
 
   @override
   String get settingsTitle => 'Settings';
@@ -577,4 +578,12 @@ class AppLocalizationsEn extends AppLocalizations {
   @override
   String get deleteFailed =>
       'Couldn\'t delete your data. Check your internet connection and try again.';
+
+  @override
+  String get svcCommuter =>
+      'Commuter';
+
+  @override
+  String get timetableSearchHint =>
+      'Search train, number or station';
 }

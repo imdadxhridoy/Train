@@ -12,9 +12,11 @@ void main() {
 
   test('seed parses fully and keeps train numbers as strings', () {
     final r = parseTimetable(json, net);
-    expect(r.entries.length, 32);
+    expect(r.entries.length, greaterThanOrEqualTo(200));
     expect(r.issues, isEmpty);
-    expect(r.entries.every((e) => e.verificationStatus == 'official_source_partial_transcription'), isTrue);
+    expect(r.entries.every((e) => e.verificationStatus == 'official_pdf_transcription'), isTrue);
+    final numbers = r.entries.map((e) => e.trainNumber).toList();
+    expect(numbers.toSet().length, numbers.length, reason: 'train numbers are unique');
   });
 
   test('endpoints map to geometry keys incl. aliases; unknowns stay null', () {
@@ -23,18 +25,24 @@ void main() {
     expect(key('Dhaka'), 'dhaka');
     expect(key('Dhaka Cantt'), 'dhaka_cantonment');
     expect(key('Ishurdi'), 'ishwardi');
+    expect(key('Jamalpur'), 'jamalpur_town');
+    expect(key("Cox's Bazar"), 'cox_s_bazar');
+    expect(key('Dewanganj Bazar'), 'dewanganj_bazar');
     expect(key('Kolkata'), isNull);
     final mapped = r.entries.where((e) => e.canShowOnMap).length;
-    expect(mapped, greaterThan(15));
+    expect(mapped, greaterThan(200));
     expect(r.entries.where((e) => !e.canShowOnMap), isNotEmpty);
   });
 
   test('overnight arrival detected', () {
     final r = parseTimetable(json, net);
     final chittra = r.entries.firstWhere((e) => e.trainNumber == '764');
-    expect(chittra.departureTime, '19:00');
+    expect(chittra.departureTime, '19:30');
+    expect(chittra.arrivalTime, '04:40');
     expect(chittra.arrivesNextDay, isTrue);
     final kapotaksha = r.entries.firstWhere((e) => e.trainNumber == '715');
+    expect(kapotaksha.departureTime, '06:45');
+    expect(kapotaksha.weeklyOffDay, 'Friday');
     expect(kapotaksha.arrivesNextDay, isFalse);
   });
 

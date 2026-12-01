@@ -22,7 +22,7 @@ of pixel-for-pixel parity.
 | Bangla-first UI with Kalpurush font, English option, light/dark | ✅ |
 | Nearest station from user location | ✅ one-shot, after in-app rationale; no background tracking |
 | Demo trains + stale/offline/empty/error handling | ✅ labelled `DEMO` everywhere |
-| Partial timetable (32 rows from research archive) | ✅ labelled unverified |
+| Full train list from Timetable No. 54 (230 trains, both zones; endpoints, times, off days) | ✅ official PDF transcription, searchable |
 | Sound (horn, loop), network-settings channel, share | ✅ feature-flagged |
 | Live trains (crowdsourced: passengers share GPS via Firebase) | ✅ needs `firebase.json` defines, see docs/LIVE_TRACKING_SETUP.md |
 | Push notifications, home widget, ads | ❌ not implemented |
@@ -42,7 +42,7 @@ lib/
   shared/      providers (Riverpod), theme, l10n (ARB), formatters, config
 assets/rail/   the three supplied JSON files, untouched
 assets/curated/ small curated Bangla station-name supplement
-assets/timetable/ partial timetable seed + sources
+assets/timetable/ timetable (Timetable No. 54 transcription) + sources
 ```
 
 Static geometry (`RailNetwork`) is fully separate from train state (`TrainRepository`).
@@ -62,8 +62,10 @@ Static geometry (`RailNetwork`) is fully separate from train state (`TrainReposi
 * Some OSM segments are sparse (up to ~26 km between vertices) and some are long "chords" that skip stations
   (e.g. one 304 km segment from Airport to Chattogram). Routes therefore also list the stations lying within
   250 m of the track, derived from geometry (not from a timetable).
-* `timetable_seed.json` only has terminal stations; 3 endpoints (Goalondho, Vatiapara Ghat,
-  Kolkata) have no geometry key and are shown without a map route.
+* `timetable_seed.json` holds all 230 numbered trains of Working Time Table No. 54 (effective 2025-03-10),
+  terminal stations only (no intermediate stops yet). Endpoints without a geometry key (Kolkata,
+  New Jalpaiguri, Jhariajanjail, Biral, Mongla, Bhatiapara Ghat) are shown without a map route.
+  Unnumbered DEMU commuters, container and suspended trains are left out.
 
 ## Build & run
 

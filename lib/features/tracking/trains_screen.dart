@@ -4,6 +4,7 @@ import 'package:material_ui/material_ui.dart';
 import '../../data/repositories/mock_train_repository.dart';
 import '../../domain/entities/timetable.dart';
 import '../../domain/entities/train.dart';
+import '../../domain/usecases/timetable_search.dart';
 import '../../shared/l10n/generated/app_localizations.dart';
 import '../../shared/providers.dart';
 import '../../shared/theme/app_theme.dart';
@@ -191,11 +192,17 @@ class _TrackingTabState extends ConsumerState<_TrackingTab> {
 
 // ----------------------------------------------------------------- timetable
 
-class _TimetableTab extends ConsumerWidget {
+class _TimetableTab extends ConsumerStatefulWidget {
   const _TimetableTab();
+  @override
+  ConsumerState<_TimetableTab> createState() => _TimetableTabState();
+}
+
+class _TimetableTabState extends ConsumerState<_TimetableTab> {
+  String _q = '';
 
   @override
-  Widget build(BuildContext context, WidgetRef ref) {
+  Widget build(BuildContext context) {
     final l = AppLocalizations.of(context);
     final theme = Theme.of(context);
     final fmt = Fmt(ref.watch(languageProvider));
@@ -203,24 +210,53 @@ class _TimetableTab extends ConsumerWidget {
     return tt.when(
       loading: () => const Center(child: CircularProgressIndicator()),
       error: (e, _) => Center(child: Text(l.loadError)),
-      data: (entries) => ListView(padding: const EdgeInsets.all(16), children: [
-        Container(
-          padding: const EdgeInsets.all(12),
-          decoration: BoxDecoration(
-              color: theme.colorScheme.tertiaryContainer,
-              borderRadius: BorderRadius.circular(12)),
-          child: Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
-            Icon(Icons.info_outline, color: theme.colorScheme.onTertiaryContainer),
-            const SizedBox(width: 10),
-            Expanded(
-              child: Text(l.timetablePartialNotice,
-                  style: TextStyle(color: theme.colorScheme.onTertiaryContainer)),
-            ),
-          ]),
-        ),
-        const SizedBox(height: 8),
-        for (final e in entries) _TimetableCard(entry: e, fmt: fmt),
-      ]),
+      data: (entries) {
+        final shown = [for (final e in entries) if (timetableMatches(e, _q)) e];
+        const header = 2;
+        return ListView.builder(
+          padding: const EdgeInsets.all(16),
+          itemCount: header + (shown.isEmpty ? 1 : shown.length),
+          itemBuilder: (context, i) {
+            if (i == 0) {
+              return Container(
+                padding: const EdgeInsets.all(12),
+                decoration: BoxDecoration(
+                    color: theme.colorScheme.tertiaryContainer,
+                    borderRadius: BorderRadius.circular(12)),
+                child: Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                  Icon(Icons.info_outline, color: theme.colorScheme.onTertiaryContainer),
+                  const SizedBox(width: 10),
+                  Expanded(
+                    child: Text(l.timetablePartialNotice,
+                        style: TextStyle(color: theme.colorScheme.onTertiaryContainer)),
+                  ),
+                ]),
+              );
+            }
+            if (i == 1) {
+              return Padding(
+                padding: const EdgeInsets.symmetric(vertical: 8),
+                child: TextField(
+                  decoration: InputDecoration(
+                    prefixIcon: const Icon(Icons.search),
+                    hintText: l.timetableSearchHint,
+                    border: const OutlineInputBorder(),
+                    isDense: true,
+                  ),
+                  onChanged: (v) => setState(() => _q = v),
+                ),
+              );
+            }
+            if (shown.isEmpty) {
+              return Padding(
+                padding: const EdgeInsets.all(24),
+                child: Text(l.noResults(_q.trim()), textAlign: TextAlign.center),
+              );
+            }
+            return _TimetableCard(entry: shown[i - header], fmt: fmt);
+          },
+        );
+      },
     );
   }
 }
@@ -234,6 +270,7 @@ class _TimetableCard extends ConsumerWidget {
         'intercity' => l.svcIntercity,
         'mail_express' => l.svcMail,
         'international' => l.svcInternational,
+        'commuter' => l.svcCommuter,
         _ => l.svcOther,
       };
 
@@ -243,8 +280,10 @@ class _TimetableCard extends ConsumerWidget {
     final theme = Theme.of(context);
     final lang = ref.watch(languageProvider);
     final net = ref.watch(networkProvider);
-    String place(String name, String? key) =>
-        key != null ? (net.station(key)?.displayName(lang) ?? name) : name;
+    String place(String name, String? nameBn, String? key) {
+      final fallback = (lang == 'bn' && nameBn != null) ? nameBn : name;
+      return key != null ? (net.station(key)?.displayName(lang) ?? fallback) : fallback;
+    }
     final off = entry.weeklyOffDay;
     return Card(
       child: Padding(
@@ -259,10 +298,10 @@ class _TimetableCard extends ConsumerWidget {
           ]),
           const SizedBox(height: 6),
           Row(children: [
-            Expanded(child: Text(place(entry.originName, entry.originKey))),
+            Expanded(child: Text(place(entry.originName, entry.originNameBn, entry.originKey))),
             const Icon(Icons.arrow_forward, size: 16),
             Expanded(
-                child: Text(place(entry.destinationName, entry.destinationKey),
+                child: Text(place(entry.destinationName, entry.destinationNameBn, entry.destinationKey),
                     textAlign: TextAlign.end)),
           ]),
           const SizedBox(height: 4),
