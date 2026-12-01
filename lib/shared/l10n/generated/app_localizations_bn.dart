@@ -433,4 +433,93 @@ class AppLocalizationsBn extends AppLocalizations {
   @override
   String get routeStationsNote =>
       'যেসব স্টেশন রেলপথ থেকে ২৫০ মিটারের মধ্যে। জ্যামিতি থেকে নেওয়া, সময়সূচি থেকে নয়।';
+  @override
+  String get liveBadge =>
+      'লাইভ';
+
+  @override
+  String get liveSourceNote =>
+      'অবস্থানগুলো ট্রেনে থাকা যাত্রীরা নাম প্রকাশ না করে শেয়ার করেন, তাই কিছুটা আনুমানিক হতে পারে।';
+
+  @override
+  String get liveEmpty =>
+      'এই মুহূর্তে কেউ কোনো ট্রেনের লোকেশন শেয়ার করছেন না। আপনি ট্রেনে থাকলে নিজের লোকেশন শেয়ার করে অন্য যাত্রীদের সাহায্য করুন।';
+
+  @override
+  String liveReporters(String count) {
+    return '${count} জন যাত্রী শেয়ার করছেন';
+  }
+
+  @override
+  String liveSpeed(String speed) {
+    return '${speed} কিমি/ঘণ্টা';
+  }
+
+  @override
+  String liveNear(String station) {
+    return '${station} এর কাছে';
+  }
+
+  @override
+  String get liveDisconnected =>
+      'সংযোগ নেই — ইন্টারনেট সংযোগ দেখুন।';
+
+  @override
+  String trainNumberLabel(String number) {
+    return 'ট্রেন ${number}';
+  }
+
+  @override
+  String get shareOnTrain =>
+      'আমি ট্রেনে আছি — লোকেশন শেয়ার করুন';
+
+  @override
+  String get shareStop =>
+      'শেয়ার বন্ধ করুন';
+
+  @override
+  String sharingActive(String train) {
+    return '${train} এর জন্য আপনার লোকেশন শেয়ার হচ্ছে। অ্যাপটি খোলা রাখুন।';
+  }
+
+  @override
+  String get sharingWaitingFix =>
+      'আপনার লোকেশন নেওয়া হচ্ছে…';
+
+  @override
+  String get sharingOffTrack =>
+      'আপনি রেললাইনের কাছে আছেন বলে মনে হচ্ছে না, তাই লোকেশন শেয়ার হচ্ছে না।';
+
+  @override
+  String get sharingPermission =>
+      'অবস্থান শেয়ার করতে লোকেশন অনুমতি প্রয়োজন।';
+
+  @override
+  String get sharingError =>
+      'লোকেশন শেয়ার করা যায়নি। ইন্টারনেট সংযোগ দেখুন।';
+
+  @override
+  String get shareConsentTitle =>
+      'আপনার লোকেশন শেয়ার করবেন?';
+
+  @override
+  String get shareConsentBody =>
+      'অ্যাপ খোলা থাকা অবস্থায় কয়েক সেকেন্ড পরপর আপনার আনুমানিক লোকেশন নাম ছাড়া পাঠানো হবে, যাতে অন্যরা দেখতে পান ট্রেনটি কোথায়। শেয়ার বন্ধ করলে বা অ্যাপ বন্ধ করলে তা মুছে যায়। শুধু সত্যিই এই ট্রেনে থাকলে শেয়ার করুন।';
+
+  @override
+  String get shareConsentAgree =>
+      'শেয়ার করুন';
+
+  @override
+  String get pickTrainTitle =>
+      'আপনি কোন ট্রেনে আছেন?';
+
+  @override
+  String get pickTrainHint =>
+      'ট্রেনের নাম বা নম্বর';
+
+  @override
+  String useTrainNumber(String number) {
+    return 'ট্রেন নম্বর ${number} ব্যবহার করুন';
+  }
 }

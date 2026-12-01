@@ -5,9 +5,10 @@ A clean-room Flutter rebuild of an app of the same kind as the Play Store
 brief (`docs/REBUILD_SPEC.md`). It is **not** the original source and makes no claim
 of pixel-for-pixel parity.
 
-> **Live tracking is not implemented.** No live-train backend was supplied. The app
-> ships a clearly labelled **demo mode** with simulated trains. See
-> [`docs/MISSING_BACKEND.md`](docs/MISSING_BACKEND.md) for exactly what is needed.
+> **Live tracking is crowdsourced**: passengers on a train share their location
+> through Firebase, and everyone sees the combined position. It needs a Firebase
+> project; see [`docs/LIVE_TRACKING_SETUP.md`](docs/LIVE_TRACKING_SETUP.md). Without
+> one, the app shows "not connected" plus a clearly labelled **demo mode**.
 
 ## What works
 
@@ -23,7 +24,8 @@ of pixel-for-pixel parity.
 | Demo trains + stale/offline/empty/error handling | ✅ labelled `DEMO` everywhere |
 | Partial timetable (32 rows from research archive) | ✅ labelled unverified |
 | Sound (horn, loop), network-settings channel, share | ✅ feature-flagged |
-| Live trains, push notifications, home widget, ads, Firebase | ❌ not implemented (need owner inputs) |
+| Live trains (crowdsourced: passengers share GPS via Firebase) | ✅ needs `firebase.json` defines, see docs/LIVE_TRACKING_SETUP.md |
+| Push notifications, home widget, ads | ❌ not implemented |
 | "3D" perspective/tilt map | ❌ not implemented |
 | Online base-map tiles | ⚙️ optional, off unless you configure a provider |
 

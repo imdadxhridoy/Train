@@ -2,7 +2,7 @@ import 'geo.dart';
 
 /// Where train data comes from. The UI must always show this to the user.
 enum TrainDataSourceKind {
-  /// Real feed (requires owner-supplied backend; not available in this repo).
+  /// Real feed: positions reported by passengers on board (crowdsourced).
   live,
 
   /// Simulated positions produced locally. NEVER present as live.
@@ -26,6 +26,7 @@ class TrainPosition {
     this.originKey,
     this.destinationKey,
     this.progress,
+    this.reporterCount,
   });
 
   final String id;
@@ -41,6 +42,9 @@ class TrainPosition {
 
   /// 0..1 along the trip when known.
   final double? progress;
+
+  /// Live data only: how many passengers' reports were combined.
+  final int? reporterCount;
 }
 
 class TrainSnapshot {
@@ -94,6 +98,9 @@ enum Freshness { fresh, stale, unknown }
 /// Staleness policy for incoming data.
 class StalenessPolicy {
   const StalenessPolicy({this.staleAfter = const Duration(seconds: 15)});
+
+  /// Crowdsourced feed: passengers report every 10-30 s, so allow more slack.
+  static const live = StalenessPolicy(staleAfter: Duration(seconds: 60));
   final Duration staleAfter;
 
   Freshness evaluate(DateTime? lastUpdate, DateTime now) {

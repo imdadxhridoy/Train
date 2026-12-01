@@ -847,6 +847,132 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Stations whose position lies within 250 m of the track. Derived from geometry, not from a timetable.'**
   String get routeStationsNote;
+
+  /// No description provided for @liveBadge.
+  ///
+  /// In en, this message translates to:
+  /// **'LIVE'**
+  String get liveBadge;
+
+  /// No description provided for @liveSourceNote.
+  ///
+  /// In en, this message translates to:
+  /// **'Positions are shared anonymously by passengers on board and may be approximate.'**
+  String get liveSourceNote;
+
+  /// No description provided for @liveEmpty.
+  ///
+  /// In en, this message translates to:
+  /// **'Nobody is sharing a train's location right now. If you're on a train, share yours to help other passengers.'**
+  String get liveEmpty;
+
+  /// No description provided for @liveReporters.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} passenger(s) sharing'**
+  String liveReporters(String count);
+
+  /// No description provided for @liveSpeed.
+  ///
+  /// In en, this message translates to:
+  /// **'{speed} km/h'**
+  String liveSpeed(String speed);
+
+  /// No description provided for @liveNear.
+  ///
+  /// In en, this message translates to:
+  /// **'Near {station}'**
+  String liveNear(String station);
+
+  /// No description provided for @liveDisconnected.
+  ///
+  /// In en, this message translates to:
+  /// **'Not connected — check your internet connection.'**
+  String get liveDisconnected;
+
+  /// No description provided for @trainNumberLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Train {number}'**
+  String trainNumberLabel(String number);
+
+  /// No description provided for @shareOnTrain.
+  ///
+  /// In en, this message translates to:
+  /// **'I'm on a train — share my location'**
+  String get shareOnTrain;
+
+  /// No description provided for @shareStop.
+  ///
+  /// In en, this message translates to:
+  /// **'Stop sharing'**
+  String get shareStop;
+
+  /// No description provided for @sharingActive.
+  ///
+  /// In en, this message translates to:
+  /// **'Sharing your location for {train}. Keep this app open.'**
+  String sharingActive(String train);
+
+  /// No description provided for @sharingWaitingFix.
+  ///
+  /// In en, this message translates to:
+  /// **'Getting your location…'**
+  String get sharingWaitingFix;
+
+  /// No description provided for @sharingOffTrack.
+  ///
+  /// In en, this message translates to:
+  /// **'You don't seem to be near a railway line, so your location is not being shared.'**
+  String get sharingOffTrack;
+
+  /// No description provided for @sharingPermission.
+  ///
+  /// In en, this message translates to:
+  /// **'Location permission is needed to share your position.'**
+  String get sharingPermission;
+
+  /// No description provided for @sharingError.
+  ///
+  /// In en, this message translates to:
+  /// **'Could not share your location. Check your internet connection.'**
+  String get sharingError;
+
+  /// No description provided for @shareConsentTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Share your location?'**
+  String get shareConsentTitle;
+
+  /// No description provided for @shareConsentBody.
+  ///
+  /// In en, this message translates to:
+  /// **'While the app is open, your approximate location is sent anonymously every few seconds so other people can see where this train is. It is deleted when you stop sharing or close the app. Only share when you are actually on this train.'**
+  String get shareConsentBody;
+
+  /// No description provided for @shareConsentAgree.
+  ///
+  /// In en, this message translates to:
+  /// **'Share'**
+  String get shareConsentAgree;
+
+  /// No description provided for @pickTrainTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Which train are you on?'**
+  String get pickTrainTitle;
+
+  /// No description provided for @pickTrainHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Train name or number'**
+  String get pickTrainHint;
+
+  /// No description provided for @useTrainNumber.
+  ///
+  /// In en, this message translates to:
+  /// **'Use train number {number}'**
+  String useTrainNumber(String number);
 }
 
 class _AppLocalizationsDelegate

@@ -1,3 +1,6 @@
+> **Update (phase 6):** live tracking is now implemented as a crowdsourced Firebase
+> feed. See `docs/LIVE_TRACKING_SETUP.md`. The notes below describe the original gap.
+
 # Missing inputs for true live train tracking
 
 The supplied archives contain **static** data only. Nothing in them proves how the

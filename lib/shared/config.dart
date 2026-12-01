@@ -24,3 +24,28 @@ class FeatureFlags {
   static const homeWidget = false;
   static const ads = false;
 }
+
+/// Firebase project used for crowdsourced live tracking. Supplied at build time,
+/// e.g. `flutter run --dart-define-from-file=firebase.json` (see
+/// `docs/LIVE_TRACKING_SETUP.md`). These are client identifiers, not secrets:
+/// access is controlled by `database.rules.json`.
+class LiveConfig {
+  static const apiKey = String.fromEnvironment('FIREBASE_API_KEY');
+  static const appId = String.fromEnvironment('FIREBASE_APP_ID');
+  static const projectId = String.fromEnvironment('FIREBASE_PROJECT_ID');
+  static const senderId = String.fromEnvironment('FIREBASE_SENDER_ID');
+  static const databaseUrl = String.fromEnvironment('FIREBASE_DATABASE_URL');
+
+  static bool get configured =>
+      apiKey.isNotEmpty && appId.isNotEmpty && projectId.isNotEmpty && databaseUrl.isNotEmpty;
+
+  /// How often a sharing phone sends its position (the rules reject < 4 s).
+  static const shareInterval = Duration(seconds: 10);
+
+  /// Resend the last position this often even when the train is standing still.
+  static const shareHeartbeat = Duration(seconds: 30);
+
+  /// Sharing is refused when the phone is further than this from any track.
+  /// Generous because some OSM segments are sparse (straight "chords").
+  static const maxDistanceFromTrackMeters = 3000.0;
+}

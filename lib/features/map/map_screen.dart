@@ -184,9 +184,10 @@ class _MapScreenState extends ConsumerState<MapScreen> {
           const RouteLayer(),
           if (settings.showPlaces) PlacesLayer(onTap: _openPlace),
           StationLayer(onTap: (s) => _openStation(s.key)),
-          if (demo)
-            DemoTrainLayer(
-              badge: l.demoBadge,
+          if (demo || ref.watch(liveEnabledProvider))
+            TrainLayer(
+              demoBadge: l.demoBadge,
+              liveBadge: l.liveBadge,
               onTap: (t) => showTrainSheet(context, t),
             ),
           const UserLocationLayer(),

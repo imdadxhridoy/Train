@@ -1,6 +1,7 @@
 import 'package:geolocator/geolocator.dart';
 
 import '../domain/entities/geo.dart';
+import '../domain/repositories/location_share_repository.dart';
 
 sealed class LocationOutcome {
   const LocationOutcome();
@@ -27,10 +28,16 @@ class LocationFailed extends LocationOutcome {
   const LocationFailed();
 }
 
-/// One-shot, user-initiated location. Never subscribes to updates, never runs
-/// in the background and never stores the result.
+/// User-initiated location. [getCurrentLocation] is one-shot; [watchFixes] is
+/// used only while the user is actively sharing a train's position, in the
+/// foreground. Nothing runs in the background and nothing is stored locally.
 abstract interface class LocationService {
   Future<LocationOutcome> getCurrentLocation();
+
+  /// Continuous foreground fixes. Call [getCurrentLocation] first so the
+  /// permission flow has run.
+  Stream<LocationFix> watchFixes();
+
   Future<void> openAppSettings();
 }
 
@@ -62,6 +69,20 @@ class GeolocatorLocationService implements LocationService {
       return const LocationFailed();
     }
   }
+
+  @override
+  Stream<LocationFix> watchFixes() => Geolocator.getPositionStream(
+        locationSettings: const LocationSettings(
+          accuracy: LocationAccuracy.high,
+          distanceFilter: 10,
+        ),
+      ).map((p) => LocationFix(
+            position: GeoPoint(p.latitude, p.longitude),
+            timestamp: p.timestamp,
+            speedKmh: p.speed >= 0 ? p.speed * 3.6 : null,
+            headingDegrees: p.heading >= 0 ? p.heading : null,
+            accuracyMeters: p.accuracy >= 0 ? p.accuracy : null,
+          ));
 
   @override
   Future<void> openAppSettings() async {

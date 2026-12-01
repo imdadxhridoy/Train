@@ -344,24 +344,34 @@ class _HaloText extends StatelessWidget {
   }
 }
 
-/// Simulated trains. Every marker carries a DEMO badge.
-class DemoTrainLayer extends ConsumerWidget {
-  const DemoTrainLayer({super.key, required this.onTap, required this.badge});
+/// Train markers: simulated (DEMO badge) or crowdsourced live (LIVE badge).
+class TrainLayer extends ConsumerWidget {
+  const TrainLayer({
+    super.key,
+    required this.onTap,
+    required this.demoBadge,
+    required this.liveBadge,
+  });
   final void Function(TrainPosition) onTap;
-  final String badge;
+  final String demoBadge;
+  final String liveBadge;
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final snap = ref.watch(trainSnapshotProvider).value;
-    if (snap == null || snap.source != TrainDataSourceKind.demo) {
+    if (snap == null ||
+        (snap.source != TrainDataSourceKind.demo && snap.source != TrainDataSourceKind.live)) {
       return const SizedBox.shrink();
     }
     final palette = MapPalette.of(context);
+    final live = snap.source == TrainDataSourceKind.live;
+    final color = live ? palette.live : palette.demo;
+    final badge = live ? liveBadge : demoBadge;
     return MarkerLayer(markers: [
       for (final t in snap.trains)
         Marker(
           point: toLatLng(t.position),
-          width: 84,
+          width: 96,
           height: 56,
           child: GestureDetector(
             behavior: HitTestBehavior.opaque,
@@ -371,7 +381,7 @@ class DemoTrainLayer extends ConsumerWidget {
                 width: 30,
                 height: 30,
                 decoration: BoxDecoration(
-                    color: palette.demo,
+                    color: color,
                     shape: BoxShape.circle,
                     border: Border.all(color: Colors.white, width: 2)),
                 child: const Icon(Icons.train, size: 17, color: Colors.white),
@@ -379,9 +389,11 @@ class DemoTrainLayer extends ConsumerWidget {
               Container(
                 margin: const EdgeInsets.only(top: 2),
                 padding: const EdgeInsets.symmetric(horizontal: 5, vertical: 1),
-                decoration: BoxDecoration(
-                    color: palette.demo, borderRadius: BorderRadius.circular(6)),
-                child: Text('$badge · ${t.label}',
+                decoration:
+                    BoxDecoration(color: color, borderRadius: BorderRadius.circular(6)),
+                child: Text('$badge · ${live ? t.id : t.label}',
+                    maxLines: 1,
+                    overflow: TextOverflow.ellipsis,
                     style: const TextStyle(
                         color: Colors.white, fontSize: 9, fontWeight: FontWeight.w700)),
               ),

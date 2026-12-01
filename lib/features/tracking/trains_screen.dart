@@ -8,6 +8,7 @@ import '../../shared/l10n/generated/app_localizations.dart';
 import '../../shared/providers.dart';
 import '../../shared/theme/app_theme.dart';
 import '../../shared/utils/formatters.dart';
+import 'live_view.dart';
 import 'train_sheet.dart';
 
 class TrainsScreen extends StatelessWidget {
@@ -60,6 +61,10 @@ class _TrackingTabState extends ConsumerState<_TrackingTab> {
     final l = AppLocalizations.of(context);
     final theme = Theme.of(context);
     final demo = ref.watch(demoEnabledProvider);
+
+    if (!demo && ref.watch(liveEnabledProvider)) {
+      return LiveTrackingView(onStartDemo: () => _setDemo(true));
+    }
 
     if (!demo) {
       return ListView(padding: const EdgeInsets.all(24), children: [

@@ -8,6 +8,8 @@ import 'package:shared_preferences/shared_preferences.dart';
 import '../data/datasources/rail_asset_source.dart';
 import '../data/parsers/timetable_parser.dart';
 import '../data/repositories/asset_rail_repository.dart';
+import '../data/repositories/crowd_train_repository.dart';
+import '../data/repositories/firebase_live.dart';
 import '../data/repositories/mock_train_repository.dart';
 import '../data/repositories/unconfigured_train_repository.dart';
 import '../domain/entities/geo.dart';
@@ -15,8 +17,10 @@ import '../domain/entities/rail_network.dart';
 import '../domain/entities/rail_route.dart';
 import '../domain/entities/timetable.dart';
 import '../domain/entities/train.dart';
+import '../domain/repositories/location_share_repository.dart';
 import '../domain/repositories/rail_repository.dart';
 import '../domain/repositories/train_repository.dart';
+import '../domain/usecases/crowd_aggregator.dart';
 import '../domain/usecases/route_finder.dart';
 import '../domain/usecases/search_index.dart';
 import '../services/audio_service.dart';
@@ -195,12 +199,37 @@ final userLocationProvider =
 final demoEnabledProvider =
     Provider<bool>((ref) => ref.watch(settingsProvider.select((s) => s.demoEnabled)));
 
-/// Chooses the repository. Real live data would be wired here once supplied.
+/// Firebase backend for live tracking; null when not configured (and in tests).
+/// Overridden in `main()` after `FirebaseBackend.init()`.
+final liveBackendProvider = Provider<FirebaseBackend?>((ref) => null);
+
+/// True when crowdsourced live tracking is available in this build.
+final liveEnabledProvider =
+    Provider<bool>((ref) => ref.watch(liveBackendProvider) != null);
+
+final locationShareRepositoryProvider = Provider<LocationShareRepository?>(
+    (ref) => ref.watch(liveBackendProvider)?.shareRepository());
+
+/// Human labels for live train numbers, from the bundled timetable.
+TrainLabel _labelFor(Ref ref, String number) {
+  final entries = ref.read(timetableProvider).value ?? const <TimetableEntry>[];
+  final e = entries.where((e) => e.trainNumber == number).firstOrNull;
+  if (e == null) return TrainLabel(label: number);
+  final lang = ref.read(languageProvider);
+  final name = (lang == 'bn' && e.nameBn != null) ? e.nameBn! : e.nameEn;
+  return TrainLabel(
+      label: '$number · $name', originKey: e.originKey, destinationKey: e.destinationKey);
+}
+
+/// Chooses the repository: demo (opt-in) > live (if configured) > none.
 final trainRepositoryProvider = Provider<TrainRepository>((ref) {
   final demo = ref.watch(demoEnabledProvider);
+  final backend = ref.watch(liveBackendProvider);
   final TrainRepository repo = demo
       ? MockTrainRepository(ref.watch(networkProvider))
-      : const UnconfiguredTrainRepository();
+      : backend != null
+          ? CrowdTrainRepository(backend.feed(), labelFor: (n) => _labelFor(ref, n))
+          : const UnconfiguredTrainRepository();
   ref.onDispose(repo.dispose);
   return repo;
 });
@@ -211,8 +240,10 @@ final trainSnapshotProvider = StreamProvider<TrainSnapshot>(
 final serviceStatusProvider = FutureProvider<ServiceStatus>(
     (ref) => ref.watch(trainRepositoryProvider).getServiceStatus());
 
-final stalenessPolicyProvider =
-    Provider<StalenessPolicy>((ref) => const StalenessPolicy());
+final stalenessPolicyProvider = Provider<StalenessPolicy>((ref) =>
+    ref.watch(trainRepositoryProvider).sourceKind == TrainDataSourceKind.live
+        ? StalenessPolicy.live
+        : const StalenessPolicy());
 
 /// Ticks every second so staleness is re-evaluated even without new data.
 final clockProvider = StreamProvider<DateTime>(

@@ -434,4 +434,93 @@ class AppLocalizationsEn extends AppLocalizations {
   @override
   String get routeStationsNote =>
       'Stations whose position lies within 250 m of the track. Derived from geometry, not from a timetable.';
+  @override
+  String get liveBadge =>
+      'LIVE';
+
+  @override
+  String get liveSourceNote =>
+      'Positions are shared anonymously by passengers on board and may be approximate.';
+
+  @override
+  String get liveEmpty =>
+      'Nobody is sharing a train\'s location right now. If you\'re on a train, share yours to help other passengers.';
+
+  @override
+  String liveReporters(String count) {
+    return '${count} passenger(s) sharing';
+  }
+
+  @override
+  String liveSpeed(String speed) {
+    return '${speed} km/h';
+  }
+
+  @override
+  String liveNear(String station) {
+    return 'Near ${station}';
+  }
+
+  @override
+  String get liveDisconnected =>
+      'Not connected — check your internet connection.';
+
+  @override
+  String trainNumberLabel(String number) {
+    return 'Train ${number}';
+  }
+
+  @override
+  String get shareOnTrain =>
+      'I\'m on a train — share my location';
+
+  @override
+  String get shareStop =>
+      'Stop sharing';
+
+  @override
+  String sharingActive(String train) {
+    return 'Sharing your location for ${train}. Keep this app open.';
+  }
+
+  @override
+  String get sharingWaitingFix =>
+      'Getting your location…';
+
+  @override
+  String get sharingOffTrack =>
+      'You don\'t seem to be near a railway line, so your location is not being shared.';
+
+  @override
+  String get sharingPermission =>
+      'Location permission is needed to share your position.';
+
+  @override
+  String get sharingError =>
+      'Could not share your location. Check your internet connection.';
+
+  @override
+  String get shareConsentTitle =>
+      'Share your location?';
+
+  @override
+  String get shareConsentBody =>
+      'While the app is open, your approximate location is sent anonymously every few seconds so other people can see where this train is. It is deleted when you stop sharing or close the app. Only share when you are actually on this train.';
+
+  @override
+  String get shareConsentAgree =>
+      'Share';
+
+  @override
+  String get pickTrainTitle =>
+      'Which train are you on?';
+
+  @override
+  String get pickTrainHint =>
+      'Train name or number';
+
+  @override
+  String useTrainNumber(String number) {
+    return 'Use train number ${number}';
+  }
 }

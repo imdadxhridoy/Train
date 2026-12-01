@@ -6,7 +6,11 @@ Upload this zip to a new session/repo, unzip at the repo root, then ask Claude C
 ## State
 - Phases 1-5 complete: offline vector rail map, Bangla/English search, route finder, station details,
   overlays, labelled DEMO trains behind `TrainRepository`, partial timetable seed, tests (53), Android release build config.
-- Live tracking NOT implemented (no backend supplied) - see docs/MISSING_BACKEND.md.
+- Phase 6 (Dec 2026): crowdsourced live tracking via Firebase (anonymous auth + Realtime Database).
+  Passengers share their GPS for the train they are on; others see one combined marker per train.
+  Setup: docs/LIVE_TRACKING_SETUP.md. Without `--dart-define-from-file=firebase.json` the app behaves as before.
+  NOTE: phase 6 was written without a Flutter SDK available, so it has not been compiled or tested yet.
+  First run `flutter pub get && flutter analyze && flutter test` and fix anything reported.
 - Toolchain used: Flutter 3.50.1 (Dart 3.14, uses `package:material_ui`), Android SDK 36, JDK 17, Gradle 9.5 / AGP 9.3.1.
 - Build: `flutter build apk --release` (debug-signed unless android/key.properties exists).
 
@@ -16,7 +20,7 @@ Upload this zip to a new session/repo, unzip at the repo root, then ask Claude C
 - `flutter gen-l10n` regenerates lib/shared/l10n/generated (ARB sources in lib/shared/l10n).
 
 ## Next steps (priority)
-1. Choose live data source (Firebase/API + schema) -> implement a `TrainRepository` and return it from `trainRepositoryProvider`.
+1. Create the Firebase project (docs/LIVE_TRACKING_SETUP.md), then `flutter analyze && flutter test` and test live sharing with 2 phones.
 2. Replace app icon (original branding), confirm licences for font/sounds.
 3. Set final applicationId (`-PappId=`), create release keystore (android/key.properties), build .aab.
 4. Test on real devices (Bangla shaping, permissions, offline).

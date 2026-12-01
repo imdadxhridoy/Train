@@ -1,3 +1,5 @@
+import 'dart:math' as math;
+
 import 'geo.dart';
 import 'rail_entities.dart';
 
@@ -68,6 +70,18 @@ class RailNetwork {
         ? list
         : list.where((n) => n.distanceMeters <= maxMeters).toList();
     return filtered.take(limit).toList(growable: false);
+  }
+
+  /// Distance in metres from [point] to the nearest track segment or station.
+  double distanceToTrackMeters(GeoPoint point) {
+    var best = double.infinity;
+    for (final s in segments) {
+      best = math.min(best, distanceToPolylineMeters(point, s.points));
+    }
+    for (final st in stations.values) {
+      best = math.min(best, haversineMeters(point, st.position));
+    }
+    return best;
   }
 
   /// Bridges whose midpoint lies within [meters] of [point].

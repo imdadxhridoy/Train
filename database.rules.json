@@ -1,0 +1,23 @@
+{
+  "rules": {
+    ".read": false,
+    ".write": false,
+    "live": {
+      ".read": "auth != null",
+      "$train": {
+        ".validate": "$train.matches(/^t_[0-9A-Za-z]{1,8}$/)",
+        "$uid": {
+          ".write": "auth != null && auth.uid === $uid && $train.matches(/^t_[0-9A-Za-z]{1,8}$/) && (!newData.exists() || !data.exists() || newData.child('ts').val() >= data.child('ts').val() + 4000)",
+          ".validate": "newData.hasChildren(['lat', 'lng', 'ts'])",
+          "lat": { ".validate": "newData.isNumber() && newData.val() >= 20.4 && newData.val() <= 26.9" },
+          "lng": { ".validate": "newData.isNumber() && newData.val() >= 87.8 && newData.val() <= 92.9" },
+          "spd": { ".validate": "newData.isNumber() && newData.val() >= 0 && newData.val() <= 200" },
+          "hdg": { ".validate": "newData.isNumber() && newData.val() >= 0 && newData.val() <= 360" },
+          "acc": { ".validate": "newData.isNumber() && newData.val() >= 0 && newData.val() <= 5000" },
+          "ts": { ".validate": "newData.val() === now" },
+          "$other": { ".validate": false }
+        }
+      }
+    }
+  }
+}

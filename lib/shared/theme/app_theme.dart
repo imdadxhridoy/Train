@@ -15,10 +15,14 @@ class MapPalette {
     required this.labelHalo,
     required this.demo,
     required this.bridge,
+    required this.live,
   });
 
   final Color land, road, railCasing, railCore, route, stationFill, stationStroke;
   final Color label, labelHalo, demo, bridge;
+
+  /// Crowdsourced live trains.
+  final Color live;
 
   static const light = MapPalette(
     land: Color(0xFFF1EFE7),
@@ -32,6 +36,7 @@ class MapPalette {
     labelHalo: Color(0xE6FFFFFF),
     demo: Color(0xFF7B1FA2),
     bridge: Color(0xFF1565C0),
+    live: Color(0xFFC62828),
   );
 
   static const dark = MapPalette(
@@ -46,6 +51,7 @@ class MapPalette {
     labelHalo: Color(0xCC16201C),
     demo: Color(0xFFCE93D8),
     bridge: Color(0xFF64B5F6),
+    live: Color(0xFFEF5350),
   );
 
   static MapPalette of(BuildContext context) =>

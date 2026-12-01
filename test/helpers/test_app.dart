@@ -1,9 +1,11 @@
+import 'dart:async';
 import 'dart:io';
 
 import 'package:bd_train_tracker/app.dart';
 import 'package:bd_train_tracker/data/datasources/rail_asset_source.dart';
 import 'package:bd_train_tracker/data/repositories/asset_rail_repository.dart';
 import 'package:bd_train_tracker/domain/entities/geo.dart';
+import 'package:bd_train_tracker/domain/repositories/location_share_repository.dart';
 import 'package:bd_train_tracker/services/audio_service.dart';
 import 'package:bd_train_tracker/services/location_service.dart';
 import 'package:bd_train_tracker/services/platform_settings_service.dart';
@@ -30,6 +32,11 @@ class FakeLocation implements LocationService {
     calls++;
     return outcome;
   }
+
+  final fixes = StreamController<LocationFix>.broadcast();
+
+  @override
+  Stream<LocationFix> watchFixes() => fixes.stream;
 
   @override
   Future<void> openAppSettings() async {}
