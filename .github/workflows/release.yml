@@ -56,6 +56,9 @@ jobs:
             echo "keyAlias=$KEY_ALIAS"
             echo "keyPassword=$KEY_PASSWORD"
           } > android/key.properties
+          # Fail early if the password/alias secrets don't open the keystore.
+          keytool -list -keystore android/upload.jks -storepass "$KEYSTORE_PASSWORD" -alias "$KEY_ALIAS" > /dev/null \
+            || { echo "::error::Keystore password or alias secret is wrong."; exit 1; }
       - name: Write firebase.json (optional)
         env:
           FIREBASE_JSON: ${{ secrets.FIREBASE_JSON }}
@@ -74,11 +77,42 @@ jobs:
           --build-name=${{ inputs.build_name }}
           --build-number=${{ inputs.build_number }}
           $DEFINES
+      - name: Build release APK (signed, for sideloading)
+        run: >
+          flutter build apk --release
+          --build-name=${{ inputs.build_name }}
+          --build-number=${{ inputs.build_number }}
+          $DEFINES
+      - name: Build debug APK
+        run: flutter build apk --debug $DEFINES
+      - name: Verify release signature is the upload key
+        env:
+          KEYSTORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
+          KEY_ALIAS: ${{ secrets.KEY_ALIAS }}
+        run: |
+          want=$(keytool -list -v -keystore android/upload.jks -storepass "$KEYSTORE_PASSWORD" -alias "$KEY_ALIAS" | grep 'SHA256:' | head -1 | awk '{print $2}' | tr -d ':' | tr 'A-F' 'a-f')
+          got=$(keytool -printcert -jarfile build/app/outputs/flutter-apk/app-release.apk | grep 'SHA256:' | head -1 | awk '{print $2}' | tr -d ':' | tr 'A-F' 'a-f')
+          echo "upload key: $want"; echo "release apk: $got"
+          [ -n "$want" ] && [ "$want" = "$got" ] || { echo "::error::Release APK is not signed with the upload key."; exit 1; }
+          mkdir -p out
+          cp build/app/outputs/bundle/release/app-release.aab out/railradar-${{ inputs.build_name }}-${{ inputs.build_number }}.aab
+          cp build/app/outputs/flutter-apk/app-release.apk out/railradar-${{ inputs.build_name }}-release.apk
+          cp build/app/outputs/flutter-apk/app-debug.apk out/railradar-${{ inputs.build_name }}-debug.apk
       - name: Remove secrets from workspace
         if: always()
         run: rm -f android/upload.jks android/key.properties firebase.json
       - uses: actions/upload-artifact@v4
         with:
           name: railradar-${{ inputs.build_name }}-${{ inputs.build_number }}-aab
-          path: build/app/outputs/bundle/release/app-release.aab
+          path: out/*.aab
+          retention-days: 30
+      - uses: actions/upload-artifact@v4
+        with:
+          name: railradar-${{ inputs.build_name }}-release-apk
+          path: out/*-release.apk
+          retention-days: 30
+      - uses: actions/upload-artifact@v4
+        with:
+          name: railradar-${{ inputs.build_name }}-debug-apk
+          path: out/*-debug.apk
           retention-days: 30
