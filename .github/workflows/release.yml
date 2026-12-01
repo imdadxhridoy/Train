@@ -59,16 +59,13 @@ jobs:
           # Fail early if the password/alias secrets don't open the keystore.
           keytool -list -keystore android/upload.jks -storepass "$KEYSTORE_PASSWORD" -alias "$KEY_ALIAS" > /dev/null \
             || { echo "::error::Keystore password or alias secret is wrong."; exit 1; }
-      - name: Write firebase.json (optional)
+      - name: Write firebase.json
         env:
           FIREBASE_JSON: ${{ secrets.FIREBASE_JSON }}
         run: |
-          if [ -n "$FIREBASE_JSON" ]; then
-            printf '%s' "$FIREBASE_JSON" > firebase.json
-            echo "DEFINES=--dart-define-from-file=firebase.json" >> "$GITHUB_ENV"
-          else
-            echo "::warning::FIREBASE_JSON not set: live sharing will be off in this build."
-          fi
+          # Release builds must have live tracking: fail if the config is unusable.
+          python3 tool/ci/firebase_config.py firebase.json
+          echo "DEFINES=--dart-define-from-file=firebase.json" >> "$GITHUB_ENV"
       - run: flutter pub get
       - run: flutter test
       - name: Build app bundle

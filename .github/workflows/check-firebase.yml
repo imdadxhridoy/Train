@@ -1,37 +1,12 @@
 name: Check Firebase secret
-# Prints only key names and shapes, never the values.
+# Prints only key names and checks, never the values.
 on: workflow_dispatch
 jobs:
   check:
     runs-on: ubuntu-latest
     steps:
+      - uses: actions/checkout@v4
       - name: Validate FIREBASE_JSON
         env:
           FIREBASE_JSON: ${{ secrets.FIREBASE_JSON }}
-        run: |
-          python3 - <<'PY'
-          import json, os, re
-          raw = os.environ.get('FIREBASE_JSON', '')
-          print('length:', len(raw))
-          try:
-              d = json.loads(raw)
-          except Exception as e:
-              print('NOT VALID JSON:', type(e).__name__, str(e)[:80]); raise SystemExit(1)
-          print('top-level keys:', sorted(d.keys()))
-          if 'project_info' in d or 'client' in d:
-              print('LOOKS LIKE google-services.json, not firebase.json')
-          need = ['FIREBASE_API_KEY','FIREBASE_APP_ID','FIREBASE_PROJECT_ID','FIREBASE_SENDER_ID','FIREBASE_DATABASE_URL']
-          ok = True
-          for k in need:
-              v = str(d.get(k, ''))
-              shape = {
-                'FIREBASE_API_KEY': v.startswith('AIza'),
-                'FIREBASE_APP_ID': bool(re.match(r'^1:\d+:android:[0-9a-f]+$', v)),
-                'FIREBASE_PROJECT_ID': bool(re.match(r'^[a-z0-9-]+$', v)),
-                'FIREBASE_SENDER_ID': v.isdigit(),
-                'FIREBASE_DATABASE_URL': v.startswith('https://') and ('firebaseio.com' in v or 'firebasedatabase.app' in v),
-              }[k]
-              print(f'{k}: present={bool(v)} shape_ok={shape}')
-              ok = ok and bool(v) and shape
-          raise SystemExit(0 if ok else 1)
-          PY
+        run: python3 tool/ci/firebase_config.py /tmp/firebase.json

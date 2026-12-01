@@ -31,8 +31,7 @@ jobs:
           FIREBASE_JSON: ${{ secrets.FIREBASE_JSON }}
         run: |
           # With the FIREBASE_JSON repo secret set, the test APK has live tracking on.
-          if [ -n "$FIREBASE_JSON" ]; then
-            printf '%s' "$FIREBASE_JSON" > firebase.json
+          if [ -n "$FIREBASE_JSON" ] && python3 tool/ci/firebase_config.py firebase.json; then
             flutter build apk --debug --dart-define-from-file=firebase.json
             rm -f firebase.json
           else
