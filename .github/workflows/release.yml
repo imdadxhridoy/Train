@@ -91,9 +91,11 @@ jobs:
           KEY_ALIAS: ${{ secrets.KEY_ALIAS }}
         run: |
           want=$(keytool -list -v -keystore android/upload.jks -storepass "$KEYSTORE_PASSWORD" -alias "$KEY_ALIAS" | grep 'SHA256:' | head -1 | awk '{print $2}' | tr -d ':' | tr 'A-F' 'a-f')
-          got=$(keytool -printcert -jarfile build/app/outputs/flutter-apk/app-release.apk | grep 'SHA256:' | head -1 | awk '{print $2}' | tr -d ':' | tr 'A-F' 'a-f')
-          echo "upload key: $want"; echo "release apk: $got"
-          [ -n "$want" ] && [ "$want" = "$got" ] || { echo "::error::Release APK is not signed with the upload key."; exit 1; }
+          apksigner=$(ls -d "$ANDROID_HOME"/build-tools/*/ | sort -V | tail -1)apksigner
+          got=$("$apksigner" verify --print-certs build/app/outputs/flutter-apk/app-release.apk | grep -m1 'SHA-256 digest' | awk '{print $NF}')
+          aab=$(keytool -printcert -jarfile build/app/outputs/bundle/release/app-release.aab | grep 'SHA256:' | head -1 | awk '{print $2}' | tr -d ':' | tr 'A-F' 'a-f')
+          echo "upload key:  $want"; echo "release apk: $got"; echo "release aab: $aab"
+          [ -n "$want" ] && [ "$want" = "$got" ] && [ "$want" = "$aab" ] || { echo "::error::Release build is not signed with the upload key."; exit 1; }
           mkdir -p out
           cp build/app/outputs/bundle/release/app-release.aab out/railradar-${{ inputs.build_name }}-${{ inputs.build_number }}.aab
           cp build/app/outputs/flutter-apk/app-release.apk out/railradar-${{ inputs.build_name }}-release.apk
