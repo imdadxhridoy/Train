@@ -586,4 +586,9 @@ class AppLocalizationsEn extends AppLocalizations {
   @override
   String get timetableSearchHint =>
       'Search train, number or station';
+
+  @override
+  String timetableStops(String count) {
+    return 'Stops (${count})';
+  }
 }

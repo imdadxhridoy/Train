@@ -848,6 +848,12 @@ abstract class AppLocalizations {
   /// **'Stations whose position lies within 250 m of the track. Derived from geometry, not from a timetable.'**
   String get routeStationsNote;
 
+  /// No description provided for @timetableStops.
+  ///
+  /// In en, this message translates to:
+  /// **'Stops ({count})'**
+  String timetableStops(String count);
+
   /// No description provided for @timetableSearchHint.
   ///
   /// In en, this message translates to:

@@ -42,6 +42,16 @@ for lst, st, zone in groups:
           source_document=f'Bangladesh Railway Working Time Table No. 54, {zone} zone (official PDF)',
           verification_status='official_pdf_transcription', confidence='high' if zone=='western' else 'medium',
           notes=note))
+import os
+_here = os.path.dirname(os.path.abspath(__file__))
+STOPS = {}
+for f in ('stops_western.json', 'stops_eastern.json'):
+    fp = os.path.join(_here, f)
+    if os.path.exists(fp): STOPS.update(json.load(open(fp)))
+for r in rows:
+    st = STOPS.get(r['train_number'])
+    r['stops'] = st if st else None
+    r.pop('intermediate_stops', None)
 rows.sort(key=lambda r:(int(r['train_number'])))
 json.dump(rows, open(f'{repo}/assets/timetable/timetable_seed.json','w'), ensure_ascii=False, indent=2)
 print(len(rows), 'rows; unresolved:', sorted(unresolved)); print(len(keys),'keys')

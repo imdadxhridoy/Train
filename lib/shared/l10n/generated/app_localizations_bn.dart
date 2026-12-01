@@ -585,4 +585,9 @@ class AppLocalizationsBn extends AppLocalizations {
   @override
   String get timetableSearchHint =>
       'ট্রেন, নম্বর বা স্টেশন খুঁজুন';
+
+  @override
+  String timetableStops(String count) {
+    return 'বিরতি (${count})';
+  }
 }

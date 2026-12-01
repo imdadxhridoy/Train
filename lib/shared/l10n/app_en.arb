@@ -364,5 +364,13 @@
   "deleteDone": "Your data was deleted.",
   "deleteFailed": "Couldn't delete your data. Check your internet connection and try again.",
   "svcCommuter": "Commuter",
-  "timetableSearchHint": "Search train, number or station"
+  "timetableSearchHint": "Search train, number or station",
+  "timetableStops": "Stops ({count})",
+  "@timetableStops": {
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  }
 }

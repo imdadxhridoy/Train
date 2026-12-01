@@ -1,7 +1,17 @@
+/// A scheduled halt. [stationKey] is a rail-geometry key; times are `HH:mm`
+/// Bangladesh time (arrival is null at the origin, departure at the end).
+class TimetableStop {
+  const TimetableStop({required this.stationKey, this.arrival, this.departure});
+  final String stationKey;
+  final String? arrival;
+  final String? departure;
+}
+
 /// One row of the published timetable (Working Time Table No. 54).
 ///
-/// Holds origin/destination, their times and the weekly off-day. Intermediate
-/// stops are not included yet; never infer them from track geometry.
+/// Holds origin/destination, their times and the weekly off-day, plus the
+/// abridged list of [stops] where the official PDF prints them (empty
+/// otherwise; never infer stops from track geometry).
 class TimetableEntry {
   const TimetableEntry({
     required this.trainNumber,
@@ -19,6 +29,7 @@ class TimetableEntry {
     this.destinationNameBn,
     this.originKey,
     this.destinationKey,
+    this.stops = const [],
   });
 
   /// String on purpose: some services use non-numeric identifiers.
@@ -43,6 +54,9 @@ class TimetableEntry {
   /// Rail-geometry keys when the endpoint exists in the bundled network.
   final String? originKey;
   final String? destinationKey;
+
+  /// Ordered halts from origin to destination, or empty when unknown.
+  final List<TimetableStop> stops;
 
   bool get canShowOnMap => originKey != null && destinationKey != null;
 
@@ -74,5 +88,6 @@ class TimetableEntry {
         effectiveNote: effectiveNote,
         originKey: origin,
         destinationKey: destination,
+        stops: stops,
       );
 }

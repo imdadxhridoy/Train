@@ -330,6 +330,32 @@ class _TimetableCard extends ConsumerWidget {
             style: theme.textTheme.bodySmall,
           ),
           Text(l.verificationPartial, style: theme.textTheme.bodySmall?.copyWith(color: theme.colorScheme.tertiary)),
+          if (entry.stops.isNotEmpty)
+            ExpansionTile(
+              tilePadding: EdgeInsets.zero,
+              childrenPadding: const EdgeInsets.only(bottom: 8),
+              title: Text(l.timetableStops(fmt.digits('${entry.stops.length}')),
+                  style: theme.textTheme.bodyMedium),
+              children: [
+                for (final st in entry.stops)
+                  Padding(
+                    padding: const EdgeInsets.symmetric(vertical: 2),
+                    child: Row(children: [
+                      Expanded(
+                        child: Text(net.station(st.stationKey)?.displayName(lang) ?? st.stationKey,
+                            style: theme.textTheme.bodySmall),
+                      ),
+                      Text(
+                        [
+                          if (st.arrival != null) fmt.hhmm(st.arrival!),
+                          if (st.departure != null && st.departure != st.arrival) fmt.hhmm(st.departure!),
+                        ].join(' – '),
+                        style: theme.textTheme.bodySmall,
+                      ),
+                    ]),
+                  ),
+              ],
+            ),
           const SizedBox(height: 6),
           if (entry.canShowOnMap)
             TextButton.icon(

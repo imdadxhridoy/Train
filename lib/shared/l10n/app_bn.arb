@@ -159,5 +159,6 @@
   "deleteDone": "আপনার তথ্য মুছে ফেলা হয়েছে।",
   "deleteFailed": "তথ্য মোছা যায়নি। ইন্টারনেট সংযোগ দেখে আবার চেষ্টা করুন।",
   "svcCommuter": "কমিউটার",
-  "timetableSearchHint": "ট্রেন, নম্বর বা স্টেশন খুঁজুন"
+  "timetableSearchHint": "ট্রেন, নম্বর বা স্টেশন খুঁজুন",
+  "timetableStops": "বিরতি ({count})"
 }

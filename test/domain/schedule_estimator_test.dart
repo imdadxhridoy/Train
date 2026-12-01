@@ -1,3 +1,4 @@
+import 'package:bd_train_tracker/domain/entities/geo.dart';
 import 'package:bd_train_tracker/domain/entities/timetable.dart';
 import 'package:bd_train_tracker/domain/usecases/route_finder.dart';
 import 'package:bd_train_tracker/domain/usecases/schedule_estimator.dart';
@@ -9,6 +10,7 @@ TimetableEntry _entry({
   String dep = '07:00',
   String arr = '13:00',
   String? off,
+  List<TimetableStop> stops = const [],
 }) =>
     TimetableEntry(
       trainNumber: '701',
@@ -23,6 +25,7 @@ TimetableEntry _entry({
       effectiveNote: 'test',
       originKey: 'dhaka',
       destinationKey: 'chattogram',
+      stops: stops,
     );
 
 /// Bangladesh local wall-clock time (UTC+6) as an absolute instant.
@@ -61,5 +64,42 @@ void main() {
     final list = est.estimate(_bd(2026, 12, 2, 2, 0));
     expect(list, hasLength(1));
     expect(list.single.progress, closeTo(0.5, 0.01));
+  });
+
+  group('with intermediate stops', () {
+    final stops = [
+      const TimetableStop(stationKey: 'dhaka', departure: '07:00'),
+      const TimetableStop(stationKey: 'bhairab', arrival: '09:00', departure: '09:20'),
+      const TimetableStop(stationKey: 'chattogram', arrival: '13:00'),
+    ];
+    final bhairab = realBundle().network.station('bhairab')!.position;
+
+    test('waits at a halt between arrival and departure', () {
+      final est = ScheduleEstimator([_entry(stops: stops)], finder);
+      final p = est.estimate(_bd(2026, 12, 1, 9, 10)).single;
+      expect(haversineMeters(p.position, bhairab), lessThan(2000));
+      expect(p.speedKmh, 0);
+      expect(p.progress, closeTo(130 / 360, 0.01));
+    });
+
+    test('moves between halts and reaches the halt on time', () {
+      final est = ScheduleEstimator([_entry(stops: stops)], finder);
+      final before = est.estimate(_bd(2026, 12, 1, 8, 0)).single;
+      expect(haversineMeters(before.position, bhairab), greaterThan(5000));
+      expect(before.speedKmh, greaterThan(0));
+      final at = est.estimate(_bd(2026, 12, 1, 8, 59)).single;
+      expect(haversineMeters(at.position, bhairab), lessThan(5000));
+    });
+
+    test('bad stop times fall back to the direct plan', () {
+      final bad = [
+        stops.first,
+        const TimetableStop(stationKey: 'bhairab', arrival: '06:00', departure: '06:10'),
+        stops.last,
+      ];
+      final est = ScheduleEstimator([_entry(stops: bad)], finder);
+      final p = est.estimate(_bd(2026, 12, 1, 10, 0)).single;
+      expect(p.progress, closeTo(0.5, 0.01));
+    });
   });
 }

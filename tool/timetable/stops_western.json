@@ -1,0 +1,5215 @@
+{
+"705": [
+{
+"station": "dhaka",
+"arr": null,
+"dep": "10:15"
+},
+{
+"station": "airport",
+"arr": "10:38",
+"dep": "10:43"
+},
+{
+"station": "joydebpur",
+"arr": "11:06",
+"dep": "11:09"
+},
+{
+"station": "tangail",
+"arr": "12:03",
+"dep": "12:05"
+},
+{
+"station": "ibrahimabad",
+"arr": "12:25",
+"dep": "12:27"
+},
+{
+"station": "sh_m_monsur_ali",
+"arr": "12:43",
+"dep": "12:45"
+},
+{
+"station": "ullapara",
+"arr": "13:01",
+"dep": "13:04"
+},
+{
+"station": "ishwardi_bypass",
+"arr": "14:09",
+"dep": "14:11"
+},
+{
+"station": "natore",
+"arr": "14:53",
+"dep": "14:57"
+},
+{
+"station": "santahar",
+"arr": "16:00",
+"dep": "16:05"
+},
+{
+"station": "akkelpur",
+"arr": "16:25",
+"dep": "16:27"
+},
+{
+"station": "joypurhat",
+"arr": "16:50",
+"dep": "16:53"
+},
+{
+"station": "panchbibi",
+"arr": "17:12",
+"dep": "17:14"
+},
+{
+"station": "birampur",
+"arr": "17:34",
+"dep": "17:37"
+},
+{
+"station": "fulbari",
+"arr": "17:48",
+"dep": "17:51"
+},
+{
+"station": "parbatipur",
+"arr": "18:15",
+"dep": "18:25"
+},
+{
+"station": "chirirbandar",
+"arr": "18:40",
+"dep": "18:42"
+},
+{
+"station": "dinajpur",
+"arr": "19:00",
+"dep": "19:05"
+},
+{
+"station": "setabganj",
+"arr": "19:35",
+"dep": "19:37"
+},
+{
+"station": "pirganj",
+"arr": "19:51",
+"dep": "19:53"
+},
+{
+"station": "thakurgaon_road",
+"arr": "20:15",
+"dep": "20:18"
+},
+{
+"station": "ruhea",
+"arr": "20:33",
+"dep": "20:35"
+},
+{
+"station": "kismat",
+"arr": "20:42",
+"dep": "20:44"
+},
+{
+"station": "panchagarh",
+"arr": "21:00",
+"dep": null
+}
+],
+"706": [
+{
+"station": "panchagarh",
+"arr": null,
+"dep": "21:10"
+},
+{
+"station": "kismat",
+"arr": "21:25",
+"dep": "21:27"
+},
+{
+"station": "ruhea",
+"arr": "21:34",
+"dep": "21:36"
+},
+{
+"station": "thakurgaon_road",
+"arr": "21:51",
+"dep": "21:54"
+},
+{
+"station": "pirganj",
+"arr": "22:16",
+"dep": "22:18"
+},
+{
+"station": "setabganj",
+"arr": "22:32",
+"dep": "22:34"
+},
+{
+"station": "dinajpur",
+"arr": "23:05",
+"dep": "23:13"
+},
+{
+"station": "chirirbandar",
+"arr": "23:30",
+"dep": "23:32"
+},
+{
+"station": "parbatipur",
+"arr": "23:50",
+"dep": "23:55"
+},
+{
+"station": "fulbari",
+"arr": "00:28",
+"dep": "00:31"
+},
+{
+"station": "birampur",
+"arr": "00:42",
+"dep": "00:45"
+},
+{
+"station": "panchbibi",
+"arr": "01:05",
+"dep": "01:07"
+},
+{
+"station": "joypurhat",
+"arr": "01:18",
+"dep": "01:21"
+},
+{
+"station": "akkelpur",
+"arr": "01:35",
+"dep": "01:37"
+},
+{
+"station": "santahar",
+"arr": "01:55",
+"dep": "02:00"
+},
+{
+"station": "natore",
+"arr": "02:41",
+"dep": "02:44"
+},
+{
+"station": "ullapara",
+"arr": "04:12",
+"dep": "04:15"
+},
+{
+"station": "ibrahimabad",
+"arr": "04:50",
+"dep": "04:52"
+},
+{
+"station": "tangail",
+"arr": "05:12",
+"dep": "05:14"
+},
+{
+"station": "joydebpur",
+"arr": "06:18",
+"dep": "06:21"
+},
+{
+"station": "airport",
+"arr": "06:47",
+"dep": "06:50"
+},
+{
+"station": "dhaka",
+"arr": "07:20",
+"dep": null
+}
+],
+"713": [
+{
+"station": "santahar",
+"arr": null,
+"dep": "09:25"
+},
+{
+"station": "bogura",
+"arr": "10:09",
+"dep": "10:19"
+},
+{
+"station": "sonatola",
+"arr": "10:51",
+"dep": "10:53"
+},
+{
+"station": "mahimaganj",
+"arr": "11:03",
+"dep": "11:05"
+},
+{
+"station": "bonarpara",
+"arr": "11:15",
+"dep": "11:20"
+},
+{
+"station": "gaibandha",
+"arr": "11:59",
+"dep": "12:04"
+},
+{
+"station": "bamondanga",
+"arr": "12:33",
+"dep": "12:35"
+},
+{
+"station": "pirgacha",
+"arr": "12:53",
+"dep": "12:55"
+},
+{
+"station": "kaunia",
+"arr": "13:12",
+"dep": "13:15"
+},
+{
+"station": "teesta",
+"arr": "13:22",
+"dep": "13:24"
+},
+{
+"station": "lalmonirhat",
+"arr": "13:40",
+"dep": "13:50"
+},
+{
+"station": "aditmari",
+"arr": "14:05",
+"dep": "14:07"
+},
+{
+"station": "kankina",
+"arr": "14:25",
+"dep": "14:27"
+},
+{
+"station": "tushbhandar",
+"arr": "14:34",
+"dep": "14:36"
+},
+{
+"station": "hatibandha",
+"arr": "15:02",
+"dep": "15:04"
+},
+{
+"station": "barkhata",
+"arr": "15:16",
+"dep": "15:18"
+},
+{
+"station": "baura",
+"arr": "15:27",
+"dep": "15:29"
+},
+{
+"station": "patgram",
+"arr": "15:44",
+"dep": "15:47"
+},
+{
+"station": "burimari",
+"arr": "16:00",
+"dep": null
+}
+],
+"714": [
+{
+"station": "burimari",
+"arr": null,
+"dep": "16:20"
+},
+{
+"station": "patgram",
+"arr": "16:33",
+"dep": "16:36"
+},
+{
+"station": "baura",
+"arr": "16:51",
+"dep": "16:53"
+},
+{
+"station": "barkhata",
+"arr": "17:02",
+"dep": "17:04"
+},
+{
+"station": "hatibandha",
+"arr": "17:16",
+"dep": "17:19"
+},
+{
+"station": "tushbhandar",
+"arr": "17:43",
+"dep": "17:45"
+},
+{
+"station": "kankina",
+"arr": "17:52",
+"dep": "17:54"
+},
+{
+"station": "aditmari",
+"arr": "18:08",
+"dep": "18:10"
+},
+{
+"station": "lalmonirhat",
+"arr": "18:25",
+"dep": "18:45"
+},
+{
+"station": "teesta",
+"arr": "19:01",
+"dep": "19:03"
+},
+{
+"station": "kaunia",
+"arr": "19:10",
+"dep": "19:13"
+},
+{
+"station": "pirgacha",
+"arr": "19:28",
+"dep": "19:31"
+},
+{
+"station": "bamondanga",
+"arr": "19:48",
+"dep": "19:50"
+},
+{
+"station": "gaibandha",
+"arr": "20:20",
+"dep": "20:23"
+},
+{
+"station": "bonarpara",
+"arr": "20:45",
+"dep": "20:50"
+},
+{
+"station": "mahimaganj",
+"arr": "21:00",
+"dep": "21:02"
+},
+{
+"station": "sonatola",
+"arr": "21:11",
+"dep": "21:13"
+},
+{
+"station": "bogura",
+"arr": "21:45",
+"dep": "21:50"
+},
+{
+"station": "santahar",
+"arr": "22:40",
+"dep": null
+}
+],
+"715": [
+{
+"station": "khulna",
+"arr": null,
+"dep": "06:45"
+},
+{
+"station": "noapara",
+"arr": "07:18",
+"dep": "07:20"
+},
+{
+"station": "jashore",
+"arr": "07:48",
+"dep": "07:51"
+},
+{
+"station": "mubarakganj",
+"arr": "08:18",
+"dep": "08:20"
+},
+{
+"station": "kotchandpur",
+"arr": "08:31",
+"dep": "08:33"
+},
+{
+"station": "safdarpur",
+"arr": "08:42",
+"dep": "08:44"
+},
+{
+"station": "darshana_halt",
+"arr": "09:02",
+"dep": "09:05"
+},
+{
+"station": "chuadanga",
+"arr": "09:24",
+"dep": "09:27"
+},
+{
+"station": "alamdanga",
+"arr": "09:42",
+"dep": "09:44"
+},
+{
+"station": "poradah",
+"arr": "10:00",
+"dep": "10:03"
+},
+{
+"station": "mirpur",
+"arr": "10:13",
+"dep": "10:15"
+},
+{
+"station": "bheramara",
+"arr": "10:25",
+"dep": "10:27"
+},
+{
+"station": "paksey",
+"arr": "10:39",
+"dep": "10:41"
+},
+{
+"station": "ishwardi",
+"arr": "10:50",
+"dep": "11:10"
+},
+{
+"station": "azim_nagar",
+"arr": "11:22",
+"dep": "11:24"
+},
+{
+"station": "rajshahi",
+"arr": "12:20",
+"dep": null
+}
+],
+"716": [
+{
+"station": "rajshahi",
+"arr": null,
+"dep": "14:30"
+},
+{
+"station": "azim_nagar",
+"arr": "15:16",
+"dep": "15:18"
+},
+{
+"station": "ishwardi",
+"arr": "15:30",
+"dep": "15:45"
+},
+{
+"station": "paksey",
+"arr": "15:55",
+"dep": "15:57"
+},
+{
+"station": "bheramara",
+"arr": "16:09",
+"dep": "16:12"
+},
+{
+"station": "mirpur",
+"arr": "16:22",
+"dep": "16:24"
+},
+{
+"station": "poradah",
+"arr": "16:34",
+"dep": "16:37"
+},
+{
+"station": "alamdanga",
+"arr": "16:53",
+"dep": "16:55"
+},
+{
+"station": "chuadanga",
+"arr": "17:11",
+"dep": "17:14"
+},
+{
+"station": "darshana_halt",
+"arr": "17:34",
+"dep": "17:37"
+},
+{
+"station": "safdarpur",
+"arr": "17:55",
+"dep": "17:58"
+},
+{
+"station": "kotchandpur",
+"arr": "18:14",
+"dep": "18:16"
+},
+{
+"station": "mubarakganj",
+"arr": "18:28",
+"dep": "18:30"
+},
+{
+"station": "jashore",
+"arr": "19:05",
+"dep": "19:10"
+},
+{
+"station": "noapara",
+"arr": "19:38",
+"dep": "19:41"
+},
+{
+"station": "khulna",
+"arr": "20:25",
+"dep": null
+}
+],
+"725": [
+{
+"station": "khulna",
+"arr": null,
+"dep": "21:45"
+},
+{
+"station": "daulatpur",
+"arr": "21:57",
+"dep": "21:59"
+},
+{
+"station": "noapara",
+"arr": "22:22",
+"dep": "22:25"
+},
+{
+"station": "jashore",
+"arr": "22:53",
+"dep": "22:57"
+},
+{
+"station": "mubarakganj",
+"arr": "23:24",
+"dep": "23:26"
+},
+{
+"station": "kotchandpur",
+"arr": "23:38",
+"dep": "23:40"
+},
+{
+"station": "chuadanga",
+"arr": "00:21",
+"dep": "00:24"
+},
+{
+"station": "alamdanga",
+"arr": "00:40",
+"dep": "00:42"
+},
+{
+"station": "poradah",
+"arr": "00:58",
+"dep": "01:00"
+},
+{
+"station": "kushtia_court",
+"arr": "01:12",
+"dep": "01:15"
+},
+{
+"station": "pangsha",
+"arr": "01:51",
+"dep": "01:53"
+},
+{
+"station": "rajbari",
+"arr": "02:30",
+"dep": "02:40"
+},
+{
+"station": "faridpur",
+"arr": "03:12",
+"dep": "03:15"
+},
+{
+"station": "bhanga",
+"arr": "03:45",
+"dep": "03:47"
+},
+{
+"station": "dhaka",
+"arr": "05:10",
+"dep": null
+}
+],
+"726": [
+{
+"station": "dhaka",
+"arr": null,
+"dep": "08:00"
+},
+{
+"station": "bhanga",
+"arr": "09:07",
+"dep": "09:09"
+},
+{
+"station": "faridpur",
+"arr": "09:39",
+"dep": "09:42"
+},
+{
+"station": "rajbari",
+"arr": "10:15",
+"dep": "10:25"
+},
+{
+"station": "pangsha",
+"arr": "10:59",
+"dep": "11:01"
+},
+{
+"station": "kushtia_court",
+"arr": "11:35",
+"dep": "11:38"
+},
+{
+"station": "poradah",
+"arr": "11:50",
+"dep": "11:53"
+},
+{
+"station": "alamdanga",
+"arr": "12:09",
+"dep": "12:11"
+},
+{
+"station": "chuadanga",
+"arr": "12:27",
+"dep": "12:30"
+},
+{
+"station": "darshana_halt",
+"arr": "12:50",
+"dep": "12:53"
+},
+{
+"station": "kotchandpur",
+"arr": "13:16",
+"dep": "13:18"
+},
+{
+"station": "mubarakganj",
+"arr": "13:30",
+"dep": "13:33"
+},
+{
+"station": "jashore",
+"arr": "14:04",
+"dep": "14:08"
+},
+{
+"station": "noapara",
+"arr": "14:41",
+"dep": "14:44"
+},
+{
+"station": "daulatpur",
+"arr": "15:08",
+"dep": "15:10"
+},
+{
+"station": "khulna",
+"arr": "15:40",
+"dep": null
+}
+],
+"727": [
+{
+"station": "khulna",
+"arr": null,
+"dep": "07:15"
+},
+{
+"station": "noapara",
+"arr": "07:48",
+"dep": "07:51"
+},
+{
+"station": "jashore",
+"arr": "08:19",
+"dep": "08:23"
+},
+{
+"station": "mubarakganj",
+"arr": "08:50",
+"dep": "08:52"
+},
+{
+"station": "kotchandpur",
+"arr": "09:03",
+"dep": "09:05"
+},
+{
+"station": "darshana_halt",
+"arr": "09:41",
+"dep": "09:44"
+},
+{
+"station": "chuadanga",
+"arr": "10:03",
+"dep": "10:06"
+},
+{
+"station": "alamdanga",
+"arr": "10:21",
+"dep": "10:23"
+},
+{
+"station": "poradah",
+"arr": "10:39",
+"dep": "10:42"
+},
+{
+"station": "bheramara",
+"arr": "10:59",
+"dep": "11:02"
+},
+{
+"station": "paksey",
+"arr": "11:14",
+"dep": "11:16"
+},
+{
+"station": "ishwardi",
+"arr": "11:25",
+"dep": "11:40"
+},
+{
+"station": "natore",
+"arr": "12:13",
+"dep": "12:16"
+},
+{
+"station": "ahsanganj",
+"arr": "12:57",
+"dep": "13:00"
+},
+{
+"station": "santahar",
+"arr": "13:25",
+"dep": "13:30"
+},
+{
+"station": "akkelpur",
+"arr": "13:50",
+"dep": "13:52"
+},
+{
+"station": "joypurhat",
+"arr": "14:05",
+"dep": "14:08"
+},
+{
+"station": "birampur",
+"arr": "14:36",
+"dep": "14:38"
+},
+{
+"station": "fulbari",
+"arr": "14:49",
+"dep": "14:51"
+},
+{
+"station": "parbatipur",
+"arr": "15:10",
+"dep": "15:20"
+},
+{
+"station": "saidpur",
+"arr": "15:37",
+"dep": "15:42"
+},
+{
+"station": "nilphamari",
+"arr": "16:05",
+"dep": "16:08"
+},
+{
+"station": "domar",
+"arr": "16:24",
+"dep": "16:27"
+},
+{
+"station": "chilahati",
+"arr": "17:00",
+"dep": null
+}
+],
+"728": [
+{
+"station": "chilahati",
+"arr": null,
+"dep": "08:30"
+},
+{
+"station": "domar",
+"arr": "08:48",
+"dep": "08:51"
+},
+{
+"station": "nilphamari",
+"arr": "09:07",
+"dep": "09:10"
+},
+{
+"station": "saidpur",
+"arr": "09:30",
+"dep": "09:35"
+},
+{
+"station": "parbatipur",
+"arr": "09:55",
+"dep": "10:15"
+},
+{
+"station": "fulbari",
+"arr": "10:36",
+"dep": "10:39"
+},
+{
+"station": "birampur",
+"arr": "10:50",
+"dep": "10:53"
+},
+{
+"station": "joypurhat",
+"arr": "11:22",
+"dep": "11:25"
+},
+{
+"station": "akkelpur",
+"arr": "11:39",
+"dep": "11:41"
+},
+{
+"station": "santahar",
+"arr": "12:00",
+"dep": "12:05"
+},
+{
+"station": "ahsanganj",
+"arr": "12:28",
+"dep": "12:31"
+},
+{
+"station": "natore",
+"arr": "12:55",
+"dep": "13:00"
+},
+{
+"station": "ishwardi",
+"arr": "13:40",
+"dep": "14:00"
+},
+{
+"station": "paksey",
+"arr": "14:10",
+"dep": "14:12"
+},
+{
+"station": "bheramara",
+"arr": "14:24",
+"dep": "14:27"
+},
+{
+"station": "poradah",
+"arr": "14:44",
+"dep": "14:47"
+},
+{
+"station": "alamdanga",
+"arr": "15:02",
+"dep": "15:04"
+},
+{
+"station": "chuadanga",
+"arr": "15:20",
+"dep": "15:23"
+},
+{
+"station": "darshana_halt",
+"arr": "15:45",
+"dep": "15:48"
+},
+{
+"station": "kotchandpur",
+"arr": "16:14",
+"dep": "16:16"
+},
+{
+"station": "mubarakganj",
+"arr": "16:28",
+"dep": "16:30"
+},
+{
+"station": "jashore",
+"arr": "16:58",
+"dep": "17:08"
+},
+{
+"station": "noapara",
+"arr": "17:36",
+"dep": "17:39"
+},
+{
+"station": "khulna",
+"arr": "18:25",
+"dep": null
+}
+],
+"731": [
+{
+"station": "rajshahi",
+"arr": null,
+"dep": "15:00"
+},
+{
+"station": "abdulpur",
+"arr": "15:40",
+"dep": "16:00"
+},
+{
+"station": "natore",
+"arr": "16:17",
+"dep": "16:20"
+},
+{
+"station": "ahsanganj",
+"arr": "16:41",
+"dep": "16:44"
+},
+{
+"station": "santahar",
+"arr": "17:20",
+"dep": "17:30"
+},
+{
+"station": "akkelpur",
+"arr": "17:50",
+"dep": "17:52"
+},
+{
+"station": "joypurhat",
+"arr": "18:07",
+"dep": "18:10"
+},
+{
+"station": "panchbibi",
+"arr": "18:28",
+"dep": "18:30"
+},
+{
+"station": "birampur",
+"arr": "18:50",
+"dep": "18:53"
+},
+{
+"station": "fulbari",
+"arr": "19:04",
+"dep": "19:07"
+},
+{
+"station": "parbatipur",
+"arr": "19:25",
+"dep": "19:45"
+},
+{
+"station": "saidpur",
+"arr": "20:11",
+"dep": "20:14"
+},
+{
+"station": "nilphamari",
+"arr": "20:33",
+"dep": "20:36"
+},
+{
+"station": "domar",
+"arr": "20:58",
+"dep": "21:01"
+},
+{
+"station": "chilahati",
+"arr": "21:30",
+"dep": null
+}
+],
+"732": [
+{
+"station": "chilahati",
+"arr": null,
+"dep": "05:00"
+},
+{
+"station": "domar",
+"arr": "05:18",
+"dep": "05:21"
+},
+{
+"station": "nilphamari",
+"arr": "05:36",
+"dep": "05:39"
+},
+{
+"station": "saidpur",
+"arr": "06:04",
+"dep": "06:08"
+},
+{
+"station": "parbatipur",
+"arr": "06:25",
+"dep": "06:45"
+},
+{
+"station": "fulbari",
+"arr": "07:03",
+"dep": "07:06"
+},
+{
+"station": "birampur",
+"arr": "07:17",
+"dep": "07:20"
+},
+{
+"station": "hili",
+"arr": "07:33",
+"dep": "07:35"
+},
+{
+"station": "panchbibi",
+"arr": "07:45",
+"dep": "07:47"
+},
+{
+"station": "joypurhat",
+"arr": "07:58",
+"dep": "08:01"
+},
+{
+"station": "akkelpur",
+"arr": "08:15",
+"dep": "08:17"
+},
+{
+"station": "santahar",
+"arr": "08:40",
+"dep": "08:45"
+},
+{
+"station": "ahsanganj",
+"arr": "09:07",
+"dep": "09:10"
+},
+{
+"station": "natore",
+"arr": "09:32",
+"dep": "09:35"
+},
+{
+"station": "abdulpur",
+"arr": "09:55",
+"dep": "10:15"
+},
+{
+"station": "rajshahi",
+"arr": "11:10",
+"dep": null
+}
+],
+"733": [
+{
+"station": "rajshahi",
+"arr": null,
+"dep": "06:20"
+},
+{
+"station": "abdulpur",
+"arr": "07:00",
+"dep": "07:20"
+},
+{
+"station": "natore",
+"arr": "07:47",
+"dep": "07:51"
+},
+{
+"station": "madhnagar",
+"arr": "08:05",
+"dep": "08:07"
+},
+{
+"station": "ahsanganj",
+"arr": "08:16",
+"dep": "08:19"
+},
+{
+"station": "santahar",
+"arr": "08:45",
+"dep": "08:50"
+},
+{
+"station": "akkelpur",
+"arr": "09:10",
+"dep": "09:12"
+},
+{
+"station": "jamalganj",
+"arr": "09:20",
+"dep": "09:22"
+},
+{
+"station": "joypurhat",
+"arr": "09:30",
+"dep": "09:33"
+},
+{
+"station": "panchbibi",
+"arr": "09:44",
+"dep": "09:46"
+},
+{
+"station": "hili",
+"arr": "09:56",
+"dep": "09:58"
+},
+{
+"station": "birampur",
+"arr": "10:10",
+"dep": "10:13"
+},
+{
+"station": "fulbari",
+"arr": "10:31",
+"dep": "10:34"
+},
+{
+"station": "parbatipur",
+"arr": "11:10",
+"dep": "11:30"
+},
+{
+"station": "saidpur",
+"arr": "11:47",
+"dep": "11:52"
+},
+{
+"station": "nilphamari",
+"arr": "12:11",
+"dep": "12:14"
+},
+{
+"station": "domar",
+"arr": "12:30",
+"dep": "12:33"
+},
+{
+"station": "chilahati",
+"arr": "13:00",
+"dep": null
+}
+],
+"734": [
+{
+"station": "chilahati",
+"arr": null,
+"dep": "15:00"
+},
+{
+"station": "domar",
+"arr": "15:21",
+"dep": "15:24"
+},
+{
+"station": "nilphamari",
+"arr": "15:41",
+"dep": "15:44"
+},
+{
+"station": "saidpur",
+"arr": "16:15",
+"dep": "16:19"
+},
+{
+"station": "parbatipur",
+"arr": "16:35",
+"dep": "16:55"
+},
+{
+"station": "fulbari",
+"arr": "17:13",
+"dep": "17:16"
+},
+{
+"station": "birampur",
+"arr": "17:27",
+"dep": "17:30"
+},
+{
+"station": "panchbibi",
+"arr": "17:59",
+"dep": "18:01"
+},
+{
+"station": "joypurhat",
+"arr": "18:12",
+"dep": "18:15"
+},
+{
+"station": "jamalganj",
+"arr": "18:23",
+"dep": "18:25"
+},
+{
+"station": "akkelpur",
+"arr": "18:33",
+"dep": "18:35"
+},
+{
+"station": "santahar",
+"arr": "18:55",
+"dep": "19:00"
+},
+{
+"station": "ahsanganj",
+"arr": "19:22",
+"dep": "19:24"
+},
+{
+"station": "madhnagar",
+"arr": "19:33",
+"dep": "19:35"
+},
+{
+"station": "natore",
+"arr": "19:50",
+"dep": "19:53"
+},
+{
+"station": "abdulpur",
+"arr": "20:10",
+"dep": "20:30"
+},
+{
+"station": "rajshahi",
+"arr": "21:30",
+"dep": null
+}
+],
+"747": [
+{
+"station": "khulna",
+"arr": null,
+"dep": "21:15"
+},
+{
+"station": "daulatpur",
+"arr": "21:27",
+"dep": "21:29"
+},
+{
+"station": "noapara",
+"arr": "21:52",
+"dep": "21:55"
+},
+{
+"station": "jashore",
+"arr": "22:23",
+"dep": "22:27"
+},
+{
+"station": "mubarakganj",
+"arr": "22:54",
+"dep": "22:56"
+},
+{
+"station": "kotchandpur",
+"arr": "23:08",
+"dep": "23:10"
+},
+{
+"station": "darshana_halt",
+"arr": "23:35",
+"dep": "23:38"
+},
+{
+"station": "chuadanga",
+"arr": "23:57",
+"dep": "00:00"
+},
+{
+"station": "alamdanga",
+"arr": "00:16",
+"dep": "00:18"
+},
+{
+"station": "poradah",
+"arr": "00:34",
+"dep": "00:37"
+},
+{
+"station": "bheramara",
+"arr": "00:54",
+"dep": "00:57"
+},
+{
+"station": "ishwardi",
+"arr": "01:20",
+"dep": "01:30"
+},
+{
+"station": "natore",
+"arr": "02:05",
+"dep": "02:08"
+},
+{
+"station": "santahar",
+"arr": "03:05",
+"dep": "03:10"
+},
+{
+"station": "akkelpur",
+"arr": "03:30",
+"dep": "03:32"
+},
+{
+"station": "joypurhat",
+"arr": "03:46",
+"dep": "03:49"
+},
+{
+"station": "birampur",
+"arr": "04:17",
+"dep": "04:19"
+},
+{
+"station": "fulbari",
+"arr": "04:30",
+"dep": "04:32"
+},
+{
+"station": "parbatipur",
+"arr": "04:50",
+"dep": "05:00"
+},
+{
+"station": "saidpur",
+"arr": "05:17",
+"dep": "05:22"
+},
+{
+"station": "nilphamari",
+"arr": "05:41",
+"dep": "05:45"
+},
+{
+"station": "domar",
+"arr": "06:01",
+"dep": "06:23"
+},
+{
+"station": "chilahati",
+"arr": "06:45",
+"dep": null
+}
+],
+"748": [
+{
+"station": "chilahati",
+"arr": null,
+"dep": "18:30"
+},
+{
+"station": "domar",
+"arr": "18:48",
+"dep": "18:51"
+},
+{
+"station": "nilphamari",
+"arr": "19:07",
+"dep": "19:10"
+},
+{
+"station": "saidpur",
+"arr": "19:29",
+"dep": "19:34"
+},
+{
+"station": "parbatipur",
+"arr": "19:50",
+"dep": "20:10"
+},
+{
+"station": "fulbari",
+"arr": "20:28",
+"dep": "20:31"
+},
+{
+"station": "birampur",
+"arr": "20:42",
+"dep": "20:45"
+},
+{
+"station": "joypurhat",
+"arr": "21:14",
+"dep": "21:17"
+},
+{
+"station": "akkelpur",
+"arr": "21:31",
+"dep": "21:33"
+},
+{
+"station": "santahar",
+"arr": "21:55",
+"dep": "22:00"
+},
+{
+"station": "natore",
+"arr": "22:40",
+"dep": "22:43"
+},
+{
+"station": "ishwardi",
+"arr": "23:20",
+"dep": "23:40"
+},
+{
+"station": "bheramara",
+"arr": "00:00",
+"dep": "00:03"
+},
+{
+"station": "poradah",
+"arr": "00:21",
+"dep": "00:24"
+},
+{
+"station": "alamdanga",
+"arr": "00:40",
+"dep": "00:42"
+},
+{
+"station": "chuadanga",
+"arr": "01:00",
+"dep": "01:03"
+},
+{
+"station": "darshana_halt",
+"arr": "01:24",
+"dep": "01:26"
+},
+{
+"station": "kotchandpur",
+"arr": "01:50",
+"dep": "01:52"
+},
+{
+"station": "mubarakganj",
+"arr": "02:04",
+"dep": "02:06"
+},
+{
+"station": "jashore",
+"arr": "02:41",
+"dep": "02:45"
+},
+{
+"station": "noapara",
+"arr": "03:13",
+"dep": "03:16"
+},
+{
+"station": "daulatpur",
+"arr": "03:41",
+"dep": "03:43"
+},
+{
+"station": "khulna",
+"arr": "04:10",
+"dep": null
+}
+],
+"751": [
+{
+"station": "dhaka",
+"arr": null,
+"dep": "21:45"
+},
+{
+"station": "airport",
+"arr": "22:08",
+"dep": "22:13"
+},
+{
+"station": "joydebpur",
+"arr": "22:36",
+"dep": "22:38"
+},
+{
+"station": "tangail",
+"arr": "23:32",
+"dep": "23:34"
+},
+{
+"station": "ibrahimabad",
+"arr": "23:54",
+"dep": "23:56"
+},
+{
+"station": "sh_m_monsur_ali",
+"arr": "00:12",
+"dep": "00:14"
+},
+{
+"station": "ullapara",
+"arr": "00:31",
+"dep": "00:33"
+},
+{
+"station": "boral_bridge",
+"arr": "00:53",
+"dep": "00:55"
+},
+{
+"station": "azim_nagar",
+"arr": "02:07",
+"dep": "02:09"
+},
+{
+"station": "natore",
+"arr": "02:35",
+"dep": "02:38"
+},
+{
+"station": "santahar",
+"arr": "03:35",
+"dep": "03:40"
+},
+{
+"station": "bogura",
+"arr": "04:20",
+"dep": "04:23"
+},
+{
+"station": "sonatola",
+"arr": "04:53",
+"dep": "04:55"
+},
+{
+"station": "bonarpara",
+"arr": "05:11",
+"dep": "05:14"
+},
+{
+"station": "gaibandha",
+"arr": "05:37",
+"dep": "05:40"
+},
+{
+"station": "bamondanga",
+"arr": "06:09",
+"dep": "06:11"
+},
+{
+"station": "pirgacha",
+"arr": "06:29",
+"dep": "06:31"
+},
+{
+"station": "kaunia",
+"arr": "06:48",
+"dep": "06:51"
+},
+{
+"station": "teesta",
+"arr": "06:58",
+"dep": "07:00"
+},
+{
+"station": "lalmonirhat",
+"arr": "07:20",
+"dep": null
+}
+],
+"752": [
+{
+"station": "lalmonirhat",
+"arr": null,
+"dep": "09:50"
+},
+{
+"station": "teesta",
+"arr": "10:06",
+"dep": "10:08"
+},
+{
+"station": "kaunia",
+"arr": "10:15",
+"dep": "10:18"
+},
+{
+"station": "pirgacha",
+"arr": "10:34",
+"dep": "10:36"
+},
+{
+"station": "bamondanga",
+"arr": "10:52",
+"dep": "10:55"
+},
+{
+"station": "gaibandha",
+"arr": "11:24",
+"dep": "11:27"
+},
+{
+"station": "bonarpara",
+"arr": "11:49",
+"dep": "11:52"
+},
+{
+"station": "sonatola",
+"arr": "12:09",
+"dep": "12:11"
+},
+{
+"station": "bogura",
+"arr": "12:41",
+"dep": "12:44"
+},
+{
+"station": "santahar",
+"arr": "13:30",
+"dep": "13:35"
+},
+{
+"station": "natore",
+"arr": "14:18",
+"dep": "14:21"
+},
+{
+"station": "azim_nagar",
+"arr": "14:48",
+"dep": "14:50"
+},
+{
+"station": "boral_bridge",
+"arr": "15:37",
+"dep": "15:39"
+},
+{
+"station": "ullapara",
+"arr": "15:59",
+"dep": "16:03"
+},
+{
+"station": "sh_m_monsur_ali",
+"arr": "16:22",
+"dep": "16:25"
+},
+{
+"station": "ibrahimabad",
+"arr": "16:43",
+"dep": "16:50"
+},
+{
+"station": "tangail",
+"arr": "17:10",
+"dep": "17:18"
+},
+{
+"station": "joydebpur",
+"arr": "18:36",
+"dep": "18:40"
+},
+{
+"station": "airport",
+"arr": "19:07",
+"dep": "19:10"
+},
+{
+"station": "dhaka",
+"arr": "19:45",
+"dep": null
+}
+],
+"753": [
+{
+"station": "dhaka",
+"arr": null,
+"dep": "14:30"
+},
+{
+"station": "airport",
+"arr": "14:53",
+"dep": "14:58"
+},
+{
+"station": "joydebpur",
+"arr": "15:21",
+"dep": "15:24"
+},
+{
+"station": "mirzapur",
+"arr": "15:57",
+"dep": "15:59"
+},
+{
+"station": "tangail",
+"arr": "16:26",
+"dep": "16:28"
+},
+{
+"station": "ibrahimabad",
+"arr": "16:48",
+"dep": "16:50"
+},
+{
+"station": "sh_m_monsur_ali",
+"arr": "17:06",
+"dep": "17:09"
+},
+{
+"station": "jamtoil",
+"arr": "17:17",
+"dep": "17:19"
+},
+{
+"station": "ullapara",
+"arr": "17:31",
+"dep": "17:34"
+},
+{
+"station": "boral_bridge",
+"arr": "18:06",
+"dep": "18:09"
+},
+{
+"station": "chatmohar",
+"arr": "18:23",
+"dep": "18:28"
+},
+{
+"station": "ishwardi_bypass",
+"arr": "18:48",
+"dep": "18:51"
+},
+{
+"station": "abdulpur",
+"arr": "19:06",
+"dep": "19:09"
+},
+{
+"station": "rajshahi",
+"arr": "20:20",
+"dep": null
+}
+],
+"754": [
+{
+"station": "rajshahi",
+"arr": null,
+"dep": "07:40"
+},
+{
+"station": "abdulpur",
+"arr": "08:20",
+"dep": "08:22"
+},
+{
+"station": "ishwardi_bypass",
+"arr": "08:37",
+"dep": "08:39"
+},
+{
+"station": "chatmohar",
+"arr": "08:58",
+"dep": "09:01"
+},
+{
+"station": "boral_bridge",
+"arr": "09:14",
+"dep": "09:17"
+},
+{
+"station": "ullapara",
+"arr": "09:36",
+"dep": "09:39"
+},
+{
+"station": "jamtoil",
+"arr": "09:51",
+"dep": "09:53"
+},
+{
+"station": "sh_m_monsur_ali",
+"arr": "10:01",
+"dep": "10:04"
+},
+{
+"station": "ibrahimabad",
+"arr": "10:20",
+"dep": "10:22"
+},
+{
+"station": "tangail",
+"arr": "10:42",
+"dep": "10:44"
+},
+{
+"station": "mirzapur",
+"arr": "11:08",
+"dep": "11:10"
+},
+{
+"station": "joydebpur",
+"arr": "12:05",
+"dep": "12:08"
+},
+{
+"station": "airport",
+"arr": "12:34",
+"dep": "12:37"
+},
+{
+"station": "dhaka",
+"arr": "13:10",
+"dep": null
+}
+],
+"755": [
+{
+"station": "dhaka",
+"arr": null,
+"dep": "15:00"
+},
+{
+"station": "mawa",
+"arr": "15:36",
+"dep": "15:38"
+},
+{
+"station": "padma",
+"arr": "15:51",
+"dep": "15:53"
+},
+{
+"station": "shibchar",
+"arr": "16:03",
+"dep": "16:05"
+},
+{
+"station": "bhanga",
+"arr": "16:28",
+"dep": "16:30"
+},
+{
+"station": "talma",
+"arr": "16:46",
+"dep": "16:48"
+},
+{
+"station": "faridpur",
+"arr": "17:03",
+"dep": "17:06"
+},
+{
+"station": "amirabad",
+"arr": "17:18",
+"dep": "17:20"
+},
+{
+"station": "pachuria",
+"arr": "17:35",
+"dep": "17:37"
+},
+{
+"station": "rajbari",
+"arr": "17:45",
+"dep": "18:00"
+},
+{
+"station": "kalukhali",
+"arr": "18:23",
+"dep": "18:25"
+},
+{
+"station": "pangsha",
+"arr": "18:35",
+"dep": "18:37"
+},
+{
+"station": "khoksha",
+"arr": "18:51",
+"dep": "18:53"
+},
+{
+"station": "kushtia_court",
+"arr": "19:22",
+"dep": "19:25"
+},
+{
+"station": "poradah",
+"arr": "19:45",
+"dep": "20:10"
+},
+{
+"station": "mirpur",
+"arr": "20:20",
+"dep": "20:22"
+},
+{
+"station": "bheramara",
+"arr": "20:32",
+"dep": "20:35"
+},
+{
+"station": "paksey",
+"arr": "20:47",
+"dep": "20:49"
+},
+{
+"station": "ishwardi",
+"arr": "21:05",
+"dep": "21:25"
+},
+{
+"station": "rajshahi",
+"arr": "22:30",
+"dep": null
+}
+],
+"756": [
+{
+"station": "rajshahi",
+"arr": null,
+"dep": "06:40"
+},
+{
+"station": "ishwardi",
+"arr": "07:40",
+"dep": "08:00"
+},
+{
+"station": "paksey",
+"arr": "08:10",
+"dep": "08:12"
+},
+{
+"station": "bheramara",
+"arr": "08:24",
+"dep": "08:27"
+},
+{
+"station": "mirpur",
+"arr": "08:37",
+"dep": "08:39"
+},
+{
+"station": "poradah",
+"arr": "08:50",
+"dep": "09:10"
+},
+{
+"station": "kushtia_court",
+"arr": "09:22",
+"dep": "09:25"
+},
+{
+"station": "khoksha",
+"arr": "10:01",
+"dep": "10:03"
+},
+{
+"station": "pangsha",
+"arr": "10:18",
+"dep": "10:20"
+},
+{
+"station": "kalukhali",
+"arr": "10:29",
+"dep": "10:31"
+},
+{
+"station": "rajbari",
+"arr": "10:50",
+"dep": "11:05"
+},
+{
+"station": "pachuria",
+"arr": "11:14",
+"dep": "11:16"
+},
+{
+"station": "amirabad",
+"arr": "11:32",
+"dep": "11:34"
+},
+{
+"station": "faridpur",
+"arr": "11:47",
+"dep": "11:49"
+},
+{
+"station": "talma",
+"arr": "12:05",
+"dep": "12:07"
+},
+{
+"station": "bhanga",
+"arr": "12:24",
+"dep": "12:26"
+},
+{
+"station": "shibchar",
+"arr": "12:47",
+"dep": "12:49"
+},
+{
+"station": "padma",
+"arr": "12:59",
+"dep": "13:01"
+},
+{
+"station": "mawa",
+"arr": "13:14",
+"dep": "13:16"
+},
+{
+"station": "dhaka",
+"arr": "14:00",
+"dep": null
+}
+],
+"757": [
+{
+"station": "dhaka",
+"arr": null,
+"dep": "20:45"
+},
+{
+"station": "airport",
+"arr": "21:08",
+"dep": "21:13"
+},
+{
+"station": "joydebpur",
+"arr": "21:36",
+"dep": "21:38"
+},
+{
+"station": "tangail",
+"arr": "22:32",
+"dep": "22:34"
+},
+{
+"station": "ibrahimabad",
+"arr": "22:54",
+"dep": "22:56"
+},
+{
+"station": "jamtoil",
+"arr": "23:17",
+"dep": "23:19"
+},
+{
+"station": "chatmohar",
+"arr": "23:56",
+"dep": "23:58"
+},
+{
+"station": "natore",
+"arr": "00:49",
+"dep": "00:52"
+},
+{
+"station": "ahsanganj",
+"arr": "01:13",
+"dep": "01:16"
+},
+{
+"station": "santahar",
+"arr": "01:45",
+"dep": "02:00"
+},
+{
+"station": "akkelpur",
+"arr": "02:20",
+"dep": "02:22"
+},
+{
+"station": "joypurhat",
+"arr": "02:37",
+"dep": "02:39"
+},
+{
+"station": "panchbibi",
+"arr": "02:50",
+"dep": "02:52"
+},
+{
+"station": "birampur",
+"arr": "03:12",
+"dep": "03:14"
+},
+{
+"station": "fulbari",
+"arr": "03:25",
+"dep": "03:27"
+},
+{
+"station": "parbatipur",
+"arr": "03:50",
+"dep": "04:10"
+},
+{
+"station": "chirirbandar",
+"arr": "04:25",
+"dep": "04:27"
+},
+{
+"station": "dinajpur",
+"arr": "04:45",
+"dep": "04:50"
+},
+{
+"station": "setabganj",
+"arr": "05:20",
+"dep": "05:22"
+},
+{
+"station": "pirganj",
+"arr": "05:36",
+"dep": "05:39"
+},
+{
+"station": "thakurgaon_road",
+"arr": "06:02",
+"dep": "06:05"
+},
+{
+"station": "ruhea",
+"arr": "06:22",
+"dep": "06:38"
+},
+{
+"station": "kismat",
+"arr": "06:47",
+"dep": "06:49"
+},
+{
+"station": "panchagarh",
+"arr": "07:10",
+"dep": null
+}
+],
+"758": [
+{
+"station": "panchagarh",
+"arr": null,
+"dep": "07:20"
+},
+{
+"station": "kismat",
+"arr": "07:36",
+"dep": "07:38"
+},
+{
+"station": "ruhea",
+"arr": "07:46",
+"dep": "07:48"
+},
+{
+"station": "thakurgaon_road",
+"arr": "08:02",
+"dep": "08:05"
+},
+{
+"station": "pirganj",
+"arr": "08:46",
+"dep": "08:48"
+},
+{
+"station": "setabganj",
+"arr": "09:02",
+"dep": "09:04"
+},
+{
+"station": "dinajpur",
+"arr": "09:36",
+"dep": "09:46"
+},
+{
+"station": "chirirbandar",
+"arr": "10:05",
+"dep": "10:07"
+},
+{
+"station": "parbatipur",
+"arr": "10:25",
+"dep": "10:45"
+},
+{
+"station": "fulbari",
+"arr": "11:03",
+"dep": "11:06"
+},
+{
+"station": "birampur",
+"arr": "11:17",
+"dep": "11:20"
+},
+{
+"station": "panchbibi",
+"arr": "11:40",
+"dep": "11:42"
+},
+{
+"station": "joypurhat",
+"arr": "11:53",
+"dep": "11:56"
+},
+{
+"station": "akkelpur",
+"arr": "12:09",
+"dep": "12:11"
+},
+{
+"station": "santahar",
+"arr": "12:35",
+"dep": "12:40"
+},
+{
+"station": "ahsanganj",
+"arr": "13:14",
+"dep": "13:16"
+},
+{
+"station": "natore",
+"arr": "13:38",
+"dep": "13:41"
+},
+{
+"station": "ishwardi_bypass",
+"arr": "14:26",
+"dep": "14:28"
+},
+{
+"station": "chatmohar",
+"arr": "14:48",
+"dep": "14:51"
+},
+{
+"station": "jamtoil",
+"arr": "15:28",
+"dep": "15:30"
+},
+{
+"station": "ibrahimabad",
+"arr": "15:56",
+"dep": "15:58"
+},
+{
+"station": "tangail",
+"arr": "16:18",
+"dep": "16:28"
+},
+{
+"station": "joydebpur",
+"arr": "17:48",
+"dep": "17:53"
+},
+{
+"station": "airport",
+"arr": "18:20",
+"dep": "18:23"
+},
+{
+"station": "dhaka",
+"arr": "18:55",
+"dep": null
+}
+],
+"759": [
+{
+"station": "dhaka",
+"arr": null,
+"dep": "22:45"
+},
+{
+"station": "airport",
+"arr": "23:08",
+"dep": "23:13"
+},
+{
+"station": "joydebpur",
+"arr": "23:36",
+"dep": "23:38"
+},
+{
+"station": "tangail",
+"arr": "00:32",
+"dep": "00:34"
+},
+{
+"station": "ibrahimabad",
+"arr": "00:54",
+"dep": "00:56"
+},
+{
+"station": "sh_m_monsur_ali",
+"arr": "01:11",
+"dep": "01:14"
+},
+{
+"station": "ullapara",
+"arr": "01:30",
+"dep": "01:33"
+},
+{
+"station": "boral_bridge",
+"arr": "01:51",
+"dep": "01:53"
+},
+{
+"station": "chatmohar",
+"arr": "02:07",
+"dep": "02:10"
+},
+{
+"station": "ishwardi_bypass",
+"arr": "02:30",
+"dep": "02:33"
+},
+{
+"station": "abdulpur",
+"arr": "02:48",
+"dep": "02:50"
+},
+{
+"station": "sardah_road",
+"arr": "03:16",
+"dep": "03:18"
+},
+{
+"station": "rajshahi",
+"arr": "04:00",
+"dep": null
+}
+],
+"760": [
+{
+"station": "rajshahi",
+"arr": null,
+"dep": "16:00"
+},
+{
+"station": "sardah_road",
+"arr": "16:17",
+"dep": "16:19"
+},
+{
+"station": "abdulpur",
+"arr": "16:45",
+"dep": "16:47"
+},
+{
+"station": "ishwardi_bypass",
+"arr": "17:01",
+"dep": "17:03"
+},
+{
+"station": "chatmohar",
+"arr": "17:22",
+"dep": "17:25"
+},
+{
+"station": "boral_bridge",
+"arr": "17:38",
+"dep": "17:40"
+},
+{
+"station": "ullapara",
+"arr": "17:59",
+"dep": "18:02"
+},
+{
+"station": "sh_m_monsur_ali",
+"arr": "18:18",
+"dep": "18:21"
+},
+{
+"station": "ibrahimabad",
+"arr": "18:38",
+"dep": "18:40"
+},
+{
+"station": "tangail",
+"arr": "19:00",
+"dep": "19:02"
+},
+{
+"station": "joydebpur",
+"arr": "20:14",
+"dep": "20:18"
+},
+{
+"station": "airport",
+"arr": "20:45",
+"dep": "20:48"
+},
+{
+"station": "dhaka",
+"arr": "21:15",
+"dep": null
+}
+],
+"761": [
+{
+"station": "khulna",
+"arr": null,
+"dep": "16:00"
+},
+{
+"station": "noapara",
+"arr": "16:33",
+"dep": "16:36"
+},
+{
+"station": "jashore",
+"arr": "17:03",
+"dep": "17:08"
+},
+{
+"station": "mubarakganj",
+"arr": "17:35",
+"dep": "17:37"
+},
+{
+"station": "kotchandpur",
+"arr": "17:49",
+"dep": "17:51"
+},
+{
+"station": "safdarpur",
+"arr": "18:00",
+"dep": "18:02"
+},
+{
+"station": "darshana_halt",
+"arr": "18:21",
+"dep": "18:24"
+},
+{
+"station": "chuadanga",
+"arr": "18:43",
+"dep": "18:46"
+},
+{
+"station": "alamdanga",
+"arr": "19:02",
+"dep": "19:04"
+},
+{
+"station": "poradah",
+"arr": "19:20",
+"dep": "19:23"
+},
+{
+"station": "mirpur",
+"arr": "19:33",
+"dep": "19:35"
+},
+{
+"station": "bheramara",
+"arr": "19:45",
+"dep": "19:47"
+},
+{
+"station": "paksey",
+"arr": "19:59",
+"dep": "20:01"
+},
+{
+"station": "ishwardi",
+"arr": "20:10",
+"dep": "20:30"
+},
+{
+"station": "azim_nagar",
+"arr": "20:43",
+"dep": "20:45"
+},
+{
+"station": "abdulpur",
+"arr": "20:53",
+"dep": "20:56"
+},
+{
+"station": "rajshahi",
+"arr": "22:00",
+"dep": null
+}
+],
+"762": [
+{
+"station": "rajshahi",
+"arr": null,
+"dep": "06:00"
+},
+{
+"station": "abdulpur",
+"arr": "06:40",
+"dep": "06:42"
+},
+{
+"station": "azim_nagar",
+"arr": "06:51",
+"dep": "06:53"
+},
+{
+"station": "ishwardi",
+"arr": "07:10",
+"dep": "07:30"
+},
+{
+"station": "paksey",
+"arr": "07:40",
+"dep": "07:42"
+},
+{
+"station": "bheramara",
+"arr": "07:54",
+"dep": "07:57"
+},
+{
+"station": "mirpur",
+"arr": "08:07",
+"dep": "08:09"
+},
+{
+"station": "poradah",
+"arr": "08:19",
+"dep": "08:22"
+},
+{
+"station": "alamdanga",
+"arr": "08:38",
+"dep": "08:40"
+},
+{
+"station": "chuadanga",
+"arr": "08:56",
+"dep": "08:59"
+},
+{
+"station": "darshana_halt",
+"arr": "09:20",
+"dep": "09:23"
+},
+{
+"station": "safdarpur",
+"arr": "09:40",
+"dep": "09:42"
+},
+{
+"station": "kotchandpur",
+"arr": "09:51",
+"dep": "09:53"
+},
+{
+"station": "mubarakganj",
+"arr": "10:05",
+"dep": "10:07"
+},
+{
+"station": "jashore",
+"arr": "10:35",
+"dep": "10:39"
+},
+{
+"station": "noapara",
+"arr": "11:07",
+"dep": "11:10"
+},
+{
+"station": "khulna",
+"arr": "12:10",
+"dep": null
+}
+],
+"763": [
+{
+"station": "khulna",
+"arr": null,
+"dep": "09:00"
+},
+{
+"station": "noapara",
+"arr": "09:33",
+"dep": "09:36"
+},
+{
+"station": "jashore",
+"arr": "10:04",
+"dep": "10:08"
+},
+{
+"station": "mubarakganj",
+"arr": "10:49",
+"dep": "10:51"
+},
+{
+"station": "kotchandpur",
+"arr": "11:02",
+"dep": "11:04"
+},
+{
+"station": "darshana_halt",
+"arr": "11:28",
+"dep": "11:31"
+},
+{
+"station": "chuadanga",
+"arr": "11:50",
+"dep": "11:53"
+},
+{
+"station": "alamdanga",
+"arr": "12:09",
+"dep": "12:11"
+},
+{
+"station": "poradah",
+"arr": "12:27",
+"dep": "12:30"
+},
+{
+"station": "mirpur",
+"arr": "12:40",
+"dep": "12:42"
+},
+{
+"station": "bheramara",
+"arr": "12:52",
+"dep": "12:55"
+},
+{
+"station": "ishwardi",
+"arr": "13:15",
+"dep": "13:25"
+},
+{
+"station": "chatmohar",
+"arr": "13:48",
+"dep": "13:51"
+},
+{
+"station": "boral_bridge",
+"arr": "14:06",
+"dep": "14:09"
+},
+{
+"station": "ullapara",
+"arr": "14:27",
+"dep": "14:30"
+},
+{
+"station": "sh_m_monsur_ali",
+"arr": "14:45",
+"dep": "14:48"
+},
+{
+"station": "ibrahimabad",
+"arr": "15:19",
+"dep": "15:32"
+},
+{
+"station": "tangail",
+"arr": "15:52",
+"dep": "15:54"
+},
+{
+"station": "joydebpur",
+"arr": "17:04",
+"dep": "17:07"
+},
+{
+"station": "airport",
+"arr": "17:33",
+"dep": "17:36"
+},
+{
+"station": "dhaka",
+"arr": "18:05",
+"dep": null
+}
+],
+"764": [
+{
+"station": "dhaka",
+"arr": null,
+"dep": "19:30"
+},
+{
+"station": "airport",
+"arr": "19:53",
+"dep": "19:58"
+},
+{
+"station": "joydebpur",
+"arr": "20:21",
+"dep": "20:23"
+},
+{
+"station": "tangail",
+"arr": "21:26",
+"dep": "21:28"
+},
+{
+"station": "ibrahimabad",
+"arr": "21:48",
+"dep": "21:50"
+},
+{
+"station": "sh_m_monsur_ali",
+"arr": "22:06",
+"dep": "22:09"
+},
+{
+"station": "ullapara",
+"arr": "22:26",
+"dep": "22:29"
+},
+{
+"station": "boral_bridge",
+"arr": "22:47",
+"dep": "22:50"
+},
+{
+"station": "chatmohar",
+"arr": "23:04",
+"dep": "23:07"
+},
+{
+"station": "ishwardi",
+"arr": "23:45",
+"dep": "23:55"
+},
+{
+"station": "bheramara",
+"arr": "00:25",
+"dep": "00:28"
+},
+{
+"station": "poradah",
+"arr": "00:46",
+"dep": "00:49"
+},
+{
+"station": "alamdanga",
+"arr": "01:05",
+"dep": "01:07"
+},
+{
+"station": "chuadanga",
+"arr": "01:24",
+"dep": "01:27"
+},
+{
+"station": "kotchandpur",
+"arr": "02:16",
+"dep": "02:18"
+},
+{
+"station": "mubarakganj",
+"arr": "02:30",
+"dep": "02:32"
+},
+{
+"station": "jashore",
+"arr": "03:07",
+"dep": "03:12"
+},
+{
+"station": "noapara",
+"arr": "03:40",
+"dep": "03:43"
+},
+{
+"station": "khulna",
+"arr": "04:40",
+"dep": null
+}
+],
+"765": [
+{
+"station": "dhaka",
+"arr": null,
+"dep": "06:45"
+},
+{
+"station": "airport",
+"arr": "07:08",
+"dep": "07:13"
+},
+{
+"station": "joydebpur",
+"arr": "07:36",
+"dep": "07:39"
+},
+{
+"station": "ibrahimabad",
+"arr": "08:54",
+"dep": "09:03"
+},
+{
+"station": "natore",
+"arr": "10:57",
+"dep": "11:00"
+},
+{
+"station": "ahsanganj",
+"arr": "11:20",
+"dep": "11:22"
+},
+{
+"station": "santahar",
+"arr": "11:55",
+"dep": "12:05"
+},
+{
+"station": "akkelpur",
+"arr": "12:38",
+"dep": "12:40"
+},
+{
+"station": "joypurhat",
+"arr": "12:54",
+"dep": "12:57"
+},
+{
+"station": "birampur",
+"arr": "13:25",
+"dep": "13:28"
+},
+{
+"station": "fulbari",
+"arr": "13:39",
+"dep": "13:42"
+},
+{
+"station": "parbatipur",
+"arr": "14:00",
+"dep": "14:10"
+},
+{
+"station": "saidpur",
+"arr": "14:27",
+"dep": "14:31"
+},
+{
+"station": "nilphamari",
+"arr": "14:50",
+"dep": "14:55"
+},
+{
+"station": "domar",
+"arr": "15:16",
+"dep": "15:26"
+},
+{
+"station": "chilahati",
+"arr": "16:00",
+"dep": null
+}
+],
+"766": [
+{
+"station": "chilahati",
+"arr": null,
+"dep": "20:00"
+},
+{
+"station": "domar",
+"arr": "20:18",
+"dep": "20:21"
+},
+{
+"station": "nilphamari",
+"arr": "20:37",
+"dep": "20:40"
+},
+{
+"station": "saidpur",
+"arr": "20:59",
+"dep": "21:04"
+},
+{
+"station": "parbatipur",
+"arr": "21:20",
+"dep": "21:40"
+},
+{
+"station": "fulbari",
+"arr": "21:58",
+"dep": "22:00"
+},
+{
+"station": "birampur",
+"arr": "22:11",
+"dep": "22:14"
+},
+{
+"station": "joypurhat",
+"arr": "22:43",
+"dep": "22:46"
+},
+{
+"station": "akkelpur",
+"arr": "23:00",
+"dep": "23:02"
+},
+{
+"station": "santahar",
+"arr": "23:20",
+"dep": "23:25"
+},
+{
+"station": "ahsanganj",
+"arr": "23:47",
+"dep": "23:49"
+},
+{
+"station": "natore",
+"arr": "00:10",
+"dep": "00:13"
+},
+{
+"station": "ibrahimabad",
+"arr": "02:46",
+"dep": "02:49"
+},
+{
+"station": "joydebpur",
+"arr": "04:11",
+"dep": "04:15"
+},
+{
+"station": "airport",
+"arr": "04:45",
+"dep": "04:48"
+},
+{
+"station": "dhaka",
+"arr": "05:25",
+"dep": null
+}
+],
+"767": [
+{
+"station": "santahar",
+"arr": null,
+"dep": "11:00"
+},
+{
+"station": "talora",
+"arr": "11:28",
+"dep": "11:30"
+},
+{
+"station": "bogura",
+"arr": "11:53",
+"dep": "12:01"
+},
+{
+"station": "sonatola",
+"arr": "12:50",
+"dep": "12:52"
+},
+{
+"station": "mahimaganj",
+"arr": "13:02",
+"dep": "13:04"
+},
+{
+"station": "bonarpara",
+"arr": "13:13",
+"dep": "13:18"
+},
+{
+"station": "badiakhali",
+"arr": "13:28",
+"dep": "13:30"
+},
+{
+"station": "gaibandha",
+"arr": "13:45",
+"dep": "13:50"
+},
+{
+"station": "bamondanga",
+"arr": "14:21",
+"dep": "14:24"
+},
+{
+"station": "pirgacha",
+"arr": "14:42",
+"dep": "14:45"
+},
+{
+"station": "kaunia",
+"arr": "15:05",
+"dep": "15:25"
+},
+{
+"station": "rangpur",
+"arr": "15:48",
+"dep": "15:58"
+},
+{
+"station": "badarganj",
+"arr": "16:26",
+"dep": "16:29"
+},
+{
+"station": "kholahati",
+"arr": "16:40",
+"dep": "16:42"
+},
+{
+"station": "parbatipur",
+"arr": "16:55",
+"dep": "17:20"
+},
+{
+"station": "chirirbandar",
+"arr": "17:40",
+"dep": "17:43"
+},
+{
+"station": "dinajpur",
+"arr": "18:05",
+"dep": "18:13"
+},
+{
+"station": "setabganj",
+"arr": "18:48",
+"dep": "18:50"
+},
+{
+"station": "pirganj",
+"arr": "19:06",
+"dep": "19:08"
+},
+{
+"station": "bhomradah",
+"arr": "19:18",
+"dep": "19:20"
+},
+{
+"station": "thakurgaon_road",
+"arr": "19:38",
+"dep": "19:41"
+},
+{
+"station": "ruhea",
+"arr": "20:00",
+"dep": "20:02"
+},
+{
+"station": "kismat",
+"arr": "20:12",
+"dep": "20:14"
+},
+{
+"station": "nayaniburuj",
+"arr": "20:25",
+"dep": "20:27"
+},
+{
+"station": "panchagarh",
+"arr": "20:40",
+"dep": null
+}
+],
+"768": [
+{
+"station": "panchagarh",
+"arr": null,
+"dep": "06:00"
+},
+{
+"station": "nayaniburuj",
+"arr": "06:10",
+"dep": "06:12"
+},
+{
+"station": "kismat",
+"arr": "06:21",
+"dep": "06:23"
+},
+{
+"station": "ruhea",
+"arr": "06:33",
+"dep": "06:35"
+},
+{
+"station": "thakurgaon_road",
+"arr": "06:51",
+"dep": "06:54"
+},
+{
+"station": "bhomradah",
+"arr": "07:13",
+"dep": "07:15"
+},
+{
+"station": "pirganj",
+"arr": "07:25",
+"dep": "07:27"
+},
+{
+"station": "setabganj",
+"arr": "07:43",
+"dep": "07:46"
+},
+{
+"station": "dinajpur",
+"arr": "08:21",
+"dep": "08:31"
+},
+{
+"station": "chirirbandar",
+"arr": "08:50",
+"dep": "08:52"
+},
+{
+"station": "parbatipur",
+"arr": "09:15",
+"dep": "09:40"
+},
+{
+"station": "kholahati",
+"arr": "09:52",
+"dep": "09:54"
+},
+{
+"station": "badarganj",
+"arr": "10:05",
+"dep": "10:08"
+},
+{
+"station": "rangpur",
+"arr": "10:35",
+"dep": "10:40"
+},
+{
+"station": "kaunia",
+"arr": "11:05",
+"dep": "11:25"
+},
+{
+"station": "pirgacha",
+"arr": "11:42",
+"dep": "11:45"
+},
+{
+"station": "bamondanga",
+"arr": "12:04",
+"dep": "12:07"
+},
+{
+"station": "gaibandha",
+"arr": "12:52",
+"dep": "12:57"
+},
+{
+"station": "badiakhali",
+"arr": "13:13",
+"dep": "13:33"
+},
+{
+"station": "bonarpara",
+"arr": "13:43",
+"dep": "13:48"
+},
+{
+"station": "mahimaganj",
+"arr": "13:57",
+"dep": "13:59"
+},
+{
+"station": "sonatola",
+"arr": "14:10",
+"dep": "14:12"
+},
+{
+"station": "bogura",
+"arr": "14:49",
+"dep": "15:05"
+},
+{
+"station": "talora",
+"arr": "15:43",
+"dep": "15:45"
+},
+{
+"station": "santahar",
+"arr": "16:15",
+"dep": null
+}
+],
+"769": [
+{
+"station": "dhaka",
+"arr": null,
+"dep": "06:00"
+},
+{
+"station": "airport",
+"arr": "06:00",
+"dep": "06:28"
+},
+{
+"station": "joydebpur",
+"arr": "06:51",
+"dep": "06:53"
+},
+{
+"station": "tangail",
+"arr": "07:47",
+"dep": "07:49"
+},
+{
+"station": "ibrahimabad",
+"arr": "08:09",
+"dep": "08:11"
+},
+{
+"station": "sh_m_monsur_ali",
+"arr": "08:27",
+"dep": "08:30"
+},
+{
+"station": "jamtoil",
+"arr": "08:38",
+"dep": "08:44"
+},
+{
+"station": "ullapara",
+"arr": "08:56",
+"dep": "08:59"
+},
+{
+"station": "boral_bridge",
+"arr": "09:28",
+"dep": "09:31"
+},
+{
+"station": "chatmohar",
+"arr": "09:44",
+"dep": "09:47"
+},
+{
+"station": "ishwardi_bypass",
+"arr": "10:12",
+"dep": "10:15"
+},
+{
+"station": "abdulpur",
+"arr": "10:33",
+"dep": "10:36"
+},
+{
+"station": "arani",
+"arr": "10:47",
+"dep": "10:49"
+},
+{
+"station": "rajshahi",
+"arr": "11:40",
+"dep": null
+}
+],
+"770": [
+{
+"station": "rajshahi",
+"arr": null,
+"dep": "23:20"
+},
+{
+"station": "arani",
+"arr": "23:51",
+"dep": "23:53"
+},
+{
+"station": "abdulpur",
+"arr": "00:05",
+"dep": "00:07"
+},
+{
+"station": "ishwardi_bypass",
+"arr": "00:22",
+"dep": "00:25"
+},
+{
+"station": "chatmohar",
+"arr": "00:45",
+"dep": "00:48"
+},
+{
+"station": "boral_bridge",
+"arr": "01:05",
+"dep": "01:08"
+},
+{
+"station": "sh_m_monsur_ali",
+"arr": "01:57",
+"dep": "01:59"
+},
+{
+"station": "ibrahimabad",
+"arr": "02:16",
+"dep": "02:18"
+},
+{
+"station": "joydebpur",
+"arr": "03:32",
+"dep": "03:35"
+},
+{
+"station": "airport",
+"arr": "04:02",
+"dep": "04:05"
+},
+{
+"station": "dhaka",
+"arr": "04:40",
+"dep": null
+}
+],
+"771": [
+{
+"station": "dhaka",
+"arr": null,
+"dep": "09:10"
+},
+{
+"station": "airport",
+"arr": "09:33",
+"dep": "09:38"
+},
+{
+"station": "ibrahimabad",
+"arr": "11:33",
+"dep": "11:35"
+},
+{
+"station": "chatmohar",
+"arr": "12:31",
+"dep": "12:34"
+},
+{
+"station": "natore",
+"arr": "13:43",
+"dep": "13:46"
+},
+{
+"station": "santahar",
+"arr": "14:45",
+"dep": "14:50"
+},
+{
+"station": "talora",
+"arr": "15:13",
+"dep": "15:15"
+},
+{
+"station": "bogura",
+"arr": "15:36",
+"dep": "15:41"
+},
+{
+"station": "sonatola",
+"arr": "16:11",
+"dep": "16:13"
+},
+{
+"station": "bonarpara",
+"arr": "16:30",
+"dep": "16:40"
+},
+{
+"station": "gaibandha",
+"arr": "17:03",
+"dep": "17:08"
+},
+{
+"station": "bamondanga",
+"arr": "17:37",
+"dep": "17:40"
+},
+{
+"station": "pirgacha",
+"arr": "17:58",
+"dep": "18:00"
+},
+{
+"station": "kaunia",
+"arr": "18:16",
+"dep": "18:36"
+},
+{
+"station": "rangpur",
+"arr": "19:00",
+"dep": null
+}
+],
+"772": [
+{
+"station": "rangpur",
+"arr": null,
+"dep": "20:00"
+},
+{
+"station": "kaunia",
+"arr": "20:20",
+"dep": "20:40"
+},
+{
+"station": "pirgacha",
+"arr": "20:56",
+"dep": "20:58"
+},
+{
+"station": "bamondanga",
+"arr": "21:15",
+"dep": "21:18"
+},
+{
+"station": "gaibandha",
+"arr": "21:47",
+"dep": "21:52"
+},
+{
+"station": "bonarpara",
+"arr": "22:15",
+"dep": "22:25"
+},
+{
+"station": "sonatola",
+"arr": "22:42",
+"dep": "22:44"
+},
+{
+"station": "bogura",
+"arr": "23:15",
+"dep": "23:20"
+},
+{
+"station": "talora",
+"arr": "23:40",
+"dep": "23:42"
+},
+{
+"station": "santahar",
+"arr": "00:10",
+"dep": "00:15"
+},
+{
+"station": "natore",
+"arr": "01:25",
+"dep": "01:28"
+},
+{
+"station": "ibrahimabad",
+"arr": "03:34",
+"dep": "03:36"
+},
+{
+"station": "airport",
+"arr": "05:25",
+"dep": "05:28"
+},
+{
+"station": "dhaka",
+"arr": "06:00",
+"dep": null
+}
+],
+"775": [
+{
+"station": "sirajganj_bazar",
+"arr": null,
+"dep": "06:00"
+},
+{
+"station": "sirajganjraipur",
+"arr": "06:08",
+"dep": "06:10"
+},
+{
+"station": "jamtoil",
+"arr": "06:25",
+"dep": "06:45"
+},
+{
+"station": "sh_m_monsur_ali",
+"arr": "06:53",
+"dep": "06:56"
+},
+{
+"station": "soydabad",
+"arr": "07:03",
+"dep": "07:06"
+},
+{
+"station": "ibrahimabad",
+"arr": "07:18",
+"dep": "07:20"
+},
+{
+"station": "tangail",
+"arr": "07:40",
+"dep": "07:48"
+},
+{
+"station": "mirzapur",
+"arr": "08:12",
+"dep": "08:16"
+},
+{
+"station": "hi_tech_city",
+"arr": "08:31",
+"dep": "08:33"
+},
+{
+"station": "joydebpur",
+"arr": "09:14",
+"dep": "09:17"
+},
+{
+"station": "airport",
+"arr": "09:43",
+"dep": "09:46"
+},
+{
+"station": "dhaka",
+"arr": "10:15",
+"dep": null
+}
+],
+"776": [
+{
+"station": "dhaka",
+"arr": null,
+"dep": "16:15"
+},
+{
+"station": "airport",
+"arr": "16:38",
+"dep": "16:43"
+},
+{
+"station": "joydebpur",
+"arr": "17:06",
+"dep": "17:09"
+},
+{
+"station": "mirzapur",
+"arr": "17:42",
+"dep": "17:46"
+},
+{
+"station": "tangail",
+"arr": "18:11",
+"dep": "18:13"
+},
+{
+"station": "ibrahimabad",
+"arr": "18:33",
+"dep": "18:39"
+},
+{
+"station": "sh_m_monsur_ali",
+"arr": "18:55",
+"dep": "18:57"
+},
+{
+"station": "jamtoil",
+"arr": "19:05",
+"dep": "19:30"
+},
+{
+"station": "sirajganjraipur",
+"arr": "19:43",
+"dep": "19:45"
+},
+{
+"station": "sirajganj_bazar",
+"arr": "20:10",
+"dep": null
+}
+],
+"779": [
+{
+"station": "dhalarchar",
+"arr": null,
+"dep": "06:30"
+},
+{
+"station": "badherhat",
+"arr": "06:41",
+"dep": "06:43"
+},
+{
+"station": "kashinathpur",
+"arr": "06:57",
+"dep": "06:59"
+},
+{
+"station": "sathia_rajapur",
+"arr": "07:13",
+"dep": "07:15"
+},
+{
+"station": "tantibandha",
+"arr": "07:26",
+"dep": "07:28"
+},
+{
+"station": "raghabpur",
+"arr": "07:47",
+"dep": "07:49"
+},
+{
+"station": "pabna",
+"arr": "08:01",
+"dep": "08:04"
+},
+{
+"station": "tebunia",
+"arr": "08:16",
+"dep": "08:18"
+},
+{
+"station": "dashuria",
+"arr": "08:30",
+"dep": "08:32"
+},
+{
+"station": "majhgram",
+"arr": "08:43",
+"dep": "08:45"
+},
+{
+"station": "ishwardi_bypass",
+"arr": "09:00",
+"dep": "09:03"
+},
+{
+"station": "azim_nagar",
+"arr": "09:12",
+"dep": "09:15"
+},
+{
+"station": "abdulpur",
+"arr": "09:24",
+"dep": "09:27"
+},
+{
+"station": "arani",
+"arr": "09:38",
+"dep": "09:40"
+},
+{
+"station": "sardah_road",
+"arr": "09:56",
+"dep": "09:58"
+},
+{
+"station": "rajshahi",
+"arr": "10:25",
+"dep": null
+}
+],
+"780": [
+{
+"station": "rajshahi",
+"arr": null,
+"dep": "17:20"
+},
+{
+"station": "sardah_road",
+"arr": "17:37",
+"dep": "17:39"
+},
+{
+"station": "arani",
+"arr": "17:55",
+"dep": "17:57"
+},
+{
+"station": "abdulpur",
+"arr": "18:09",
+"dep": "18:11"
+},
+{
+"station": "azim_nagar",
+"arr": "18:19",
+"dep": "18:21"
+},
+{
+"station": "ishwardi_bypass",
+"arr": "18:30",
+"dep": "18:32"
+},
+{
+"station": "majhgram",
+"arr": "18:38",
+"dep": "18:40"
+},
+{
+"station": "dashuria",
+"arr": "18:52",
+"dep": "18:54"
+},
+{
+"station": "tebunia",
+"arr": "19:08",
+"dep": "19:10"
+},
+{
+"station": "pabna",
+"arr": "19:23",
+"dep": "19:25"
+},
+{
+"station": "raghabpur",
+"arr": "19:35",
+"dep": "19:38"
+},
+{
+"station": "tantibandha",
+"arr": "19:58",
+"dep": "20:00"
+},
+{
+"station": "sathia_rajapur",
+"arr": "20:12",
+"dep": "20:14"
+},
+{
+"station": "kashinathpur",
+"arr": "20:30",
+"dep": "20:32"
+},
+{
+"station": "badherhat",
+"arr": "20:48",
+"dep": "20:50"
+},
+{
+"station": "dhalarchar",
+"arr": "21:15",
+"dep": null
+}
+],
+"783": [
+{
+"station": "gobra",
+"arr": null,
+"dep": "06:30"
+},
+{
+"station": "gopalganj",
+"arr": "06:50",
+"dep": "06:53"
+},
+{
+"station": "chandradighalia",
+"arr": "07:05",
+"dep": "07:07"
+},
+{
+"station": "choto_bahirbag",
+"arr": "07:18",
+"dep": "07:20"
+},
+{
+"station": "chapta",
+"arr": "07:32",
+"dep": "07:34"
+},
+{
+"station": "kashiani",
+"arr": "07:44",
+"dep": "07:47"
+},
+{
+"station": "boalmari_bazar",
+"arr": "08:09",
+"dep": "08:11"
+},
+{
+"station": "madhukhali",
+"arr": "08:30",
+"dep": "08:32"
+},
+{
+"station": "naliagram",
+"arr": "08:41",
+"dep": "08:43"
+},
+{
+"station": "baharpur",
+"arr": "08:55",
+"dep": "08:57"
+},
+{
+"station": "kalukhali",
+"arr": "09:10",
+"dep": "09:12"
+},
+{
+"station": "pangsha",
+"arr": "09:21",
+"dep": "09:23"
+},
+{
+"station": "khoksha",
+"arr": "09:36",
+"dep": "09:38"
+},
+{
+"station": "kushtia_court",
+"arr": "10:06",
+"dep": "10:09"
+},
+{
+"station": "poradah",
+"arr": "10:30",
+"dep": "11:00"
+},
+{
+"station": "bheramara",
+"arr": "11:17",
+"dep": "11:20"
+},
+{
+"station": "ishwardi",
+"arr": "11:40",
+"dep": "12:00"
+},
+{
+"station": "rajshahi",
+"arr": "13:15",
+"dep": null
+}
+],
+"784": [
+{
+"station": "rajshahi",
+"arr": null,
+"dep": "15:30"
+},
+{
+"station": "ishwardi",
+"arr": "16:30",
+"dep": "16:40"
+},
+{
+"station": "bheramara",
+"arr": "17:00",
+"dep": "17:03"
+},
+{
+"station": "poradah",
+"arr": "17:20",
+"dep": "17:45"
+},
+{
+"station": "kushtia_court",
+"arr": "17:57",
+"dep": "18:00"
+},
+{
+"station": "khoksha",
+"arr": "18:30",
+"dep": "18:32"
+},
+{
+"station": "pangsha",
+"arr": "18:58",
+"dep": "19:00"
+},
+{
+"station": "kalukhali",
+"arr": "19:10",
+"dep": "19:12"
+},
+{
+"station": "baharpur",
+"arr": "19:26",
+"dep": "19:28"
+},
+{
+"station": "naliagram",
+"arr": "19:40",
+"dep": "19:42"
+},
+{
+"station": "madhukhali",
+"arr": "19:51",
+"dep": "19:54"
+},
+{
+"station": "boalmari_bazar",
+"arr": "20:14",
+"dep": "20:16"
+},
+{
+"station": "kashiani",
+"arr": "20:40",
+"dep": "20:43"
+},
+{
+"station": "chapta",
+"arr": "20:52",
+"dep": "20:54"
+},
+{
+"station": "choto_bahirbag",
+"arr": "21:06",
+"dep": "21:08"
+},
+{
+"station": "chandradighalia",
+"arr": "21:19",
+"dep": "21:21"
+},
+{
+"station": "gopalganj",
+"arr": "21:33",
+"dep": "21:38"
+},
+{
+"station": "gobra",
+"arr": "22:10",
+"dep": null
+}
+],
+"791": [
+{
+"station": "dhaka",
+"arr": null,
+"dep": "13:30"
+},
+{
+"station": "airport",
+"arr": "13:53",
+"dep": "13:58"
+},
+{
+"station": "rajshahi",
+"arr": "17:45",
+"dep": "18:05"
+},
+{
+"station": "chapainawabganj",
+"arr": "19:15",
+"dep": null
+}
+],
+"792": [
+{
+"station": "chapainawabganj",
+"arr": null,
+"dep": "06:00"
+},
+{
+"station": "rajshahi",
+"arr": "06:50",
+"dep": "07:00"
+},
+{
+"station": "airport",
+"arr": "11:06",
+"dep": "11:09"
+},
+{
+"station": "dhaka",
+"arr": "11:35",
+"dep": null
+}
+],
+"793": [
+{
+"station": "dhaka",
+"arr": null,
+"dep": "23:30"
+},
+{
+"station": "airport",
+"arr": "23:53",
+"dep": "23:58"
+},
+{
+"station": "natore",
+"arr": "03:27",
+"dep": "03:30"
+},
+{
+"station": "santahar",
+"arr": "04:25",
+"dep": "04:30"
+},
+{
+"station": "joypurhat",
+"arr": "05:01",
+"dep": "05:04"
+},
+{
+"station": "parbatipur",
+"arr": "06:05",
+"dep": "06:25"
+},
+{
+"station": "dinajpur",
+"arr": "06:58",
+"dep": "07:03"
+},
+{
+"station": "pirganj",
+"arr": "08:05",
+"dep": "08:08"
+},
+{
+"station": "thakurgaon_road",
+"arr": "08:33",
+"dep": "08:36"
+},
+{
+"station": "panchagarh",
+"arr": "09:50",
+"dep": null
+}
+],
+"794": [
+{
+"station": "panchagarh",
+"arr": null,
+"dep": "12:10"
+},
+{
+"station": "thakurgaon_road",
+"arr": "12:50",
+"dep": "12:55"
+},
+{
+"station": "pirganj",
+"arr": "13:20",
+"dep": "13:23"
+},
+{
+"station": "dinajpur",
+"arr": "14:12",
+"dep": "14:20"
+},
+{
+"station": "parbatipur",
+"arr": "15:00",
+"dep": "15:20"
+},
+{
+"station": "joypurhat",
+"arr": "16:13",
+"dep": "16:16"
+},
+{
+"station": "santahar",
+"arr": "16:50",
+"dep": "16:55"
+},
+{
+"station": "natore",
+"arr": "17:36",
+"dep": "17:39"
+},
+{
+"station": "airport",
+"arr": "21:37",
+"dep": "21:40"
+},
+{
+"station": "dhaka",
+"arr": "22:10",
+"dep": null
+}
+],
+"795": [
+{
+"station": "benapole",
+"arr": null,
+"dep": "12:25"
+},
+{
+"station": "jhikargacha",
+"arr": "12:55",
+"dep": "12:57"
+},
+{
+"station": "jashore",
+"arr": "13:20",
+"dep": "13:40"
+},
+{
+"station": "mubarakganj",
+"arr": "14:19",
+"dep": "14:21"
+},
+{
+"station": "kotchandpur",
+"arr": "14:33",
+"dep": "14:35"
+},
+{
+"station": "darshana_halt",
+"arr": "14:59",
+"dep": "15:02"
+},
+{
+"station": "chuadanga",
+"arr": "15:26",
+"dep": "15:29"
+},
+{
+"station": "poradah",
+"arr": "15:57",
+"dep": "16:00"
+},
+{
+"station": "kushtia_court",
+"arr": "16:12",
+"dep": "16:15"
+},
+{
+"station": "khoksha",
+"arr": "16:49",
+"dep": "16:51"
+},
+{
+"station": "rajbari",
+"arr": "17:30",
+"dep": "17:50"
+},
+{
+"station": "faridpur",
+"arr": "18:22",
+"dep": "18:25"
+},
+{
+"station": "bhanga",
+"arr": "18:56",
+"dep": "18:58"
+},
+{
+"station": "dhaka",
+"arr": "20:30",
+"dep": null
+}
+],
+"796": [
+{
+"station": "dhaka",
+"arr": null,
+"dep": "23:30"
+},
+{
+"station": "bhanga",
+"arr": "00:40",
+"dep": "00:42"
+},
+{
+"station": "faridpur",
+"arr": "01:13",
+"dep": "01:16"
+},
+{
+"station": "rajbari",
+"arr": "01:50",
+"dep": "02:00"
+},
+{
+"station": "khoksha",
+"arr": "02:36",
+"dep": "02:38"
+},
+{
+"station": "kushtia_court",
+"arr": "03:01",
+"dep": "03:04"
+},
+{
+"station": "poradah",
+"arr": "03:20",
+"dep": "03:23"
+},
+{
+"station": "chuadanga",
+"arr": "03:52",
+"dep": "03:55"
+},
+{
+"station": "darshana_halt",
+"arr": "04:16",
+"dep": "04:19"
+},
+{
+"station": "kotchandpur",
+"arr": "04:44",
+"dep": "04:46"
+},
+{
+"station": "mubarakganj",
+"arr": "04:58",
+"dep": "05:00"
+},
+{
+"station": "jashore",
+"arr": "05:35",
+"dep": "06:00"
+},
+{
+"station": "jhikargacha",
+"arr": "06:19",
+"dep": "06:19"
+},
+{
+"station": "benapole",
+"arr": "07:00",
+"dep": null
+}
+],
+"797": [
+{
+"station": "dhaka",
+"arr": null,
+"dep": "20:00"
+},
+{
+"station": "airport",
+"arr": "20:23",
+"dep": "20:28"
+},
+{
+"station": "natore",
+"arr": "00:15",
+"dep": "00:17"
+},
+{
+"station": "madhnagar",
+"arr": "00:31",
+"dep": "00:33"
+},
+{
+"station": "santahar",
+"arr": "01:05",
+"dep": "01:10"
+},
+{
+"station": "joypurhat",
+"arr": "01:55",
+"dep": "01:58"
+},
+{
+"station": "parbatipur",
+"arr": "03:00",
+"dep": "03:10"
+},
+{
+"station": "badarganj",
+"arr": "03:29",
+"dep": "03:31"
+},
+{
+"station": "rangpur",
+"arr": "03:58",
+"dep": "04:03"
+},
+{
+"station": "kaunia",
+"arr": "04:25",
+"dep": "04:28"
+},
+{
+"station": "kurigram",
+"arr": "05:10",
+"dep": null
+}
+],
+"798": [
+{
+"station": "kurigram",
+"arr": null,
+"dep": "07:10"
+},
+{
+"station": "kaunia",
+"arr": "07:50",
+"dep": "07:53"
+},
+{
+"station": "rangpur",
+"arr": "08:13",
+"dep": "08:23"
+},
+{
+"station": "badarganj",
+"arr": "08:51",
+"dep": "08:54"
+},
+{
+"station": "parbatipur",
+"arr": "09:25",
+"dep": "09:45"
+},
+{
+"station": "joypurhat",
+"arr": "10:42",
+"dep": "10:45"
+},
+{
+"station": "santahar",
+"arr": "11:20",
+"dep": "11:30"
+},
+{
+"station": "madhnagar",
+"arr": "12:02",
+"dep": "12:04"
+},
+{
+"station": "natore",
+"arr": "12:19",
+"dep": "12:22"
+},
+{
+"station": "airport",
+"arr": "16:32",
+"dep": "16:35"
+},
+{
+"station": "dhaka",
+"arr": "17:05",
+"dep": null
+}
+],
+"803": [
+{
+"station": "rajshahi",
+"arr": null,
+"dep": "21:00"
+},
+{
+"station": "abdulpur",
+"arr": "21:40",
+"dep": "22:00"
+},
+{
+"station": "natore",
+"arr": "22:17",
+"dep": "22:20"
+},
+{
+"station": "madhnagar",
+"arr": "22:46",
+"dep": "22:48"
+},
+{
+"station": "ahsanganj",
+"arr": "22:57",
+"dep": "22:59"
+},
+{
+"station": "santahar",
+"arr": "23:21",
+"dep": "23:25"
+},
+{
+"station": "akkelpur",
+"arr": "23:45",
+"dep": "23:47"
+},
+{
+"station": "joypurhat",
+"arr": "00:02",
+"dep": "00:04"
+},
+{
+"station": "panchbibi",
+"arr": "00:15",
+"dep": "00:17"
+},
+{
+"station": "birampur",
+"arr": "00:37",
+"dep": "00:40"
+},
+{
+"station": "fulbari",
+"arr": "00:58",
+"dep": "01:01"
+},
+{
+"station": "parbatipur",
+"arr": "01:30",
+"dep": "01:50"
+},
+{
+"station": "chirirbandar",
+"arr": "02:05",
+"dep": "02:07"
+},
+{
+"station": "dinajpur",
+"arr": "02:25",
+"dep": "02:30"
+},
+{
+"station": "setabganj",
+"arr": "03:01",
+"dep": "03:03"
+},
+{
+"station": "pirganj",
+"arr": "03:17",
+"dep": "03:19"
+},
+{
+"station": "shibganj",
+"arr": "03:34",
+"dep": "03:36"
+},
+{
+"station": "thakurgaon_road",
+"arr": "03:43",
+"dep": "03:47"
+},
+{
+"station": "ruhea",
+"arr": "04:02",
+"dep": "04:04"
+},
+{
+"station": "kismat",
+"arr": "04:15",
+"dep": "04:17"
+},
+{
+"station": "panchagarh",
+"arr": "04:40",
+"dep": null
+}
+],
+"804": [
+{
+"station": "panchagarh",
+"arr": null,
+"dep": "09:00"
+},
+{
+"station": "kismat",
+"arr": "09:18",
+"dep": "09:20"
+},
+{
+"station": "ruhea",
+"arr": "09:29",
+"dep": "09:31"
+},
+{
+"station": "thakurgaon_road",
+"arr": "09:47",
+"dep": "09:50"
+},
+{
+"station": "shibganj",
+"arr": "09:57",
+"dep": "09:59"
+},
+{
+"station": "pirganj",
+"arr": "10:15",
+"dep": "10:17"
+},
+{
+"station": "setabganj",
+"arr": "10:34",
+"dep": "10:36"
+},
+{
+"station": "dinajpur",
+"arr": "11:07",
+"dep": "11:15"
+},
+{
+"station": "chirirbandar",
+"arr": "11:34",
+"dep": "11:36"
+},
+{
+"station": "parbatipur",
+"arr": "12:00",
+"dep": "12:20"
+},
+{
+"station": "fulbari",
+"arr": "12:38",
+"dep": "12:41"
+},
+{
+"station": "birampur",
+"arr": "12:52",
+"dep": "12:55"
+},
+{
+"station": "panchbibi",
+"arr": "13:30",
+"dep": "13:32"
+},
+{
+"station": "joypurhat",
+"arr": "13:43",
+"dep": "13:46"
+},
+{
+"station": "akkelpur",
+"arr": "14:12",
+"dep": "14:14"
+},
+{
+"station": "santahar",
+"arr": "14:40",
+"dep": "14:45"
+},
+{
+"station": "ahsanganj",
+"arr": "15:07",
+"dep": "15:09"
+},
+{
+"station": "madhnagar",
+"arr": "15:18",
+"dep": "15:20"
+},
+{
+"station": "natore",
+"arr": "15:35",
+"dep": "15:37"
+},
+{
+"station": "abdulpur",
+"arr": "15:55",
+"dep": "16:15"
+},
+{
+"station": "rajshahi",
+"arr": "17:15",
+"dep": null
+}
+],
+"805": [
+{
+"station": "dhaka",
+"arr": null,
+"dep": "17:00"
+},
+{
+"station": "airport",
+"arr": "17:23",
+"dep": "17:28"
+},
+{
+"station": "joydebpur",
+"arr": "17:51",
+"dep": "17:54"
+},
+{
+"station": "ishwardi_bypass",
+"arr": "20:55",
+"dep": "20:57"
+},
+{
+"station": "natore",
+"arr": "21:27",
+"dep": "21:30"
+},
+{
+"station": "santahar",
+"arr": "22:30",
+"dep": "22:35"
+},
+{
+"station": "joypurhat",
+"arr": "23:19",
+"dep": "23:22"
+},
+{
+"station": "birampur",
+"arr": "23:51",
+"dep": "23:53"
+},
+{
+"station": "fulbari",
+"arr": "00:04",
+"dep": "00:06"
+},
+{
+"station": "parbatipur",
+"arr": "00:40",
+"dep": "01:00"
+},
+{
+"station": "saidpur",
+"arr": "01:17",
+"dep": "01:22"
+},
+{
+"station": "nilphamari",
+"arr": "01:41",
+"dep": "01:44"
+},
+{
+"station": "domar",
+"arr": "02:00",
+"dep": "02:03"
+},
+{
+"station": "chilahati",
+"arr": "02:45",
+"dep": null
+}
+],
+"806": [
+{
+"station": "chilahati",
+"arr": null,
+"dep": "06:00"
+},
+{
+"station": "domar",
+"arr": "06:18",
+"dep": "06:21"
+},
+{
+"station": "nilphamari",
+"arr": "06:37",
+"dep": "06:40"
+},
+{
+"station": "saidpur",
+"arr": "06:59",
+"dep": "07:04"
+},
+{
+"station": "parbatipur",
+"arr": "07:20",
+"dep": "07:30"
+},
+{
+"station": "fulbari",
+"arr": "07:48",
+"dep": "07:50"
+},
+{
+"station": "birampur",
+"arr": "08:01",
+"dep": "08:03"
+},
+{
+"station": "joypurhat",
+"arr": "08:32",
+"dep": "08:35"
+},
+{
+"station": "santahar",
+"arr": "09:15",
+"dep": "09:20"
+},
+{
+"station": "natore",
+"arr": "10:01",
+"dep": "10:04"
+},
+{
+"station": "ishwardi_bypass",
+"arr": "10:34",
+"dep": "10:36"
+},
+{
+"station": "joydebpur",
+"arr": "13:52",
+"dep": "13:55"
+},
+{
+"station": "airport",
+"arr": "14:22",
+"dep": "14:25"
+},
+{
+"station": "dhaka",
+"arr": "14:55",
+"dep": null
+}
+],
+"807": [
+{
+"station": "dhaka",
+"arr": null,
+"dep": "15:25"
+},
+{
+"station": "airport",
+"arr": "15:48",
+"dep": "15:53"
+},
+{
+"station": "tangail",
+"arr": "17:17",
+"dep": "17:20"
+},
+{
+"station": "sh_m_monsur_ali",
+"arr": "17:55",
+"dep": "17:58"
+},
+{
+"station": "ullapara",
+"arr": "18:26",
+"dep": "18:29"
+},
+{
+"station": "boral_bridge",
+"arr": "18:59",
+"dep": "19:02"
+},
+{
+"station": "chatmohar",
+"arr": "19:16",
+"dep": "19:20"
+},
+{
+"station": "majhgram",
+"arr": "19:40",
+"dep": "20:05"
+},
+{
+"station": "dashuria",
+"arr": "20:16",
+"dep": "20:18"
+},
+{
+"station": "tebunia",
+"arr": "20:30",
+"dep": "20:32"
+},
+{
+"station": "pabna",
+"arr": "21:00",
+"dep": null
+}
+],
+"808": [
+{
+"station": "pabna",
+"arr": null,
+"dep": "08:25"
+},
+{
+"station": "tebunia",
+"arr": "08:38",
+"dep": "08:40"
+},
+{
+"station": "dashuria",
+"arr": "08:53",
+"dep": "08:55"
+},
+{
+"station": "majhgram",
+"arr": "09:05",
+"dep": "09:25"
+},
+{
+"station": "chatmohar",
+"arr": "09:41",
+"dep": "09:45"
+},
+{
+"station": "boral_bridge",
+"arr": "10:05",
+"dep": "10:08"
+},
+{
+"station": "ullapara",
+"arr": "10:27",
+"dep": "10:33"
+},
+{
+"station": "sh_m_monsur_ali",
+"arr": "10:50",
+"dep": "10:53"
+},
+{
+"station": "tangail",
+"arr": "11:54",
+"dep": "12:04"
+},
+{
+"station": "airport",
+"arr": "13:35",
+"dep": "13:38"
+},
+{
+"station": "dhaka",
+"arr": "14:10",
+"dep": null
+}
+],
+"809": [
+{
+"station": "dhaka",
+"arr": null,
+"dep": "08:30"
+},
+{
+"station": "airport",
+"arr": "08:53",
+"dep": "08:58"
+},
+{
+"station": "ishwardi_bypass",
+"arr": "12:30",
+"dep": "12:32"
+},
+{
+"station": "natore",
+"arr": "13:02",
+"dep": "13:05"
+},
+{
+"station": "santahar",
+"arr": "14:15",
+"dep": "14:20"
+},
+{
+"station": "bogura",
+"arr": "15:00",
+"dep": "15:05"
+},
+{
+"station": "mahimaganj",
+"arr": "15:46",
+"dep": "15:48"
+},
+{
+"station": "bonarpara",
+"arr": "15:58",
+"dep": "16:03"
+},
+{
+"station": "gaibandha",
+"arr": "16:28",
+"dep": "16:33"
+},
+{
+"station": "kaunia",
+"arr": "17:43",
+"dep": "17:46"
+},
+{
+"station": "lalmonirhat",
+"arr": "18:10",
+"dep": "18:30"
+},
+{
+"station": "kankina",
+"arr": "18:55",
+"dep": "18:57"
+},
+{
+"station": "hatibandha",
+"arr": "19:24",
+"dep": "19:26"
+},
+{
+"station": "patgram",
+"arr": "20:00",
+"dep": "20:03"
+},
+{
+"station": "burimari",
+"arr": "20:20",
+"dep": null
+}
+],
+"810": [
+{
+"station": "burimari",
+"arr": null,
+"dep": "21:20"
+},
+{
+"station": "patgram",
+"arr": "21:35",
+"dep": "21:38"
+},
+{
+"station": "hatibandha",
+"arr": "22:11",
+"dep": "22:13"
+},
+{
+"station": "kankina",
+"arr": "22:43",
+"dep": "22:45"
+},
+{
+"station": "lalmonirhat",
+"arr": "23:10",
+"dep": "23:20"
+},
+{
+"station": "kaunia",
+"arr": "23:43",
+"dep": "23:46"
+},
+{
+"station": "gaibandha",
+"arr": "00:52",
+"dep": "00:55"
+},
+{
+"station": "bonarpara",
+"arr": "01:17",
+"dep": "01:20"
+},
+{
+"station": "mahimaganj",
+"arr": "01:30",
+"dep": "01:32"
+},
+{
+"station": "bogura",
+"arr": "02:13",
+"dep": "02:16"
+},
+{
+"station": "santahar",
+"arr": "03:00",
+"dep": "03:05"
+},
+{
+"station": "natore",
+"arr": "04:01",
+"dep": "04:04"
+},
+{
+"station": "airport",
+"arr": "08:10",
+"dep": "08:13"
+},
+{
+"station": "dhaka",
+"arr": "08:50",
+"dep": null
+}
+],
+"825": [
+{
+"station": "khulna",
+"arr": null,
+"dep": "06:00"
+},
+{
+"station": "noapara",
+"arr": "06:33",
+"dep": "06:36"
+},
+{
+"station": "singia",
+"arr": "06:51",
+"dep": "06:53"
+},
+{
+"station": "narail",
+"arr": "07:13",
+"dep": "07:16"
+},
+{
+"station": "lohagora",
+"arr": "07:29",
+"dep": "07:31"
+},
+{
+"station": "kashiani",
+"arr": "07:41",
+"dep": "07:44"
+},
+{
+"station": "bhanga",
+"arr": "08:13",
+"dep": "08:16"
+},
+{
+"station": "dhaka",
+"arr": "09:45",
+"dep": null
+}
+],
+"826": [
+{
+"station": "dhaka",
+"arr": null,
+"dep": "20:00"
+},
+{
+"station": "bhanga",
+"arr": "21:03",
+"dep": "21:06"
+},
+{
+"station": "kashiani",
+"arr": "21:34",
+"dep": "21:37"
+},
+{
+"station": "lohagora",
+"arr": "21:48",
+"dep": "21:50"
+},
+{
+"station": "narail",
+"arr": "22:03",
+"dep": "22:06"
+},
+{
+"station": "singia",
+"arr": "22:34",
+"dep": "22:40"
+},
+{
+"station": "noapara",
+"arr": "22:54",
+"dep": "22:56"
+},
+{
+"station": "khulna",
+"arr": "23:45",
+"dep": null
+}
+],
+"827": [
+{
+"station": "benapole",
+"arr": null,
+"dep": "15:25"
+},
+{
+"station": "jashore",
+"arr": "16:12",
+"dep": "16:15"
+},
+{
+"station": "narail",
+"arr": "16:43",
+"dep": "16:46"
+},
+{
+"station": "kashiani",
+"arr": "17:08",
+"dep": "17:11"
+},
+{
+"station": "bhanga",
+"arr": "17:44",
+"dep": "17:47"
+},
+{
+"station": "dhaka",
+"arr": "19:00",
+"dep": null
+}
+],
+"828": [
+{
+"station": "dhaka",
+"arr": null,
+"dep": "10:45"
+},
+{
+"station": "bhanga",
+"arr": "11:47",
+"dep": "11:50"
+},
+{
+"station": "kashiani",
+"arr": "12:19",
+"dep": "12:22"
+},
+{
+"station": "narail",
+"arr": "12:42",
+"dep": "12:45"
+},
+{
+"station": "jashore",
+"arr": "13:15",
+"dep": "13:25"
+},
+{
+"station": "benapole",
+"arr": "14:25",
+"dep": null
+}
+]
+}

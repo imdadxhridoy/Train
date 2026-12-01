@@ -52,6 +52,23 @@ ParsedTimetable parseTimetable(Object? root, RailNetwork network) {
       log.add('row $i: missing/invalid number, stations or HH:mm times');
       continue;
     }
+    final stops = <TimetableStop>[];
+    final rawStops = r['stops'];
+    if (rawStops is List) {
+      for (final st in rawStops) {
+        if (st is! Map) continue;
+        final key = st['station'];
+        String? t(String k) {
+          final v = st[k];
+          return v is String && _hhmm.hasMatch(v) ? v : null;
+        }
+        if (key is! String || !network.stations.containsKey(key)) continue;
+        final a = t('arr'), d = t('dep');
+        if (a == null && d == null) continue;
+        stops.add(TimetableStop(stationKey: key, arrival: a, departure: d));
+      }
+      if (stops.length < 2) stops.clear();
+    }
     out.add(TimetableEntry(
       trainNumber: number,
       nameEn: s('train_name_en') ?? number,
@@ -68,6 +85,7 @@ ParsedTimetable parseTimetable(Object? root, RailNetwork network) {
       effectiveNote: s('schedule_effective_date') ?? '',
       originKey: resolveTimetableStation(from, network),
       destinationKey: resolveTimetableStation(to, network),
+      stops: stops,
     ));
   }
   return ParsedTimetable(out, log.toList());

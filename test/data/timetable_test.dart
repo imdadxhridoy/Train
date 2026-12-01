@@ -46,6 +46,18 @@ void main() {
     expect(kapotaksha.arrivesNextDay, isFalse);
   });
 
+  test('stops are parsed in order and end at the endpoints', () {
+    final r = parseTimetable(json, net);
+    final k = r.entries.firstWhere((e) => e.trainNumber == '715');
+    expect(k.stops.length, greaterThan(10));
+    expect(k.stops.first.stationKey, k.originKey);
+    expect(k.stops.first.departure, '06:45');
+    expect(k.stops.last.stationKey, k.destinationKey);
+    expect(k.stops.last.arrival, '12:20');
+    expect(k.stops.map((s) => s.stationKey), contains('ishwardi'));
+    expect(r.entries.where((e) => e.stops.isNotEmpty).length, greaterThanOrEqualTo(60));
+  });
+
   test('invalid rows are dropped with issues', () {
     final r = parseTimetable([
       {'train_number': '1', 'origin_station': 'Dhaka', 'destination_station': 'Sylhet', 'departure_time': '25:00', 'arrival_time': '10:00'},
