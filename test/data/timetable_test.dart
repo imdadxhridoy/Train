@@ -55,7 +55,7 @@ void main() {
     expect(k.stops.last.stationKey, k.destinationKey);
     expect(k.stops.last.arrival, '12:20');
     expect(k.stops.map((s) => s.stationKey), contains('ishwardi'));
-    expect(r.entries.where((e) => e.stops.isNotEmpty).length, greaterThanOrEqualTo(60));
+    expect(r.entries.where((e) => e.stops.isNotEmpty).length, greaterThanOrEqualTo(120));
   });
 
   test('invalid rows are dropped with issues', () {
