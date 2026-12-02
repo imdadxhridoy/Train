@@ -4,6 +4,10 @@ set -u
 APK=build/app/outputs/flutter-apk/app-release.apk
 OUT=docs/store/raw; mkdir -p "$OUT"
 adb install -r "$APK" >/dev/null && echo installed
+adb shell settings put global hide_error_dialogs 1
+adb shell settings put global window_animation_scale 0
+adb shell settings put global transition_animation_scale 0
+sleep 45   # let the slow CI emulator settle after boot
 adb shell wm size 720x1612; adb shell wm density 320
 # Clean status bar: fixed clock, full battery/signal.
 adb shell settings put global sysui_demo_allowed 1
@@ -13,8 +17,13 @@ adb shell am broadcast -a com.android.systemui.demo -e command battery -e level 
 adb shell am broadcast -a com.android.systemui.demo -e command network -e wifi show -e level 4 >/dev/null
 adb shell am broadcast -a com.android.systemui.demo -e command notifications -e visible false >/dev/null
 adb shell pm grant com.radonshadow.railradar android.permission.ACCESS_FINE_LOCATION 2>/dev/null
-adb shell am start -n com.radonshadow.railradar/.MainActivity >/dev/null
-sleep 15
+for try in 1 2 3 4; do
+  adb shell input keyevent KEYCODE_HOME; sleep 3
+  adb shell am start -n com.radonshadow.railradar/.MainActivity >/dev/null
+  sleep 30
+  adb shell dumpsys window | grep -m1 mCurrentFocus | grep -q railradar && { echo "app focused (try $try)"; break; }
+  echo "app not focused (try $try)"
+done
 cap() { adb exec-out screencap -p > "$OUT/$1.png"; echo "saved $1 ($(wc -c < "$OUT/$1.png") bytes)"; }
 tap() { adb shell input tap "$1" "$2"; sleep "${3:-3}"; }
 cap 01_map
