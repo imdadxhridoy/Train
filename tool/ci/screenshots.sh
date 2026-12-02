@@ -20,7 +20,7 @@ adb shell pm grant com.radonshadow.railradar android.permission.ACCESS_FINE_LOCA
 for try in 1 2 3 4; do
   adb shell input keyevent KEYCODE_HOME; sleep 3
   adb logcat -c
-  adb shell am start -W -n com.radonshadow.railradar/.MainActivity || adb shell monkey -p com.radonshadow.railradar -c android.intent.category.LAUNCHER 1
+  adb shell monkey -p com.radonshadow.railradar -c android.intent.category.LAUNCHER 1
   sleep 30
   adb shell dumpsys window | grep -m1 -E "mCurrentFocus|mFocusedApp"
   adb shell dumpsys window | grep -m1 mCurrentFocus | grep -q railradar && { echo "app focused (try $try)"; break; }
