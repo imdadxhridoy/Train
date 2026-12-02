@@ -9,7 +9,7 @@
 
 ## 2. Store listing — English
 **Short description (≤80):**
-Bangladesh train timetable, railway map and live train locations from passengers.
+Bangladesh train timetable, railway map and live train locations by passengers.
 
 **Full description (≤4000):**
 RailRadar BD helps you plan and follow train journeys across Bangladesh, in Bangla and English.
@@ -103,7 +103,7 @@ Tip: a train card with the star filled shows the new favourites feature.
 - **Financial features / Health:** No
 - **Data safety:**
   - Collects data: **Yes**. Shares data with third parties: **No**
-  - Location → **Precise location**: Collected, optional, purpose *App functionality*, not shared, processed ephemerally… choose "Collected" and "Users can choose whether it's collected" (only while sharing)
+  - Location → **Precise location**: Collected, optional, purpose *App functionality*, not shared; "Users can choose whether it's collected" (only while they share)
   - Device or other IDs → anonymous Firebase user ID: collected, purpose *App functionality* and *Fraud prevention, security*
   - Data encrypted in transit: **Yes** · Users can request data deletion: **Yes** — in the app (Settings → delete my data)
   - No data is sold. No ads SDK.
