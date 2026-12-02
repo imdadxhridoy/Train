@@ -19,10 +19,13 @@ adb shell am broadcast -a com.android.systemui.demo -e command notifications -e 
 adb shell pm grant com.radonshadow.railradar android.permission.ACCESS_FINE_LOCATION 2>/dev/null
 for try in 1 2 3 4; do
   adb shell input keyevent KEYCODE_HOME; sleep 3
-  adb shell am start -n com.radonshadow.railradar/.MainActivity >/dev/null
+  adb logcat -c
+  adb shell am start -W -n com.radonshadow.railradar/.MainActivity || adb shell monkey -p com.radonshadow.railradar -c android.intent.category.LAUNCHER 1
   sleep 30
+  adb shell dumpsys window | grep -m1 -E "mCurrentFocus|mFocusedApp"
   adb shell dumpsys window | grep -m1 mCurrentFocus | grep -q railradar && { echo "app focused (try $try)"; break; }
   echo "app not focused (try $try)"
+  echo "---- logcat ----"; adb logcat -d -t 60 -s AndroidRuntime:E flutter:V DEBUG:E ActivityManager:I | tail -40
 done
 cap() { adb exec-out screencap -p > "$OUT/$1.png"; echo "saved $1 ($(wc -c < "$OUT/$1.png") bytes)"; }
 tap() { adb shell input tap "$1" "$2"; sleep "${3:-3}"; }
