@@ -30,11 +30,15 @@ done
 cap() { adb exec-out screencap -p > "$OUT/$1.png"; echo "saved $1 ($(wc -c < "$OUT/$1.png") bytes)"; }
 tap() { adb shell input tap "$1" "$2"; sleep "${3:-3}"; }
 cap 01_map
-tap 270 1490 4; cap 02_routes
-tap 450 1490 4; cap 03_tracking
-tap 540 207 4;  cap 04_timetable
-adb shell input swipe 360 1200 360 700 400; sleep 2
-python3 tool/ci/tap_text.py 'বিরতি' ; sleep 2
-cap 05_stops
-tap 630 1490 4; cap 06_settings
+tap 450 1490 4; cap 02_tracking
+tap 540 247 4
+adb shell input tap 230 682; sleep 2
+adb shell input text subarna; sleep 3
+adb shell input keyevent KEYCODE_BACK; sleep 2
+cap 03_timetable_search
+tap 300 1090 2; cap 04_stops
+tap 300 1090 2
+tap 150 1160 6; cap 05_route_on_map
+tap 270 1490 4; cap 06_routes
+tap 630 1490 4; cap 07_settings
 echo done; ls -la "$OUT"
