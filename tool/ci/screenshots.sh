@@ -1,0 +1,28 @@
+#!/usr/bin/env bash
+# Runs inside the emulator: install the app, walk the main screens, save PNGs.
+set -u
+APK=build/app/outputs/flutter-apk/app-release.apk
+OUT=docs/store/raw; mkdir -p "$OUT"
+adb install -r "$APK" >/dev/null && echo installed
+adb shell wm size 720x1612; adb shell wm density 320
+# Clean status bar: fixed clock, full battery/signal.
+adb shell settings put global sysui_demo_allowed 1
+adb shell am broadcast -a com.android.systemui.demo -e command enter >/dev/null
+adb shell am broadcast -a com.android.systemui.demo -e command clock -e hhmm 1000 >/dev/null
+adb shell am broadcast -a com.android.systemui.demo -e command battery -e level 100 -e plugged false >/dev/null
+adb shell am broadcast -a com.android.systemui.demo -e command network -e wifi show -e level 4 >/dev/null
+adb shell am broadcast -a com.android.systemui.demo -e command notifications -e visible false >/dev/null
+adb shell pm grant com.radonshadow.railradar android.permission.ACCESS_FINE_LOCATION 2>/dev/null
+adb shell am start -n com.radonshadow.railradar/.MainActivity >/dev/null
+sleep 15
+cap() { adb exec-out screencap -p > "$OUT/$1.png"; echo "saved $1 ($(wc -c < "$OUT/$1.png") bytes)"; }
+tap() { adb shell input tap "$1" "$2"; sleep "${3:-3}"; }
+cap 01_map
+tap 270 1490 4; cap 02_routes
+tap 450 1490 4; cap 03_tracking
+tap 540 207 4;  cap 04_timetable
+adb shell input swipe 360 1200 360 700 400; sleep 2
+python3 tool/ci/tap_text.py 'বিরতি' ; sleep 2
+cap 05_stops
+tap 630 1490 4; cap 06_settings
+echo done; ls -la "$OUT"
