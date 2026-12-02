@@ -612,4 +612,25 @@ class AppLocalizationsEn extends AppLocalizations {
   String guessLate(String minutes) {
     return 'Matches your location · about ${minutes} min late';
   }
+
+  @override
+  String get favouriteAdd =>
+      'Add to favourites';
+
+  @override
+  String get favouriteRemove =>
+      'Remove from favourites';
+
+  @override
+  String get favouritesOnly =>
+      'Favourites';
+
+  @override
+  String get noFavourites =>
+      'No favourite trains yet. Tap the star on a train.';
+
+  @override
+  String shareTrainText(String number, String name, String origin, String dep, String dest, String arr, String off) {
+    return 'Train ${number} ${name}: ${origin} ${dep} → ${dest} ${arr}. Offday: ${off}. Shared from RailRadar BD.';
+  }
 }

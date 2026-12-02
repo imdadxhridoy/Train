@@ -611,4 +611,25 @@ class AppLocalizationsBn extends AppLocalizations {
   String guessLate(String minutes) {
     return 'আপনার অবস্থানের সাথে মেলে · প্রায় ${minutes} মিনিট দেরিতে';
   }
+
+  @override
+  String get favouriteAdd =>
+      'পছন্দের তালিকায় যোগ করুন';
+
+  @override
+  String get favouriteRemove =>
+      'পছন্দের তালিকা থেকে সরান';
+
+  @override
+  String get favouritesOnly =>
+      'পছন্দের ট্রেন';
+
+  @override
+  String get noFavourites =>
+      'এখনও কোনো পছন্দের ট্রেন নেই। ট্রেনের তারকা চিহ্নে চাপ দিন।';
+
+  @override
+  String shareTrainText(String number, String name, String origin, String dep, String dest, String arr, String off) {
+    return 'ট্রেন ${number} ${name}: ${origin} ${dep} → ${dest} ${arr}। বন্ধ: ${off}। RailRadar BD থেকে পাঠানো।';
+  }
 }

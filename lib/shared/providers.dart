@@ -75,6 +75,25 @@ class SettingsNotifier extends Notifier<AppSettings> {
 final settingsProvider =
     NotifierProvider<SettingsNotifier, AppSettings>(SettingsNotifier.new);
 
+/// Favourite trains (by train number), kept on the phone.
+class FavouritesNotifier extends Notifier<Set<String>> {
+  static const _key = 'favourite_trains';
+
+  @override
+  Set<String> build() =>
+      (ref.watch(sharedPreferencesProvider).getStringList(_key) ?? const <String>[]).toSet();
+
+  void toggle(String trainNumber) {
+    final next = {...state};
+    if (!next.remove(trainNumber)) next.add(trainNumber);
+    state = next;
+    unawaited(ref.read(sharedPreferencesProvider).setStringList(_key, next.toList()));
+  }
+}
+
+final favouritesProvider =
+    NotifierProvider<FavouritesNotifier, Set<String>>(FavouritesNotifier.new);
+
 final languageProvider =
     Provider<String>((ref) => ref.watch(settingsProvider.select((s) => s.language)));
 

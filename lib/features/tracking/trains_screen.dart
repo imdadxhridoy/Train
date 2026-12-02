@@ -200,6 +200,7 @@ class _TimetableTab extends ConsumerStatefulWidget {
 
 class _TimetableTabState extends ConsumerState<_TimetableTab> {
   String _q = '';
+  bool _favOnly = false;
 
   @override
   Widget build(BuildContext context) {
@@ -207,11 +208,20 @@ class _TimetableTabState extends ConsumerState<_TimetableTab> {
     final theme = Theme.of(context);
     final fmt = Fmt(ref.watch(languageProvider));
     final tt = ref.watch(timetableProvider);
+    final favs = ref.watch(favouritesProvider);
     return tt.when(
       loading: () => const Center(child: CircularProgressIndicator()),
       error: (e, _) => Center(child: Text(l.loadError)),
       data: (entries) {
-        final shown = [for (final e in entries) if (timetableMatches(e, _q)) e];
+        final matched = [
+          for (final e in entries)
+            if (timetableMatches(e, _q) && (!_favOnly || favs.contains(e.trainNumber))) e
+        ];
+        // Favourites first (stable: keeps the original order inside each group).
+        final shown = [
+          ...matched.where((e) => favs.contains(e.trainNumber)),
+          ...matched.where((e) => !favs.contains(e.trainNumber)),
+        ];
         const header = 2;
         return ListView.builder(
           padding: const EdgeInsets.all(16),
@@ -236,21 +246,33 @@ class _TimetableTabState extends ConsumerState<_TimetableTab> {
             if (i == 1) {
               return Padding(
                 padding: const EdgeInsets.symmetric(vertical: 8),
-                child: TextField(
-                  decoration: InputDecoration(
-                    prefixIcon: const Icon(Icons.search),
-                    hintText: l.timetableSearchHint,
-                    border: const OutlineInputBorder(),
-                    isDense: true,
+                child: Row(children: [
+                  Expanded(
+                    child: TextField(
+                      decoration: InputDecoration(
+                        prefixIcon: const Icon(Icons.search),
+                        hintText: l.timetableSearchHint,
+                        border: const OutlineInputBorder(),
+                        isDense: true,
+                      ),
+                      onChanged: (v) => setState(() => _q = v),
+                    ),
                   ),
-                  onChanged: (v) => setState(() => _q = v),
-                ),
+                  const SizedBox(width: 8),
+                  FilterChip(
+                    avatar: Icon(_favOnly ? Icons.star : Icons.star_border, size: 18),
+                    label: Text(l.favouritesOnly),
+                    selected: _favOnly,
+                    onSelected: (v) => setState(() => _favOnly = v),
+                  ),
+                ]),
               );
             }
             if (shown.isEmpty) {
               return Padding(
                 padding: const EdgeInsets.all(24),
-                child: Text(l.noResults(_q.trim()), textAlign: TextAlign.center),
+                child: Text(_favOnly && _q.trim().isEmpty ? l.noFavourites : l.noResults(_q.trim()),
+                    textAlign: TextAlign.center),
               );
             }
             return _TimetableCard(entry: shown[i - header], fmt: fmt);
@@ -285,6 +307,7 @@ class _TimetableCard extends ConsumerWidget {
       return key != null ? (net.station(key)?.displayName(lang) ?? fallback) : fallback;
     }
     final off = entry.weeklyOffDay;
+    final fav = ref.watch(favouritesProvider.select((f) => f.contains(entry.trainNumber)));
     return Card(
       child: Padding(
         padding: const EdgeInsets.all(14),
@@ -295,6 +318,27 @@ class _TimetableCard extends ConsumerWidget {
                   style: theme.textTheme.titleMedium),
             ),
             Chip(label: Text(_svc(l)), visualDensity: VisualDensity.compact),
+            IconButton(
+              tooltip: fav ? l.favouriteRemove : l.favouriteAdd,
+              visualDensity: VisualDensity.compact,
+              icon: Icon(fav ? Icons.star : Icons.star_border,
+                  color: fav ? Colors.amber.shade700 : null),
+              onPressed: () => ref.read(favouritesProvider.notifier).toggle(entry.trainNumber),
+            ),
+            IconButton(
+              tooltip: l.share,
+              visualDensity: VisualDensity.compact,
+              icon: const Icon(Icons.share),
+              onPressed: () => ref.read(shareServiceProvider).shareText(l.shareTrainText(
+                    entry.trainNumber,
+                    entry.nameEn,
+                    place(entry.originName, entry.originNameBn, entry.originKey),
+                    fmt.hhmm(entry.departureTime),
+                    place(entry.destinationName, entry.destinationNameBn, entry.destinationKey),
+                    fmt.hhmm(entry.arrivalTime),
+                    off == null ? '-' : (off.toLowerCase() == 'no' ? l.noOffDay : fmt.weekdays(off)),
+                  )),
+            ),
           ]),
           const SizedBox(height: 6),
           Row(children: [

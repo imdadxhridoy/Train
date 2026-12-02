@@ -848,6 +848,36 @@ abstract class AppLocalizations {
   /// **'Stations whose position lies within 250 m of the track. Derived from geometry, not from a timetable.'**
   String get routeStationsNote;
 
+  /// No description provided for @favouriteAdd.
+  ///
+  /// In en, this message translates to:
+  /// **'Add to favourites'**
+  String get favouriteAdd;
+
+  /// No description provided for @favouriteRemove.
+  ///
+  /// In en, this message translates to:
+  /// **'Remove from favourites'**
+  String get favouriteRemove;
+
+  /// No description provided for @favouritesOnly.
+  ///
+  /// In en, this message translates to:
+  /// **'Favourites'**
+  String get favouritesOnly;
+
+  /// No description provided for @noFavourites.
+  ///
+  /// In en, this message translates to:
+  /// **'No favourite trains yet. Tap the star on a train.'**
+  String get noFavourites;
+
+  /// No description provided for @shareTrainText.
+  ///
+  /// In en, this message translates to:
+  /// **'Train {number} {name}: {origin} {dep} → {dest} {arr}. Offday: {off}. Shared from RailRadar BD.'**
+  String shareTrainText(String number, String name, String origin, String dep, String dest, String arr, String off);
+
   /// No description provided for @nearYouTitle.
   ///
   /// In en, this message translates to:

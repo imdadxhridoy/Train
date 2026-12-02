@@ -384,5 +384,35 @@
         "type": "String"
       }
     }
+  },
+  "favouriteAdd": "Add to favourites",
+  "favouriteRemove": "Remove from favourites",
+  "favouritesOnly": "Favourites",
+  "noFavourites": "No favourite trains yet. Tap the star on a train.",
+  "shareTrainText": "Train {number} {name}: {origin} {dep} → {dest} {arr}. Offday: {off}. Shared from RailRadar BD.",
+  "@shareTrainText": {
+    "placeholders": {
+      "number": {
+        "type": "String"
+      },
+      "name": {
+        "type": "String"
+      },
+      "origin": {
+        "type": "String"
+      },
+      "dep": {
+        "type": "String"
+      },
+      "dest": {
+        "type": "String"
+      },
+      "arr": {
+        "type": "String"
+      },
+      "off": {
+        "type": "String"
+      }
+    }
   }
 }
